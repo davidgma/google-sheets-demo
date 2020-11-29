@@ -691,7 +691,7 @@ function dispatchNotification(state) {
 /*!*************************************************************!*\
   !*** ./node_modules/@angular/compiler/fesm2015/compiler.js ***!
   \*************************************************************/
-/*! exports provided: AST, ASTWithName, ASTWithSource, AbsoluteSourceSpan, AotCompiler, AotSummaryResolver, ArrayType, AssertNotNull, AstMemoryEfficientTransformer, AstPath, AstTransformer, AttrAst, Attribute, Binary, BinaryOperator, BinaryOperatorExpr, BindingPipe, BoundDirectivePropertyAst, BoundElementProperty, BoundElementPropertyAst, BoundEventAst, BoundTextAst, BuiltinMethod, BuiltinType, BuiltinTypeName, BuiltinVar, CONTENT_ATTR, CUSTOM_ELEMENTS_SCHEMA, CastExpr, Chain, ClassField, ClassMethod, ClassStmt, CommaExpr, Comment, CommentStmt, CompileDirectiveMetadata, CompileMetadataResolver, CompileNgModuleMetadata, CompilePipeMetadata, CompileReflector, CompileShallowModuleMetadata, CompileStylesheetMetadata, CompileSummaryKind, CompileTemplateMetadata, CompiledStylesheet, CompilerConfig, Conditional, ConditionalExpr, ConstantPool, CssSelector, DEFAULT_INTERPOLATION_CONFIG, DYNAMIC_TYPE, DeclareFunctionStmt, DeclareVarStmt, DirectiveAst, DirectiveNormalizer, DirectiveResolver, DomElementSchemaRegistry, EOF, ERROR_COMPONENT_TYPE, Element, ElementAst, ElementSchemaRegistry, EmbeddedTemplateAst, EmitterVisitorContext, EmptyExpr, Expansion, ExpansionCase, Expression, ExpressionBinding, ExpressionStatement, ExpressionType, ExternalExpr, ExternalReference, Extractor, FunctionCall, FunctionExpr, GeneratedFile, HOST_ATTR, HtmlParser, HtmlTagDefinition, I18NHtmlParser, Identifiers, IfStmt, ImplicitReceiver, InstantiateExpr, Interpolation, InterpolationConfig, InvokeFunctionExpr, InvokeMethodExpr, IvyParser, JSDocCommentStmt, JitCompiler, JitEvaluator, JitSummaryResolver, KeyedRead, KeyedWrite, Lexer, LiteralArray, LiteralArrayExpr, LiteralExpr, LiteralMap, LiteralMapExpr, LiteralPrimitive, MapType, MessageBundle, MethodCall, NAMED_ENTITIES, NGSP_UNICODE, NONE_TYPE, NO_ERRORS_SCHEMA, NgContentAst, NgModuleCompiler, NgModuleResolver, NodeWithI18n, NonNullAssert, NotExpr, NullTemplateVisitor, ParseError, ParseErrorLevel, ParseLocation, ParseSourceFile, ParseSourceSpan, ParseSpan, ParseTreeResult, ParsedEvent, ParsedProperty, ParsedPropertyType, ParsedVariable, Parser, ParserError, PipeResolver, PrefixNot, PropertyRead, PropertyWrite, ProviderAst, ProviderAstType, ProviderMeta, Quote, R3BoundTarget, R3FactoryTarget, R3Identifiers, R3ResolvedDependencyType, R3TargetBinder, ReadKeyExpr, ReadPropExpr, ReadVarExpr, RecursiveAstVisitor, RecursiveTemplateAstVisitor, RecursiveVisitor, ReferenceAst, ResolvedStaticSymbol, ResourceLoader, ReturnStatement, STRING_TYPE, SafeMethodCall, SafePropertyRead, SelectorContext, SelectorListContext, SelectorMatcher, Serializer, SplitInterpolation, Statement, StaticReflector, StaticSymbol, StaticSymbolCache, StaticSymbolResolver, StmtModifier, StyleCompiler, StylesCompileDependency, SummaryResolver, TagContentType, TemplateBindingParseResult, TemplateParseError, TemplateParseResult, TemplateParser, Text, TextAst, ThrowStmt, TmplAstBoundAttribute, TmplAstBoundEvent, TmplAstBoundText, TmplAstContent, TmplAstElement, TmplAstRecursiveVisitor, TmplAstReference, TmplAstTemplate, TmplAstText, TmplAstTextAttribute, TmplAstVariable, Token, TokenType, TransitiveCompileNgModuleMetadata, TreeError, TryCatchStmt, Type, TypeScriptEmitter, TypeofExpr, Unary, UrlResolver, VERSION, VariableAst, VariableBinding, Version, ViewCompiler, WrappedNodeExpr, WriteKeyExpr, WritePropExpr, WriteVarExpr, Xliff, Xliff2, Xmb, XmlParser, Xtb, _ParseAST, analyzeAndValidateNgModules, analyzeFile, analyzeFileForInjectables, analyzeNgModules, collectExternalReferences, compileComponentFromMetadata, compileDirectiveFromMetadata, compileFactoryFunction, compileInjectable, compileInjector, compileNgModule, compilePipeFromMetadata, componentFactoryName, computeMsgId, core, createAotCompiler, createAotUrlResolver, createElementCssSelector, createLoweredSymbol, createOfflineCompileUrlResolver, createUrlResolverWithoutPackagePrefix, debugOutputAstAsTypeScript, findNode, flatten, formattedError, getHtmlTagDefinition, getNsPrefix, getParseErrors, getUrlScheme, hostViewClassName, identifierModuleUrl, identifierName, isEmptyExpression, isFormattedError, isIdentifier, isLoweredSymbol, isNgContainer, isNgContent, isNgTemplate, isQuote, isSyntaxError, literalMap, makeBindingParser, mergeAnalyzedFiles, mergeNsAndName, ngModuleJitUrl, parseHostBindings, parseTemplate, preserveWhitespacesDefault, publishFacade, r3JitTypeSourceSpan, removeSummaryDuplicates, rendererTypeName, sanitizeIdentifier, sharedStylesheetJitUrl, splitClasses, splitNsName, syntaxError, templateJitUrl, templateSourceUrl, templateVisitAll, toTypeScript, tokenName, tokenReference, typeSourceSpan, unescapeIdentifier, unwrapResolvedMetadata, verifyHostBindings, viewClassName, visitAll */
+/*! exports provided: AST, ASTWithName, ASTWithSource, AbsoluteSourceSpan, AotCompiler, AotSummaryResolver, ArrayType, AssertNotNull, AstMemoryEfficientTransformer, AstPath, AstTransformer, AttrAst, Attribute, Binary, BinaryOperator, BinaryOperatorExpr, BindingPipe, BoundDirectivePropertyAst, BoundElementProperty, BoundElementPropertyAst, BoundEventAst, BoundTextAst, BuiltinMethod, BuiltinType, BuiltinTypeName, BuiltinVar, CONTENT_ATTR, CUSTOM_ELEMENTS_SCHEMA, CastExpr, Chain, ClassField, ClassMethod, ClassStmt, CommaExpr, Comment, CompileDirectiveMetadata, CompileMetadataResolver, CompileNgModuleMetadata, CompilePipeMetadata, CompileReflector, CompileShallowModuleMetadata, CompileStylesheetMetadata, CompileSummaryKind, CompileTemplateMetadata, CompiledStylesheet, CompilerConfig, Conditional, ConditionalExpr, ConstantPool, CssSelector, DEFAULT_INTERPOLATION_CONFIG, DYNAMIC_TYPE, DeclareFunctionStmt, DeclareVarStmt, DirectiveAst, DirectiveNormalizer, DirectiveResolver, DomElementSchemaRegistry, EOF, ERROR_COMPONENT_TYPE, Element, ElementAst, ElementSchemaRegistry, EmbeddedTemplateAst, EmitterVisitorContext, EmptyExpr, Expansion, ExpansionCase, Expression, ExpressionBinding, ExpressionStatement, ExpressionType, ExternalExpr, ExternalReference, Extractor, FunctionCall, FunctionExpr, GeneratedFile, HOST_ATTR, HtmlParser, HtmlTagDefinition, I18NHtmlParser, Identifiers, IfStmt, ImplicitReceiver, InstantiateExpr, Interpolation, InterpolationConfig, InvokeFunctionExpr, InvokeMethodExpr, IvyParser, JSDocComment, JitCompiler, JitEvaluator, JitSummaryResolver, KeyedRead, KeyedWrite, LeadingComment, Lexer, LiteralArray, LiteralArrayExpr, LiteralExpr, LiteralMap, LiteralMapExpr, LiteralPrimitive, LocalizedString, MapType, MessageBundle, MethodCall, NAMED_ENTITIES, NGSP_UNICODE, NONE_TYPE, NO_ERRORS_SCHEMA, NgContentAst, NgModuleCompiler, NgModuleResolver, NodeWithI18n, NonNullAssert, NotExpr, NullTemplateVisitor, ParseError, ParseErrorLevel, ParseLocation, ParseSourceFile, ParseSourceSpan, ParseSpan, ParseTreeResult, ParsedEvent, ParsedProperty, ParsedPropertyType, ParsedVariable, Parser, ParserError, PipeResolver, PrefixNot, PropertyRead, PropertyWrite, ProviderAst, ProviderAstType, ProviderMeta, Quote, R3BoundTarget, R3FactoryTarget, R3Identifiers, R3ResolvedDependencyType, R3TargetBinder, ReadKeyExpr, ReadPropExpr, ReadVarExpr, RecursiveAstVisitor, RecursiveTemplateAstVisitor, RecursiveVisitor, ReferenceAst, ResolvedStaticSymbol, ResourceLoader, ReturnStatement, STRING_TYPE, SafeMethodCall, SafePropertyRead, SelectorContext, SelectorListContext, SelectorMatcher, Serializer, SplitInterpolation, Statement, StaticReflector, StaticSymbol, StaticSymbolCache, StaticSymbolResolver, StmtModifier, StyleCompiler, StylesCompileDependency, SummaryResolver, TagContentType, TemplateBindingParseResult, TemplateParseError, TemplateParseResult, TemplateParser, Text, TextAst, ThrowStmt, TmplAstBoundAttribute, TmplAstBoundEvent, TmplAstBoundText, TmplAstContent, TmplAstElement, TmplAstRecursiveVisitor, TmplAstReference, TmplAstTemplate, TmplAstText, TmplAstTextAttribute, TmplAstVariable, Token, TokenType, TransitiveCompileNgModuleMetadata, TreeError, TryCatchStmt, Type, TypeScriptEmitter, TypeofExpr, Unary, UnaryOperator, UnaryOperatorExpr, UrlResolver, VERSION, VariableAst, VariableBinding, Version, ViewCompiler, WrappedNodeExpr, WriteKeyExpr, WritePropExpr, WriteVarExpr, Xliff, Xliff2, Xmb, XmlParser, Xtb, _ParseAST, analyzeAndValidateNgModules, analyzeFile, analyzeFileForInjectables, analyzeNgModules, collectExternalReferences, compileComponentFromMetadata, compileDirectiveFromMetadata, compileFactoryFunction, compileInjectable, compileInjector, compileNgModule, compilePipeFromMetadata, componentFactoryName, computeMsgId, core, createAotCompiler, createAotUrlResolver, createElementCssSelector, createLoweredSymbol, createOfflineCompileUrlResolver, createUrlResolverWithoutPackagePrefix, debugOutputAstAsTypeScript, findNode, flatten, formattedError, getHtmlTagDefinition, getNsPrefix, getParseErrors, getUrlScheme, hostViewClassName, identifierModuleUrl, identifierName, isEmptyExpression, isFormattedError, isIdentifier, isLoweredSymbol, isNgContainer, isNgContent, isNgTemplate, isQuote, isSyntaxError, jsDocComment, leadingComment, literalMap, makeBindingParser, mergeAnalyzedFiles, mergeNsAndName, ngModuleJitUrl, parseHostBindings, parseTemplate, preserveWhitespacesDefault, publishFacade, r3JitTypeSourceSpan, removeSummaryDuplicates, rendererTypeName, sanitizeIdentifier, sharedStylesheetJitUrl, splitClasses, splitNsName, syntaxError, templateJitUrl, templateSourceUrl, templateVisitAll, toTypeScript, tokenName, tokenReference, typeSourceSpan, unescapeIdentifier, unwrapResolvedMetadata, verifyHostBindings, viewClassName, visitAll */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -731,7 +731,6 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ClassStmt", function() { return ClassStmt; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "CommaExpr", function() { return CommaExpr; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Comment", function() { return Comment; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "CommentStmt", function() { return CommentStmt; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "CompileDirectiveMetadata", function() { return CompileDirectiveMetadata; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "CompileMetadataResolver", function() { return CompileMetadataResolver; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "CompileNgModuleMetadata", function() { return CompileNgModuleMetadata; });
@@ -788,12 +787,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "InvokeFunctionExpr", function() { return InvokeFunctionExpr; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "InvokeMethodExpr", function() { return InvokeMethodExpr; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "IvyParser", function() { return IvyParser; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "JSDocCommentStmt", function() { return JSDocCommentStmt; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "JSDocComment", function() { return JSDocComment; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "JitCompiler", function() { return JitCompiler; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "JitEvaluator", function() { return JitEvaluator; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "JitSummaryResolver", function() { return JitSummaryResolver; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "KeyedRead", function() { return KeyedRead; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "KeyedWrite", function() { return KeyedWrite; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "LeadingComment", function() { return LeadingComment; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Lexer", function() { return Lexer; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "LiteralArray", function() { return LiteralArray; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "LiteralArrayExpr", function() { return LiteralArrayExpr; });
@@ -801,6 +801,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "LiteralMap", function() { return LiteralMap; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "LiteralMapExpr", function() { return LiteralMapExpr; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "LiteralPrimitive", function() { return LiteralPrimitive; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "LocalizedString", function() { return LocalizedString; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "MapType", function() { return MapType; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "MessageBundle", function() { return MessageBundle; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "MethodCall", function() { return MethodCall; });
@@ -896,6 +897,8 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TypeScriptEmitter", function() { return TypeScriptEmitter; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TypeofExpr", function() { return TypeofExpr; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Unary", function() { return Unary; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "UnaryOperator", function() { return UnaryOperator; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "UnaryOperatorExpr", function() { return UnaryOperatorExpr; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "UrlResolver", function() { return UrlResolver; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "VERSION", function() { return VERSION$1; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "VariableAst", function() { return VariableAst; });
@@ -953,6 +956,8 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "isNgTemplate", function() { return isNgTemplate; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "isQuote", function() { return isQuote; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "isSyntaxError", function() { return isSyntaxError; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "jsDocComment", function() { return jsDocComment; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "leadingComment", function() { return leadingComment; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "literalMap", function() { return literalMap; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "makeBindingParser", function() { return makeBindingParser; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "mergeAnalyzedFiles", function() { return mergeAnalyzedFiles; });
@@ -1014,7 +1019,7 @@ __webpack_require__.r(__webpack_exports__);
 var _BoundPropertyMapping;
 
 /**
- * @license Angular v10.1.0
+ * @license Angular v10.2.3
  * (c) 2010-2020 Google LLC. https://angular.io/
  * License: MIT
  */
@@ -2332,15 +2337,11 @@ var TypeModifier;
 
 var Type$1 = /*#__PURE__*/function () {
   function Type$1() {
-    var modifiers = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : null;
+    var modifiers = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Type$1);
 
     this.modifiers = modifiers;
-
-    if (!modifiers) {
-      this.modifiers = [];
-    }
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Type$1, [{
@@ -2371,10 +2372,8 @@ var BuiltinType = /*#__PURE__*/function (_Type$) {
 
   var _super = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(BuiltinType);
 
-  function BuiltinType(name) {
+  function BuiltinType(name, modifiers) {
     var _this2;
-
-    var modifiers = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, BuiltinType);
 
@@ -2398,10 +2397,9 @@ var ExpressionType = /*#__PURE__*/function (_Type$2) {
 
   var _super2 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ExpressionType);
 
-  function ExpressionType(value) {
+  function ExpressionType(value, modifiers) {
     var _this3;
 
-    var modifiers = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
     var typeParams = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : null;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ExpressionType);
@@ -2427,10 +2425,8 @@ var ArrayType = /*#__PURE__*/function (_Type$3) {
 
   var _super3 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ArrayType);
 
-  function ArrayType(of) {
+  function ArrayType(of, modifiers) {
     var _this4;
-
-    var modifiers = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ArrayType);
 
@@ -2454,10 +2450,8 @@ var MapType = /*#__PURE__*/function (_Type$4) {
 
   var _super4 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(MapType);
 
-  function MapType(valueType) {
+  function MapType(valueType, modifiers) {
     var _this5;
-
-    var modifiers = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, MapType);
 
@@ -3094,17 +3088,52 @@ var LiteralExpr = /*#__PURE__*/function (_Expression10) {
   return LiteralExpr;
 }(Expression);
 
+var MessagePiece = function MessagePiece(text, sourceSpan) {
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, MessagePiece);
+
+  this.text = text;
+  this.sourceSpan = sourceSpan;
+};
+
+var LiteralPiece = /*#__PURE__*/function (_MessagePiece) {
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(LiteralPiece, _MessagePiece);
+
+  var _super15 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LiteralPiece);
+
+  function LiteralPiece() {
+    Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, LiteralPiece);
+
+    return _super15.apply(this, arguments);
+  }
+
+  return LiteralPiece;
+}(MessagePiece);
+
+var PlaceholderPiece = /*#__PURE__*/function (_MessagePiece2) {
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(PlaceholderPiece, _MessagePiece2);
+
+  var _super16 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(PlaceholderPiece);
+
+  function PlaceholderPiece() {
+    Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, PlaceholderPiece);
+
+    return _super16.apply(this, arguments);
+  }
+
+  return PlaceholderPiece;
+}(MessagePiece);
+
 var LocalizedString = /*#__PURE__*/function (_Expression11) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(LocalizedString, _Expression11);
 
-  var _super15 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LocalizedString);
+  var _super17 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LocalizedString);
 
   function LocalizedString(metaBlock, messageParts, placeHolderNames, expressions, sourceSpan) {
     var _this16;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, LocalizedString);
 
-    _this16 = _super15.call(this, STRING_TYPE, sourceSpan);
+    _this16 = _super17.call(this, STRING_TYPE, sourceSpan);
     _this16.metaBlock = metaBlock;
     _this16.messageParts = messageParts;
     _this16.placeHolderNames = placeHolderNames;
@@ -3159,7 +3188,21 @@ var LocalizedString = /*#__PURE__*/function (_Expression11) {
         });
       }
 
-      return createCookedRawString(metaBlock, this.messageParts[0]);
+      return createCookedRawString(metaBlock, this.messageParts[0].text);
+    }
+  }, {
+    key: "getMessagePartSourceSpan",
+    value: function getMessagePartSourceSpan(i) {
+      var _a, _b;
+
+      return (_b = (_a = this.messageParts[i]) === null || _a === void 0 ? void 0 : _a.sourceSpan) !== null && _b !== void 0 ? _b : this.sourceSpan;
+    }
+  }, {
+    key: "getPlaceholderSourceSpan",
+    value: function getPlaceholderSourceSpan(i) {
+      var _a, _b, _c, _d;
+
+      return (_d = (_b = (_a = this.placeHolderNames[i]) === null || _a === void 0 ? void 0 : _a.sourceSpan) !== null && _b !== void 0 ? _b : (_c = this.expressions[i]) === null || _c === void 0 ? void 0 : _c.sourceSpan) !== null && _d !== void 0 ? _d : this.sourceSpan;
     }
     /**
      * Serialize the given `placeholderName` and `messagePart` into "cooked" and "raw" strings that
@@ -3172,9 +3215,9 @@ var LocalizedString = /*#__PURE__*/function (_Expression11) {
   }, {
     key: "serializeI18nTemplatePart",
     value: function serializeI18nTemplatePart(partIndex) {
-      var placeholderName = this.placeHolderNames[partIndex - 1];
+      var placeholderName = this.placeHolderNames[partIndex - 1].text;
       var messagePart = this.messageParts[partIndex];
-      return createCookedRawString(placeholderName, messagePart);
+      return createCookedRawString(placeholderName, messagePart.text);
     }
   }]);
 
@@ -3229,7 +3272,7 @@ function createCookedRawString(metaBlock, messagePart) {
 var ExternalExpr = /*#__PURE__*/function (_Expression12) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ExternalExpr, _Expression12);
 
-  var _super16 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ExternalExpr);
+  var _super18 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ExternalExpr);
 
   function ExternalExpr(value, type) {
     var _this17;
@@ -3239,7 +3282,7 @@ var ExternalExpr = /*#__PURE__*/function (_Expression12) {
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ExternalExpr);
 
-    _this17 = _super16.call(this, type, sourceSpan);
+    _this17 = _super18.call(this, type, sourceSpan);
     _this17.value = value;
     _this17.typeParams = typeParams;
     return _this17;
@@ -3276,7 +3319,7 @@ var ExternalReference = function ExternalReference(moduleName, name, runtime) {
 var ConditionalExpr = /*#__PURE__*/function (_Expression13) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ConditionalExpr, _Expression13);
 
-  var _super17 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ConditionalExpr);
+  var _super19 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ConditionalExpr);
 
   function ConditionalExpr(condition, trueCase) {
     var _this18;
@@ -3287,7 +3330,7 @@ var ConditionalExpr = /*#__PURE__*/function (_Expression13) {
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ConditionalExpr);
 
-    _this18 = _super17.call(this, type || trueCase.type, sourceSpan);
+    _this18 = _super19.call(this, type || trueCase.type, sourceSpan);
     _this18.condition = condition;
     _this18.falseCase = falseCase;
     _this18.trueCase = trueCase;
@@ -3317,14 +3360,14 @@ var ConditionalExpr = /*#__PURE__*/function (_Expression13) {
 var NotExpr = /*#__PURE__*/function (_Expression14) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(NotExpr, _Expression14);
 
-  var _super18 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(NotExpr);
+  var _super20 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(NotExpr);
 
   function NotExpr(condition, sourceSpan) {
     var _this19;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, NotExpr);
 
-    _this19 = _super18.call(this, BOOL_TYPE, sourceSpan);
+    _this19 = _super20.call(this, BOOL_TYPE, sourceSpan);
     _this19.condition = condition;
     return _this19;
   }
@@ -3352,14 +3395,14 @@ var NotExpr = /*#__PURE__*/function (_Expression14) {
 var AssertNotNull = /*#__PURE__*/function (_Expression15) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(AssertNotNull, _Expression15);
 
-  var _super19 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(AssertNotNull);
+  var _super21 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(AssertNotNull);
 
   function AssertNotNull(condition, sourceSpan) {
     var _this20;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, AssertNotNull);
 
-    _this20 = _super19.call(this, condition.type, sourceSpan);
+    _this20 = _super21.call(this, condition.type, sourceSpan);
     _this20.condition = condition;
     return _this20;
   }
@@ -3387,14 +3430,14 @@ var AssertNotNull = /*#__PURE__*/function (_Expression15) {
 var CastExpr = /*#__PURE__*/function (_Expression16) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(CastExpr, _Expression16);
 
-  var _super20 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(CastExpr);
+  var _super22 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(CastExpr);
 
   function CastExpr(value, type, sourceSpan) {
     var _this21;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, CastExpr);
 
-    _this21 = _super20.call(this, type, sourceSpan);
+    _this21 = _super22.call(this, type, sourceSpan);
     _this21.value = value;
     return _this21;
   }
@@ -3442,14 +3485,14 @@ var FnParam = /*#__PURE__*/function () {
 var FunctionExpr = /*#__PURE__*/function (_Expression17) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(FunctionExpr, _Expression17);
 
-  var _super21 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(FunctionExpr);
+  var _super23 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(FunctionExpr);
 
   function FunctionExpr(params, statements, type, sourceSpan, name) {
     var _this22;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, FunctionExpr);
 
-    _this22 = _super21.call(this, type, sourceSpan);
+    _this22 = _super23.call(this, type, sourceSpan);
     _this22.params = params;
     _this22.statements = statements;
     _this22.name = name;
@@ -3473,8 +3516,7 @@ var FunctionExpr = /*#__PURE__*/function (_Expression17) {
     }
   }, {
     key: "toDeclStmt",
-    value: function toDeclStmt(name) {
-      var modifiers = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
+    value: function toDeclStmt(name, modifiers) {
       return new DeclareFunctionStmt(name, this.params, this.statements, this.type, modifiers, this.sourceSpan);
     }
   }]);
@@ -3485,7 +3527,7 @@ var FunctionExpr = /*#__PURE__*/function (_Expression17) {
 var UnaryOperatorExpr = /*#__PURE__*/function (_Expression18) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(UnaryOperatorExpr, _Expression18);
 
-  var _super22 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(UnaryOperatorExpr);
+  var _super24 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(UnaryOperatorExpr);
 
   function UnaryOperatorExpr(operator, expr, type, sourceSpan) {
     var _this23;
@@ -3494,7 +3536,7 @@ var UnaryOperatorExpr = /*#__PURE__*/function (_Expression18) {
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, UnaryOperatorExpr);
 
-    _this23 = _super22.call(this, type || NUMBER_TYPE, sourceSpan);
+    _this23 = _super24.call(this, type || NUMBER_TYPE, sourceSpan);
     _this23.operator = operator;
     _this23.expr = expr;
     _this23.parens = parens;
@@ -3524,7 +3566,7 @@ var UnaryOperatorExpr = /*#__PURE__*/function (_Expression18) {
 var BinaryOperatorExpr = /*#__PURE__*/function (_Expression19) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(BinaryOperatorExpr, _Expression19);
 
-  var _super23 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(BinaryOperatorExpr);
+  var _super25 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(BinaryOperatorExpr);
 
   function BinaryOperatorExpr(operator, lhs, rhs, type, sourceSpan) {
     var _this24;
@@ -3533,7 +3575,7 @@ var BinaryOperatorExpr = /*#__PURE__*/function (_Expression19) {
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, BinaryOperatorExpr);
 
-    _this24 = _super23.call(this, type || lhs.type, sourceSpan);
+    _this24 = _super25.call(this, type || lhs.type, sourceSpan);
     _this24.operator = operator;
     _this24.rhs = rhs;
     _this24.parens = parens;
@@ -3564,14 +3606,14 @@ var BinaryOperatorExpr = /*#__PURE__*/function (_Expression19) {
 var ReadPropExpr = /*#__PURE__*/function (_Expression20) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ReadPropExpr, _Expression20);
 
-  var _super24 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ReadPropExpr);
+  var _super26 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ReadPropExpr);
 
   function ReadPropExpr(receiver, name, type, sourceSpan) {
     var _this25;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ReadPropExpr);
 
-    _this25 = _super24.call(this, type, sourceSpan);
+    _this25 = _super26.call(this, type, sourceSpan);
     _this25.receiver = receiver;
     _this25.name = name;
     return _this25;
@@ -3605,14 +3647,14 @@ var ReadPropExpr = /*#__PURE__*/function (_Expression20) {
 var ReadKeyExpr = /*#__PURE__*/function (_Expression21) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ReadKeyExpr, _Expression21);
 
-  var _super25 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ReadKeyExpr);
+  var _super27 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ReadKeyExpr);
 
   function ReadKeyExpr(receiver, index, type, sourceSpan) {
     var _this26;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ReadKeyExpr);
 
-    _this26 = _super25.call(this, type, sourceSpan);
+    _this26 = _super27.call(this, type, sourceSpan);
     _this26.receiver = receiver;
     _this26.index = index;
     return _this26;
@@ -3646,14 +3688,14 @@ var ReadKeyExpr = /*#__PURE__*/function (_Expression21) {
 var LiteralArrayExpr = /*#__PURE__*/function (_Expression22) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(LiteralArrayExpr, _Expression22);
 
-  var _super26 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LiteralArrayExpr);
+  var _super28 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LiteralArrayExpr);
 
   function LiteralArrayExpr(entries, type, sourceSpan) {
     var _this27;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, LiteralArrayExpr);
 
-    _this27 = _super26.call(this, type, sourceSpan);
+    _this27 = _super28.call(this, type, sourceSpan);
     _this27.entries = entries;
     return _this27;
   }
@@ -3702,14 +3744,14 @@ var LiteralMapEntry = /*#__PURE__*/function () {
 var LiteralMapExpr = /*#__PURE__*/function (_Expression23) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(LiteralMapExpr, _Expression23);
 
-  var _super27 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LiteralMapExpr);
+  var _super29 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LiteralMapExpr);
 
   function LiteralMapExpr(entries, type, sourceSpan) {
     var _this28;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, LiteralMapExpr);
 
-    _this28 = _super27.call(this, type, sourceSpan);
+    _this28 = _super29.call(this, type, sourceSpan);
     _this28.entries = entries;
     _this28.valueType = null;
 
@@ -3745,14 +3787,14 @@ var LiteralMapExpr = /*#__PURE__*/function (_Expression23) {
 var CommaExpr = /*#__PURE__*/function (_Expression24) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(CommaExpr, _Expression24);
 
-  var _super28 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(CommaExpr);
+  var _super30 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(CommaExpr);
 
   function CommaExpr(parts, sourceSpan) {
     var _this29;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, CommaExpr);
 
-    _this29 = _super28.call(this, parts[parts.length - 1].type, sourceSpan);
+    _this29 = _super30.call(this, parts[parts.length - 1].type, sourceSpan);
     _this29.parts = parts;
     return _this29;
   }
@@ -3793,18 +3835,79 @@ var StmtModifier;
   StmtModifier[StmtModifier["Static"] = 3] = "Static";
 })(StmtModifier || (StmtModifier = {}));
 
+var LeadingComment = /*#__PURE__*/function () {
+  function LeadingComment(text, multiline, trailingNewline) {
+    Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, LeadingComment);
+
+    this.text = text;
+    this.multiline = multiline;
+    this.trailingNewline = trailingNewline;
+  }
+
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(LeadingComment, [{
+    key: "toString",
+    value: function toString() {
+      return this.multiline ? " ".concat(this.text, " ") : this.text;
+    }
+  }]);
+
+  return LeadingComment;
+}();
+
+var JSDocComment = /*#__PURE__*/function (_LeadingComment) {
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(JSDocComment, _LeadingComment);
+
+  var _super31 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(JSDocComment);
+
+  function JSDocComment(tags) {
+    var _this30;
+
+    Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, JSDocComment);
+
+    _this30 = _super31.call(this, '',
+    /* multiline */
+    true,
+    /* trailingNewline */
+    true);
+    _this30.tags = tags;
+    return _this30;
+  }
+
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(JSDocComment, [{
+    key: "toString",
+    value: function toString() {
+      return serializeTags(this.tags);
+    }
+  }]);
+
+  return JSDocComment;
+}(LeadingComment);
+
 var Statement = /*#__PURE__*/function () {
-  function Statement(modifiers, sourceSpan) {
+  function Statement() {
+    var modifiers = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
+    var sourceSpan = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
+    var leadingComments = arguments.length > 2 ? arguments[2] : undefined;
+
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Statement);
 
-    this.modifiers = modifiers || [];
-    this.sourceSpan = sourceSpan || null;
+    this.modifiers = modifiers;
+    this.sourceSpan = sourceSpan;
+    this.leadingComments = leadingComments;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Statement, [{
     key: "hasModifier",
     value: function hasModifier(modifier) {
       return this.modifiers.indexOf(modifier) !== -1;
+    }
+  }, {
+    key: "addLeadingComment",
+    value: function addLeadingComment(leadingComment) {
+      var _a;
+
+      this.leadingComments = (_a = this.leadingComments) !== null && _a !== void 0 ? _a : [];
+      this.leadingComments.push(leadingComment);
     }
   }]);
 
@@ -3814,21 +3917,18 @@ var Statement = /*#__PURE__*/function () {
 var DeclareVarStmt = /*#__PURE__*/function (_Statement) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(DeclareVarStmt, _Statement);
 
-  var _super29 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(DeclareVarStmt);
+  var _super32 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(DeclareVarStmt);
 
-  function DeclareVarStmt(name, value, type) {
-    var _this30;
-
-    var modifiers = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : null;
-    var sourceSpan = arguments.length > 4 ? arguments[4] : undefined;
+  function DeclareVarStmt(name, value, type, modifiers, sourceSpan, leadingComments) {
+    var _this31;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, DeclareVarStmt);
 
-    _this30 = _super29.call(this, modifiers, sourceSpan);
-    _this30.name = name;
-    _this30.value = value;
-    _this30.type = type || value && value.type || null;
-    return _this30;
+    _this31 = _super32.call(this, modifiers, sourceSpan, leadingComments);
+    _this31.name = name;
+    _this31.value = value;
+    _this31.type = type || value && value.type || null;
+    return _this31;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(DeclareVarStmt, [{
@@ -3849,22 +3949,19 @@ var DeclareVarStmt = /*#__PURE__*/function (_Statement) {
 var DeclareFunctionStmt = /*#__PURE__*/function (_Statement2) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(DeclareFunctionStmt, _Statement2);
 
-  var _super30 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(DeclareFunctionStmt);
+  var _super33 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(DeclareFunctionStmt);
 
-  function DeclareFunctionStmt(name, params, statements, type) {
-    var _this31;
-
-    var modifiers = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : null;
-    var sourceSpan = arguments.length > 5 ? arguments[5] : undefined;
+  function DeclareFunctionStmt(name, params, statements, type, modifiers, sourceSpan, leadingComments) {
+    var _this32;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, DeclareFunctionStmt);
 
-    _this31 = _super30.call(this, modifiers, sourceSpan);
-    _this31.name = name;
-    _this31.params = params;
-    _this31.statements = statements;
-    _this31.type = type || null;
-    return _this31;
+    _this32 = _super33.call(this, modifiers, sourceSpan, leadingComments);
+    _this32.name = name;
+    _this32.params = params;
+    _this32.statements = statements;
+    _this32.type = type || null;
+    return _this32;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(DeclareFunctionStmt, [{
@@ -3885,16 +3982,16 @@ var DeclareFunctionStmt = /*#__PURE__*/function (_Statement2) {
 var ExpressionStatement = /*#__PURE__*/function (_Statement3) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ExpressionStatement, _Statement3);
 
-  var _super31 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ExpressionStatement);
+  var _super34 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ExpressionStatement);
 
-  function ExpressionStatement(expr, sourceSpan) {
-    var _this32;
+  function ExpressionStatement(expr, sourceSpan, leadingComments) {
+    var _this33;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ExpressionStatement);
 
-    _this32 = _super31.call(this, null, sourceSpan);
-    _this32.expr = expr;
-    return _this32;
+    _this33 = _super34.call(this, [], sourceSpan, leadingComments);
+    _this33.expr = expr;
+    return _this33;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(ExpressionStatement, [{
@@ -3915,16 +4012,19 @@ var ExpressionStatement = /*#__PURE__*/function (_Statement3) {
 var ReturnStatement = /*#__PURE__*/function (_Statement4) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ReturnStatement, _Statement4);
 
-  var _super32 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ReturnStatement);
+  var _super35 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ReturnStatement);
 
-  function ReturnStatement(value, sourceSpan) {
-    var _this33;
+  function ReturnStatement(value) {
+    var _this34;
+
+    var sourceSpan = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
+    var leadingComments = arguments.length > 2 ? arguments[2] : undefined;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ReturnStatement);
 
-    _this33 = _super32.call(this, null, sourceSpan);
-    _this33.value = value;
-    return _this33;
+    _this34 = _super35.call(this, [], sourceSpan, leadingComments);
+    _this34.value = value;
+    return _this34;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(ReturnStatement, [{
@@ -3943,16 +4043,14 @@ var ReturnStatement = /*#__PURE__*/function (_Statement4) {
 }(Statement);
 
 var AbstractClassPart = /*#__PURE__*/function () {
-  function AbstractClassPart(type, modifiers) {
+  function AbstractClassPart() {
+    var type = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : null;
+    var modifiers = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : [];
+
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, AbstractClassPart);
 
+    this.type = type;
     this.modifiers = modifiers;
-
-    if (!modifiers) {
-      this.modifiers = [];
-    }
-
-    this.type = type || null;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(AbstractClassPart, [{
@@ -3968,20 +4066,17 @@ var AbstractClassPart = /*#__PURE__*/function () {
 var ClassField = /*#__PURE__*/function (_AbstractClassPart) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ClassField, _AbstractClassPart);
 
-  var _super33 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ClassField);
+  var _super36 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ClassField);
 
-  function ClassField(name, type) {
-    var _this34;
-
-    var modifiers = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : null;
-    var initializer = arguments.length > 3 ? arguments[3] : undefined;
+  function ClassField(name, type, modifiers, initializer) {
+    var _this35;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ClassField);
 
-    _this34 = _super33.call(this, type, modifiers);
-    _this34.name = name;
-    _this34.initializer = initializer;
-    return _this34;
+    _this35 = _super36.call(this, type, modifiers);
+    _this35.name = name;
+    _this35.initializer = initializer;
+    return _this35;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(ClassField, [{
@@ -3997,20 +4092,18 @@ var ClassField = /*#__PURE__*/function (_AbstractClassPart) {
 var ClassMethod = /*#__PURE__*/function (_AbstractClassPart2) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ClassMethod, _AbstractClassPart2);
 
-  var _super34 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ClassMethod);
+  var _super37 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ClassMethod);
 
-  function ClassMethod(name, params, body, type) {
-    var _this35;
-
-    var modifiers = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : null;
+  function ClassMethod(name, params, body, type, modifiers) {
+    var _this36;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ClassMethod);
 
-    _this35 = _super34.call(this, type, modifiers);
-    _this35.name = name;
-    _this35.params = params;
-    _this35.body = body;
-    return _this35;
+    _this36 = _super37.call(this, type, modifiers);
+    _this36.name = name;
+    _this36.params = params;
+    _this36.body = body;
+    return _this36;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(ClassMethod, [{
@@ -4026,19 +4119,17 @@ var ClassMethod = /*#__PURE__*/function (_AbstractClassPart2) {
 var ClassGetter = /*#__PURE__*/function (_AbstractClassPart3) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ClassGetter, _AbstractClassPart3);
 
-  var _super35 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ClassGetter);
+  var _super38 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ClassGetter);
 
-  function ClassGetter(name, body, type) {
-    var _this36;
-
-    var modifiers = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : null;
+  function ClassGetter(name, body, type, modifiers) {
+    var _this37;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ClassGetter);
 
-    _this36 = _super35.call(this, type, modifiers);
-    _this36.name = name;
-    _this36.body = body;
-    return _this36;
+    _this37 = _super38.call(this, type, modifiers);
+    _this37.name = name;
+    _this37.body = body;
+    return _this37;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(ClassGetter, [{
@@ -4054,24 +4145,21 @@ var ClassGetter = /*#__PURE__*/function (_AbstractClassPart3) {
 var ClassStmt = /*#__PURE__*/function (_Statement5) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ClassStmt, _Statement5);
 
-  var _super36 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ClassStmt);
+  var _super39 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ClassStmt);
 
-  function ClassStmt(name, parent, fields, getters, constructorMethod, methods) {
-    var _this37;
-
-    var modifiers = arguments.length > 6 && arguments[6] !== undefined ? arguments[6] : null;
-    var sourceSpan = arguments.length > 7 ? arguments[7] : undefined;
+  function ClassStmt(name, parent, fields, getters, constructorMethod, methods, modifiers, sourceSpan, leadingComments) {
+    var _this38;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ClassStmt);
 
-    _this37 = _super36.call(this, modifiers, sourceSpan);
-    _this37.name = name;
-    _this37.parent = parent;
-    _this37.fields = fields;
-    _this37.getters = getters;
-    _this37.constructorMethod = constructorMethod;
-    _this37.methods = methods;
-    return _this37;
+    _this38 = _super39.call(this, modifiers, sourceSpan, leadingComments);
+    _this38.name = name;
+    _this38.parent = parent;
+    _this38.fields = fields;
+    _this38.getters = getters;
+    _this38.constructorMethod = constructorMethod;
+    _this38.methods = methods;
+    return _this38;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(ClassStmt, [{
@@ -4092,21 +4180,22 @@ var ClassStmt = /*#__PURE__*/function (_Statement5) {
 var IfStmt = /*#__PURE__*/function (_Statement6) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(IfStmt, _Statement6);
 
-  var _super37 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(IfStmt);
+  var _super40 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(IfStmt);
 
   function IfStmt(condition, trueCase) {
-    var _this38;
+    var _this39;
 
     var falseCase = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : [];
     var sourceSpan = arguments.length > 3 ? arguments[3] : undefined;
+    var leadingComments = arguments.length > 4 ? arguments[4] : undefined;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, IfStmt);
 
-    _this38 = _super37.call(this, null, sourceSpan);
-    _this38.condition = condition;
-    _this38.trueCase = trueCase;
-    _this38.falseCase = falseCase;
-    return _this38;
+    _this39 = _super40.call(this, [], sourceSpan, leadingComments);
+    _this39.condition = condition;
+    _this39.trueCase = trueCase;
+    _this39.falseCase = falseCase;
+    return _this39;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(IfStmt, [{
@@ -4124,92 +4213,23 @@ var IfStmt = /*#__PURE__*/function (_Statement6) {
   return IfStmt;
 }(Statement);
 
-var CommentStmt = /*#__PURE__*/function (_Statement7) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(CommentStmt, _Statement7);
+var TryCatchStmt = /*#__PURE__*/function (_Statement7) {
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(TryCatchStmt, _Statement7);
 
-  var _super38 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(CommentStmt);
+  var _super41 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(TryCatchStmt);
 
-  function CommentStmt(comment) {
-    var _this39;
-
-    var multiline = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
-    var sourceSpan = arguments.length > 2 ? arguments[2] : undefined;
-
-    Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, CommentStmt);
-
-    _this39 = _super38.call(this, null, sourceSpan);
-    _this39.comment = comment;
-    _this39.multiline = multiline;
-    return _this39;
-  }
-
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(CommentStmt, [{
-    key: "isEquivalent",
-    value: function isEquivalent(stmt) {
-      return stmt instanceof CommentStmt;
-    }
-  }, {
-    key: "visitStatement",
-    value: function visitStatement(visitor, context) {
-      return visitor.visitCommentStmt(this, context);
-    }
-  }]);
-
-  return CommentStmt;
-}(Statement);
-
-var JSDocCommentStmt = /*#__PURE__*/function (_Statement8) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(JSDocCommentStmt, _Statement8);
-
-  var _super39 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(JSDocCommentStmt);
-
-  function JSDocCommentStmt() {
+  function TryCatchStmt(bodyStmts, catchStmts) {
     var _this40;
 
-    var tags = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
-    var sourceSpan = arguments.length > 1 ? arguments[1] : undefined;
-
-    Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, JSDocCommentStmt);
-
-    _this40 = _super39.call(this, null, sourceSpan);
-    _this40.tags = tags;
-    return _this40;
-  }
-
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(JSDocCommentStmt, [{
-    key: "isEquivalent",
-    value: function isEquivalent(stmt) {
-      return stmt instanceof JSDocCommentStmt && this.toString() === stmt.toString();
-    }
-  }, {
-    key: "visitStatement",
-    value: function visitStatement(visitor, context) {
-      return visitor.visitJSDocCommentStmt(this, context);
-    }
-  }, {
-    key: "toString",
-    value: function toString() {
-      return serializeTags(this.tags);
-    }
-  }]);
-
-  return JSDocCommentStmt;
-}(Statement);
-
-var TryCatchStmt = /*#__PURE__*/function (_Statement9) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(TryCatchStmt, _Statement9);
-
-  var _super40 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(TryCatchStmt);
-
-  function TryCatchStmt(bodyStmts, catchStmts, sourceSpan) {
-    var _this41;
+    var sourceSpan = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : null;
+    var leadingComments = arguments.length > 3 ? arguments[3] : undefined;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, TryCatchStmt);
 
-    _this41 = _super40.call(this, null, sourceSpan);
-    _this41.bodyStmts = bodyStmts;
-    _this41.catchStmts = catchStmts;
-    return _this41;
+    _this40 = _super41.call(this, [], sourceSpan, leadingComments);
+    _this40.bodyStmts = bodyStmts;
+    _this40.catchStmts = catchStmts;
+    return _this40;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(TryCatchStmt, [{
@@ -4227,19 +4247,22 @@ var TryCatchStmt = /*#__PURE__*/function (_Statement9) {
   return TryCatchStmt;
 }(Statement);
 
-var ThrowStmt = /*#__PURE__*/function (_Statement10) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ThrowStmt, _Statement10);
+var ThrowStmt = /*#__PURE__*/function (_Statement8) {
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ThrowStmt, _Statement8);
 
-  var _super41 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ThrowStmt);
+  var _super42 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ThrowStmt);
 
-  function ThrowStmt(error, sourceSpan) {
-    var _this42;
+  function ThrowStmt(error) {
+    var _this41;
+
+    var sourceSpan = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
+    var leadingComments = arguments.length > 2 ? arguments[2] : undefined;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ThrowStmt);
 
-    _this42 = _super41.call(this, null, sourceSpan);
-    _this42.error = error;
-    return _this42;
+    _this41 = _super42.call(this, [], sourceSpan, leadingComments);
+    _this41.error = error;
+    return _this41;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(ThrowStmt, [{
@@ -4386,12 +4409,12 @@ var AstTransformer = /*#__PURE__*/function () {
   }, {
     key: "visitLiteralMapExpr",
     value: function visitLiteralMapExpr(ast, context) {
-      var _this43 = this;
+      var _this42 = this;
 
       var entries = ast.entries.map(function (entry) {
-        return new LiteralMapEntry(entry.key, entry.value.visitExpression(_this43, context), entry.quoted);
+        return new LiteralMapEntry(entry.key, entry.value.visitExpression(_this42, context), entry.quoted);
       });
-      var mapType = new MapType(ast.valueType, null);
+      var mapType = new MapType(ast.valueType);
       return this.transformExpr(new LiteralMapExpr(entries, mapType, ast.sourceSpan), context);
     }
   }, {
@@ -4402,80 +4425,70 @@ var AstTransformer = /*#__PURE__*/function () {
   }, {
     key: "visitAllExpressions",
     value: function visitAllExpressions(exprs, context) {
-      var _this44 = this;
+      var _this43 = this;
 
       return exprs.map(function (expr) {
-        return expr.visitExpression(_this44, context);
+        return expr.visitExpression(_this43, context);
       });
     }
   }, {
     key: "visitDeclareVarStmt",
     value: function visitDeclareVarStmt(stmt, context) {
       var value = stmt.value && stmt.value.visitExpression(this, context);
-      return this.transformStmt(new DeclareVarStmt(stmt.name, value, stmt.type, stmt.modifiers, stmt.sourceSpan), context);
+      return this.transformStmt(new DeclareVarStmt(stmt.name, value, stmt.type, stmt.modifiers, stmt.sourceSpan, stmt.leadingComments), context);
     }
   }, {
     key: "visitDeclareFunctionStmt",
     value: function visitDeclareFunctionStmt(stmt, context) {
-      return this.transformStmt(new DeclareFunctionStmt(stmt.name, stmt.params, this.visitAllStatements(stmt.statements, context), stmt.type, stmt.modifiers, stmt.sourceSpan), context);
+      return this.transformStmt(new DeclareFunctionStmt(stmt.name, stmt.params, this.visitAllStatements(stmt.statements, context), stmt.type, stmt.modifiers, stmt.sourceSpan, stmt.leadingComments), context);
     }
   }, {
     key: "visitExpressionStmt",
     value: function visitExpressionStmt(stmt, context) {
-      return this.transformStmt(new ExpressionStatement(stmt.expr.visitExpression(this, context), stmt.sourceSpan), context);
+      return this.transformStmt(new ExpressionStatement(stmt.expr.visitExpression(this, context), stmt.sourceSpan, stmt.leadingComments), context);
     }
   }, {
     key: "visitReturnStmt",
     value: function visitReturnStmt(stmt, context) {
-      return this.transformStmt(new ReturnStatement(stmt.value.visitExpression(this, context), stmt.sourceSpan), context);
+      return this.transformStmt(new ReturnStatement(stmt.value.visitExpression(this, context), stmt.sourceSpan, stmt.leadingComments), context);
     }
   }, {
     key: "visitDeclareClassStmt",
     value: function visitDeclareClassStmt(stmt, context) {
-      var _this45 = this;
+      var _this44 = this;
 
       var parent = stmt.parent.visitExpression(this, context);
       var getters = stmt.getters.map(function (getter) {
-        return new ClassGetter(getter.name, _this45.visitAllStatements(getter.body, context), getter.type, getter.modifiers);
+        return new ClassGetter(getter.name, _this44.visitAllStatements(getter.body, context), getter.type, getter.modifiers);
       });
       var ctorMethod = stmt.constructorMethod && new ClassMethod(stmt.constructorMethod.name, stmt.constructorMethod.params, this.visitAllStatements(stmt.constructorMethod.body, context), stmt.constructorMethod.type, stmt.constructorMethod.modifiers);
       var methods = stmt.methods.map(function (method) {
-        return new ClassMethod(method.name, method.params, _this45.visitAllStatements(method.body, context), method.type, method.modifiers);
+        return new ClassMethod(method.name, method.params, _this44.visitAllStatements(method.body, context), method.type, method.modifiers);
       });
       return this.transformStmt(new ClassStmt(stmt.name, parent, stmt.fields, getters, ctorMethod, methods, stmt.modifiers, stmt.sourceSpan), context);
     }
   }, {
     key: "visitIfStmt",
     value: function visitIfStmt(stmt, context) {
-      return this.transformStmt(new IfStmt(stmt.condition.visitExpression(this, context), this.visitAllStatements(stmt.trueCase, context), this.visitAllStatements(stmt.falseCase, context), stmt.sourceSpan), context);
+      return this.transformStmt(new IfStmt(stmt.condition.visitExpression(this, context), this.visitAllStatements(stmt.trueCase, context), this.visitAllStatements(stmt.falseCase, context), stmt.sourceSpan, stmt.leadingComments), context);
     }
   }, {
     key: "visitTryCatchStmt",
     value: function visitTryCatchStmt(stmt, context) {
-      return this.transformStmt(new TryCatchStmt(this.visitAllStatements(stmt.bodyStmts, context), this.visitAllStatements(stmt.catchStmts, context), stmt.sourceSpan), context);
+      return this.transformStmt(new TryCatchStmt(this.visitAllStatements(stmt.bodyStmts, context), this.visitAllStatements(stmt.catchStmts, context), stmt.sourceSpan, stmt.leadingComments), context);
     }
   }, {
     key: "visitThrowStmt",
     value: function visitThrowStmt(stmt, context) {
-      return this.transformStmt(new ThrowStmt(stmt.error.visitExpression(this, context), stmt.sourceSpan), context);
-    }
-  }, {
-    key: "visitCommentStmt",
-    value: function visitCommentStmt(stmt, context) {
-      return this.transformStmt(stmt, context);
-    }
-  }, {
-    key: "visitJSDocCommentStmt",
-    value: function visitJSDocCommentStmt(stmt, context) {
-      return this.transformStmt(stmt, context);
+      return this.transformStmt(new ThrowStmt(stmt.error.visitExpression(this, context), stmt.sourceSpan, stmt.leadingComments), context);
     }
   }, {
     key: "visitAllStatements",
     value: function visitAllStatements(stmts, context) {
-      var _this46 = this;
+      var _this45 = this;
 
       return stmts.map(function (stmt) {
-        return stmt.visitStatement(_this46, context);
+        return stmt.visitStatement(_this45, context);
       });
     }
   }]);
@@ -4510,13 +4523,13 @@ var RecursiveAstVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitExpressionType",
     value: function visitExpressionType(type, context) {
-      var _this47 = this;
+      var _this46 = this;
 
       type.value.visitExpression(this, context);
 
       if (type.typeParams !== null) {
         type.typeParams.forEach(function (param) {
-          return _this47.visitType(param, context);
+          return _this46.visitType(param, context);
         });
       }
 
@@ -4602,11 +4615,11 @@ var RecursiveAstVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitExternalExpr",
     value: function visitExternalExpr(ast, context) {
-      var _this48 = this;
+      var _this47 = this;
 
       if (ast.typeParams) {
         ast.typeParams.forEach(function (type) {
-          return type.visitType(_this48, context);
+          return type.visitType(_this47, context);
         });
       }
 
@@ -4679,10 +4692,10 @@ var RecursiveAstVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitLiteralMapExpr",
     value: function visitLiteralMapExpr(ast, context) {
-      var _this49 = this;
+      var _this48 = this;
 
       ast.entries.forEach(function (entry) {
-        return entry.value.visitExpression(_this49, context);
+        return entry.value.visitExpression(_this48, context);
       });
       return this.visitExpression(ast, context);
     }
@@ -4695,10 +4708,10 @@ var RecursiveAstVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitAllExpressions",
     value: function visitAllExpressions(exprs, context) {
-      var _this50 = this;
+      var _this49 = this;
 
       exprs.forEach(function (expr) {
-        return expr.visitExpression(_this50, context);
+        return expr.visitExpression(_this49, context);
       });
     }
   }, {
@@ -4740,11 +4753,11 @@ var RecursiveAstVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitDeclareClassStmt",
     value: function visitDeclareClassStmt(stmt, context) {
-      var _this51 = this;
+      var _this50 = this;
 
       stmt.parent.visitExpression(this, context);
       stmt.getters.forEach(function (getter) {
-        return _this51.visitAllStatements(getter.body, context);
+        return _this50.visitAllStatements(getter.body, context);
       });
 
       if (stmt.constructorMethod) {
@@ -4752,7 +4765,7 @@ var RecursiveAstVisitor = /*#__PURE__*/function () {
       }
 
       stmt.methods.forEach(function (method) {
-        return _this51.visitAllStatements(method.body, context);
+        return _this50.visitAllStatements(method.body, context);
       });
       return stmt;
     }
@@ -4778,22 +4791,12 @@ var RecursiveAstVisitor = /*#__PURE__*/function () {
       return stmt;
     }
   }, {
-    key: "visitCommentStmt",
-    value: function visitCommentStmt(stmt, context) {
-      return stmt;
-    }
-  }, {
-    key: "visitJSDocCommentStmt",
-    value: function visitJSDocCommentStmt(stmt, context) {
-      return stmt;
-    }
-  }, {
     key: "visitAllStatements",
     value: function visitAllStatements(stmts, context) {
-      var _this52 = this;
+      var _this51 = this;
 
       stmts.forEach(function (stmt) {
-        return stmt.visitStatement(_this52, context);
+        return stmt.visitStatement(_this51, context);
       });
     }
   }]);
@@ -4810,16 +4813,16 @@ function findReadVarNames(stmts) {
 var _ReadVarVisitor = /*#__PURE__*/function (_RecursiveAstVisitor) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(_ReadVarVisitor, _RecursiveAstVisitor);
 
-  var _super42 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_ReadVarVisitor);
+  var _super43 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_ReadVarVisitor);
 
   function _ReadVarVisitor() {
-    var _this53;
+    var _this52;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, _ReadVarVisitor);
 
-    _this53 = _super42.apply(this, arguments);
-    _this53.varNames = new Set();
-    return _this53;
+    _this52 = _super43.apply(this, arguments);
+    _this52.varNames = new Set();
+    return _this52;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(_ReadVarVisitor, [{
@@ -4857,16 +4860,16 @@ function collectExternalReferences(stmts) {
 var _FindExternalReferencesVisitor = /*#__PURE__*/function (_RecursiveAstVisitor2) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(_FindExternalReferencesVisitor, _RecursiveAstVisitor2);
 
-  var _super43 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_FindExternalReferencesVisitor);
+  var _super44 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_FindExternalReferencesVisitor);
 
   function _FindExternalReferencesVisitor() {
-    var _this54;
+    var _this53;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, _FindExternalReferencesVisitor);
 
-    _this54 = _super43.apply(this, arguments);
-    _this54.externalReferences = [];
-    return _this54;
+    _this53 = _super44.apply(this, arguments);
+    _this53.externalReferences = [];
+    return _this53;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(_FindExternalReferencesVisitor, [{
@@ -4901,16 +4904,16 @@ function applySourceSpanToExpressionIfNeeded(expr, sourceSpan) {
 var _ApplySourceSpanTransformer = /*#__PURE__*/function (_AstTransformer) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(_ApplySourceSpanTransformer, _AstTransformer);
 
-  var _super44 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_ApplySourceSpanTransformer);
+  var _super45 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_ApplySourceSpanTransformer);
 
   function _ApplySourceSpanTransformer(sourceSpan) {
-    var _this55;
+    var _this54;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, _ApplySourceSpanTransformer);
 
-    _this55 = _super44.call(this);
-    _this55.sourceSpan = sourceSpan;
-    return _this55;
+    _this54 = _super45.call(this);
+    _this54.sourceSpan = sourceSpan;
+    return _this54;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(_ApplySourceSpanTransformer, [{
@@ -4950,6 +4953,17 @@ var _ApplySourceSpanTransformer = /*#__PURE__*/function (_AstTransformer) {
   return _ApplySourceSpanTransformer;
 }(AstTransformer);
 
+function leadingComment(text) {
+  var multiline = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+  var trailingNewline = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : true;
+  return new LeadingComment(text, multiline, trailingNewline);
+}
+
+function jsDocComment() {
+  var tags = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : [];
+  return new JSDocComment(tags);
+}
+
 function variable(name, type, sourceSpan) {
   return new ReadVarExpr(name, type, sourceSpan);
 }
@@ -4960,15 +4974,11 @@ function importExpr(id) {
   return new ExternalExpr(id, null, typeParams, sourceSpan);
 }
 
-function importType(id) {
-  var typeParams = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
-  var typeModifiers = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : null;
+function importType(id, typeParams, typeModifiers) {
   return id != null ? expressionType(importExpr(id, typeParams, null), typeModifiers) : null;
 }
 
-function expressionType(expr) {
-  var typeModifiers = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : null;
-  var typeParams = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : null;
+function expressionType(expr, typeModifiers, typeParams) {
   return new ExpressionType(expr, typeModifiers, typeParams);
 }
 
@@ -5003,8 +5013,8 @@ function fn(params, body, type, sourceSpan, name) {
   return new FunctionExpr(params, body, type, sourceSpan, name);
 }
 
-function ifStmt(condition, thenClause, elseClause) {
-  return new IfStmt(condition, thenClause, elseClause);
+function ifStmt(condition, thenClause, elseClause, sourceSpan, leadingComments) {
+  return new IfStmt(condition, thenClause, elseClause, sourceSpan, leadingComments);
 }
 
 function literal(value, type, sourceSpan) {
@@ -5044,6 +5054,12 @@ function tagToString(tag) {
 
 function serializeTags(tags) {
   if (tags.length === 0) return '';
+
+  if (tags.length === 1 && tags[0].tagName && !tags[0].text) {
+    // The JSDOC comment is a single simple tag: e.g `/** @tagname */`.
+    return "*".concat(tagToString(tags[0]), " ");
+  }
+
   var out = '*\n';
 
   var _iterator = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(tags),
@@ -5052,7 +5068,7 @@ function serializeTags(tags) {
   try {
     for (_iterator.s(); !(_step = _iterator.n()).done;) {
       var tag = _step.value;
-      out += ' *'; // If the tagToString is multi-line, insert " * " prefixes on subsequent lines.
+      out += ' *'; // If the tagToString is multi-line, insert " * " prefixes on lines.
 
       out += tagToString(tag).replace(/\n/g, '\n * ');
       out += '\n';
@@ -5133,20 +5149,20 @@ var ValueTransformer = /*#__PURE__*/function () {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(ValueTransformer, [{
     key: "visitArray",
     value: function visitArray(arr, context) {
-      var _this56 = this;
+      var _this55 = this;
 
       return arr.map(function (value) {
-        return visitValue(value, _this56, context);
+        return visitValue(value, _this55, context);
       });
     }
   }, {
     key: "visitStringMap",
     value: function visitStringMap(map, context) {
-      var _this57 = this;
+      var _this56 = this;
 
       var result = {};
       Object.keys(map).forEach(function (key) {
-        result[key] = visitValue(map[key], _this57, context);
+        result[key] = visitValue(map[key], _this56, context);
       });
       return result;
     }
@@ -5397,17 +5413,17 @@ var POOL_INCLUSION_LENGTH_THRESHOLD_FOR_STRINGS = 50;
 var FixupExpression = /*#__PURE__*/function (_Expression25) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(FixupExpression, _Expression25);
 
-  var _super45 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(FixupExpression);
+  var _super46 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(FixupExpression);
 
   function FixupExpression(resolved) {
-    var _this58;
+    var _this57;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, FixupExpression);
 
-    _this58 = _super45.call(this, resolved.type);
-    _this58.resolved = resolved;
-    _this58.original = resolved;
-    return _this58;
+    _this57 = _super46.call(this, resolved.type);
+    _this57.resolved = resolved;
+    _this57.original = resolved;
+    return _this57;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(FixupExpression, [{
@@ -5583,7 +5599,7 @@ var ConstantPool = /*#__PURE__*/function () {
   }, {
     key: "_getLiteralFactory",
     value: function _getLiteralFactory(key, values, resultMap) {
-      var _this59 = this;
+      var _this58 = this;
 
       var literalFactory = this.literalFactories.get(key);
       var literalFactoryArguments = values.filter(function (e) {
@@ -5592,7 +5608,7 @@ var ConstantPool = /*#__PURE__*/function () {
 
       if (!literalFactory) {
         var resultExpressions = values.map(function (e, index) {
-          return e.isConstant() ? _this59.getConstLiteral(e, true) : variable("a".concat(index));
+          return e.isConstant() ? _this58.getConstLiteral(e, true) : variable("a".concat(index));
         });
         var parameters = resultExpressions.filter(isVariable).map(function (e) {
           return new FnParam(e.name, DYNAMIC_TYPE);
@@ -5732,16 +5748,16 @@ var KeyVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitLiteralArrayExpr",
     value: function visitLiteralArrayExpr(ast, context) {
-      var _this60 = this;
+      var _this59 = this;
 
       return "[".concat(ast.entries.map(function (entry) {
-        return entry.visitExpression(_this60, context);
+        return entry.visitExpression(_this59, context);
       }).join(','), "]");
     }
   }, {
     key: "visitLiteralMapExpr",
     value: function visitLiteralMapExpr(ast, context) {
-      var _this61 = this;
+      var _this60 = this;
 
       var mapKey = function mapKey(entry) {
         var quote = entry.quoted ? '"' : '';
@@ -5749,7 +5765,7 @@ var KeyVisitor = /*#__PURE__*/function () {
       };
 
       var mapEntry = function mapEntry(entry) {
-        return "".concat(mapKey(entry), ":").concat(entry.value.visitExpression(_this61, context));
+        return "".concat(mapKey(entry), ":").concat(entry.value.visitExpression(_this60, context));
       };
 
       return "{".concat(ast.entries.map(mapEntry).join(','));
@@ -6719,10 +6735,6 @@ Identifiers$1.elementEnd = {
   name: 'ɵɵelementEnd',
   moduleName: CORE$1
 };
-Identifiers$1.select = {
-  name: 'ɵɵselect',
-  moduleName: CORE$1
-};
 Identifiers$1.advance = {
   name: 'ɵɵadvance',
   moduleName: CORE$1
@@ -7354,17 +7366,17 @@ function convertMetaToOutput(meta, ctx) {
 }
 
 function typeWithParameters(type, numParams) {
-  var params = null;
-
-  if (numParams > 0) {
-    params = [];
-
-    for (var i = 0; i < numParams; i++) {
-      params.push(DYNAMIC_TYPE);
-    }
+  if (numParams === 0) {
+    return expressionType(type);
   }
 
-  return expressionType(type, null, params);
+  var params = [];
+
+  for (var i = 0; i < numParams; i++) {
+    params.push(DYNAMIC_TYPE);
+  }
+
+  return expressionType(type, undefined, params);
 }
 
 var ANIMATE_SYMBOL_PREFIX = '@';
@@ -7639,13 +7651,38 @@ var ParseSourceFile = function ParseSourceFile(content, url) {
 };
 
 var ParseSourceSpan = /*#__PURE__*/function () {
+  /**
+   * Create an object that holds information about spans of tokens/nodes captured during
+   * lexing/parsing of text.
+   *
+   * @param start
+   * The location of the start of the span (having skipped leading trivia).
+   * Skipping leading trivia makes source-spans more "user friendly", since things like HTML
+   * elements will appear to begin at the start of the opening tag, rather than at the start of any
+   * leading trivia, which could include newlines.
+   *
+   * @param end
+   * The location of the end of the span.
+   *
+   * @param fullStart
+   * The start of the token without skipping the leading trivia.
+   * This is used by tooling that splits tokens further, such as extracting Angular interpolations
+   * from text tokens. Such tooling creates new source-spans relative to the original token's
+   * source-span. If leading trivia characters have been skipped then the new source-spans may be
+   * incorrectly offset.
+   *
+   * @param details
+   * Additional information (such as identifier names) that should be associated with the span.
+   */
   function ParseSourceSpan(start, end) {
-    var details = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : null;
+    var fullStart = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : start;
+    var details = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : null;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ParseSourceSpan);
 
     this.start = start;
     this.end = end;
+    this.fullStart = fullStart;
     this.details = details;
   }
 
@@ -8336,7 +8373,8 @@ var Icu$1 = /*#__PURE__*/function () {
 }();
 
 var TagPlaceholder = /*#__PURE__*/function () {
-  function TagPlaceholder(tag, attrs, startName, closeName, children, isVoid, sourceSpan) {
+  function TagPlaceholder(tag, attrs, startName, closeName, children, isVoid, // TODO sourceSpan should cover all (we need a startSourceSpan and endSourceSpan)
+  sourceSpan, startSourceSpan, endSourceSpan) {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, TagPlaceholder);
 
     this.tag = tag;
@@ -8346,6 +8384,8 @@ var TagPlaceholder = /*#__PURE__*/function () {
     this.children = children;
     this.isVoid = isVoid;
     this.sourceSpan = sourceSpan;
+    this.startSourceSpan = startSourceSpan;
+    this.endSourceSpan = endSourceSpan;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(TagPlaceholder, [{
@@ -8410,21 +8450,21 @@ var CloneVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitContainer",
     value: function visitContainer(container, context) {
-      var _this62 = this;
+      var _this61 = this;
 
       var children = container.children.map(function (n) {
-        return n.visit(_this62, context);
+        return n.visit(_this61, context);
       });
       return new Container(children, container.sourceSpan);
     }
   }, {
     key: "visitIcu",
     value: function visitIcu(icu, context) {
-      var _this63 = this;
+      var _this62 = this;
 
       var cases = {};
       Object.keys(icu.cases).forEach(function (key) {
-        return cases[key] = icu.cases[key].visit(_this63, context);
+        return cases[key] = icu.cases[key].visit(_this62, context);
       });
       var msg = new Icu$1(icu.expression, icu.type, cases, icu.sourceSpan);
       msg.expressionPlaceholder = icu.expressionPlaceholder;
@@ -8433,12 +8473,12 @@ var CloneVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitTagPlaceholder",
     value: function visitTagPlaceholder(ph, context) {
-      var _this64 = this;
+      var _this63 = this;
 
       var children = ph.children.map(function (n) {
-        return n.visit(_this64, context);
+        return n.visit(_this63, context);
       });
-      return new TagPlaceholder(ph.tag, ph.attrs, ph.startName, ph.closeName, children, ph.isVoid, ph.sourceSpan);
+      return new TagPlaceholder(ph.tag, ph.attrs, ph.startName, ph.closeName, children, ph.isVoid, ph.sourceSpan, ph.startSourceSpan, ph.endSourceSpan);
     }
   }, {
     key: "visitPlaceholder",
@@ -8467,28 +8507,28 @@ var RecurseVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitContainer",
     value: function visitContainer(container, context) {
-      var _this65 = this;
+      var _this64 = this;
 
       container.children.forEach(function (child) {
-        return child.visit(_this65);
+        return child.visit(_this64);
       });
     }
   }, {
     key: "visitIcu",
     value: function visitIcu(icu, context) {
-      var _this66 = this;
+      var _this65 = this;
 
       Object.keys(icu.cases).forEach(function (k) {
-        icu.cases[k].visit(_this66);
+        icu.cases[k].visit(_this65);
       });
     }
   }, {
     key: "visitTagPlaceholder",
     value: function visitTagPlaceholder(ph, context) {
-      var _this67 = this;
+      var _this66 = this;
 
       ph.children.forEach(function (child) {
-        return child.visit(_this67);
+        return child.visit(_this66);
       });
     }
   }, {
@@ -8567,29 +8607,29 @@ var _SerializerVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitContainer",
     value: function visitContainer(container, context) {
-      var _this68 = this;
+      var _this67 = this;
 
       return "[".concat(container.children.map(function (child) {
-        return child.visit(_this68);
+        return child.visit(_this67);
       }).join(', '), "]");
     }
   }, {
     key: "visitIcu",
     value: function visitIcu(icu, context) {
-      var _this69 = this;
+      var _this68 = this;
 
       var strCases = Object.keys(icu.cases).map(function (k) {
-        return "".concat(k, " {").concat(icu.cases[k].visit(_this69), "}");
+        return "".concat(k, " {").concat(icu.cases[k].visit(_this68), "}");
       });
       return "{".concat(icu.expression, ", ").concat(icu.type, ", ").concat(strCases.join(', '), "}");
     }
   }, {
     key: "visitTagPlaceholder",
     value: function visitTagPlaceholder(ph, context) {
-      var _this70 = this;
+      var _this69 = this;
 
       return ph.isVoid ? "<ph tag name=\"".concat(ph.startName, "\"/>") : "<ph tag name=\"".concat(ph.startName, "\">").concat(ph.children.map(function (child) {
-        return child.visit(_this70);
+        return child.visit(_this69);
       }).join(', '), "</ph name=\"").concat(ph.closeName, "\">");
     }
   }, {
@@ -8626,21 +8666,21 @@ function serializeNodes(nodes) {
 var _SerializerIgnoreIcuExpVisitor = /*#__PURE__*/function (_SerializerVisitor2) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(_SerializerIgnoreIcuExpVisitor, _SerializerVisitor2);
 
-  var _super46 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_SerializerIgnoreIcuExpVisitor);
+  var _super47 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_SerializerIgnoreIcuExpVisitor);
 
   function _SerializerIgnoreIcuExpVisitor() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, _SerializerIgnoreIcuExpVisitor);
 
-    return _super46.apply(this, arguments);
+    return _super47.apply(this, arguments);
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(_SerializerIgnoreIcuExpVisitor, [{
     key: "visitIcu",
     value: function visitIcu(icu, context) {
-      var _this71 = this;
+      var _this70 = this;
 
       var strCases = Object.keys(icu.cases).map(function (k) {
-        return "".concat(k, " {").concat(icu.cases[k].visit(_this71), "}");
+        return "".concat(k, " {").concat(icu.cases[k].visit(_this70), "}");
       }); // Do not take the expression into account
 
       return "{".concat(icu.type, ", ").concat(strCases.join(', '), "}");
@@ -8999,23 +9039,23 @@ var Serializer = /*#__PURE__*/function () {
 var SimplePlaceholderMapper = /*#__PURE__*/function (_RecurseVisitor) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(SimplePlaceholderMapper, _RecurseVisitor);
 
-  var _super47 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(SimplePlaceholderMapper);
+  var _super48 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(SimplePlaceholderMapper);
 
   // create a mapping from the message
   function SimplePlaceholderMapper(message, mapName) {
-    var _this72;
+    var _this71;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, SimplePlaceholderMapper);
 
-    _this72 = _super47.call(this);
-    _this72.mapName = mapName;
-    _this72.internalToPublic = {};
-    _this72.publicToNextId = {};
-    _this72.publicToInternal = {};
+    _this71 = _super48.call(this);
+    _this71.mapName = mapName;
+    _this71.internalToPublic = {};
+    _this71.publicToNextId = {};
+    _this71.publicToInternal = {};
     message.nodes.forEach(function (node) {
-      return node.visit(Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_assertThisInitialized__WEBPACK_IMPORTED_MODULE_5__["default"])(_this72));
+      return node.visit(Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_assertThisInitialized__WEBPACK_IMPORTED_MODULE_5__["default"])(_this71));
     });
-    return _this72;
+    return _this71;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(SimplePlaceholderMapper, [{
@@ -9095,7 +9135,7 @@ var _Visitor = /*#__PURE__*/function () {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(_Visitor, [{
     key: "visitTag",
     value: function visitTag(tag) {
-      var _this73 = this;
+      var _this72 = this;
 
       var strAttrs = this._serializeAttributes(tag.attrs);
 
@@ -9104,7 +9144,7 @@ var _Visitor = /*#__PURE__*/function () {
       }
 
       var strChildren = tag.children.map(function (node) {
-        return node.visit(_this73);
+        return node.visit(_this72);
       });
       return "<".concat(tag.name).concat(strAttrs, ">").concat(strChildren.join(''), "</").concat(tag.name, ">");
     }
@@ -9146,13 +9186,13 @@ function serialize(nodes) {
 
 var Declaration = /*#__PURE__*/function () {
   function Declaration(unescapedAttrs) {
-    var _this74 = this;
+    var _this73 = this;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Declaration);
 
     this.attrs = {};
     Object.keys(unescapedAttrs).forEach(function (k) {
-      _this74.attrs[k] = escapeXml(unescapedAttrs[k]);
+      _this73.attrs[k] = escapeXml(unescapedAttrs[k]);
     });
   }
 
@@ -9186,7 +9226,7 @@ var Doctype = /*#__PURE__*/function () {
 
 var Tag = /*#__PURE__*/function () {
   function Tag(name) {
-    var _this75 = this;
+    var _this74 = this;
 
     var unescapedAttrs = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
     var children = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : [];
@@ -9197,7 +9237,7 @@ var Tag = /*#__PURE__*/function () {
     this.children = children;
     this.attrs = {};
     Object.keys(unescapedAttrs).forEach(function (k) {
-      _this75.attrs[k] = escapeXml(unescapedAttrs[k]);
+      _this74.attrs[k] = escapeXml(unescapedAttrs[k]);
     });
   }
 
@@ -9231,14 +9271,14 @@ var Text$2 = /*#__PURE__*/function () {
 var CR = /*#__PURE__*/function (_Text$) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(CR, _Text$);
 
-  var _super48 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(CR);
+  var _super49 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(CR);
 
   function CR() {
     var ws = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 0;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, CR);
 
-    return _super48.call(this, "\n".concat(new Array(ws + 1).join(' ')));
+    return _super49.call(this, "\n".concat(new Array(ws + 1).join(' ')));
   }
 
   return CR;
@@ -9270,12 +9310,12 @@ var _DOCTYPE = "<!ELEMENT messagebundle (msg)*>\n<!ATTLIST messagebundle class C
 var Xmb = /*#__PURE__*/function (_Serializer) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Xmb, _Serializer);
 
-  var _super49 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Xmb);
+  var _super50 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Xmb);
 
   function Xmb() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Xmb);
 
-    return _super49.apply(this, arguments);
+    return _super50.apply(this, arguments);
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Xmb, [{
@@ -9342,22 +9382,22 @@ var _Visitor$1 = /*#__PURE__*/function () {
   }, {
     key: "visitContainer",
     value: function visitContainer(container, context) {
-      var _this76 = this;
+      var _this75 = this;
 
       var nodes = [];
       container.children.forEach(function (node) {
-        return nodes.push.apply(nodes, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(node.visit(_this76)));
+        return nodes.push.apply(nodes, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(node.visit(_this75)));
       });
       return nodes;
     }
   }, {
     key: "visitIcu",
     value: function visitIcu(icu, context) {
-      var _this77 = this;
+      var _this76 = this;
 
       var nodes = [new Text$2("{".concat(icu.expressionPlaceholder, ", ").concat(icu.type, ", "))];
       Object.keys(icu.cases).forEach(function (c) {
-        nodes.push.apply(nodes, [new Text$2("".concat(c, " {"))].concat(Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(icu.cases[c].visit(_this77)), [new Text$2("} ")]));
+        nodes.push.apply(nodes, [new Text$2("".concat(c, " {"))].concat(Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(icu.cases[c].visit(_this76)), [new Text$2("} ")]));
       });
       nodes.push(new Text$2("}"));
       return nodes;
@@ -9415,10 +9455,10 @@ var _Visitor$1 = /*#__PURE__*/function () {
     key: "serialize",
     value: function serialize(nodes) {
       var _ref10,
-          _this78 = this;
+          _this77 = this;
 
       return (_ref10 = []).concat.apply(_ref10, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(nodes.map(function (node) {
-        return node.visit(_this78);
+        return node.visit(_this77);
       })));
     }
   }]);
@@ -9445,7 +9485,7 @@ var ExampleVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitTag",
     value: function visitTag(tag) {
-      var _this79 = this;
+      var _this78 = this;
 
       if (tag.name === _PLACEHOLDER_TAG) {
         if (!tag.children || tag.children.length == 0) {
@@ -9454,7 +9494,7 @@ var ExampleVisitor = /*#__PURE__*/function () {
         }
       } else if (tag.children) {
         tag.children.forEach(function (node) {
-          return node.visit(_this79);
+          return node.visit(_this78);
         });
       }
     }
@@ -9687,7 +9727,7 @@ function getTranslationConstPrefix(extra) {
 
 
 function declareI18nVariable(variable) {
-  return new DeclareVarStmt(variable.name, undefined, INFERRED_TYPE, null, variable.sourceSpan);
+  return new DeclareVarStmt(variable.name, undefined, INFERRED_TYPE, undefined, variable.sourceSpan);
 }
 /**
  * @license
@@ -10403,12 +10443,12 @@ function assertInterpolationSymbols(identifier, value) {
   if (value != null && !(Array.isArray(value) && value.length == 2)) {
     throw new Error("Expected '".concat(identifier, "' to be an array, [start, end]."));
   } else if (value != null) {
-    var start = value[0];
+    var _start = value[0];
     var end = value[1]; // Check for unusable interpolation symbols
 
     UNUSABLE_INTERPOLATION_REGEXPS.forEach(function (regexp) {
-      if (regexp.test(start) || regexp.test(end)) {
-        throw new Error("['".concat(start, "', '").concat(end, "'] contains unusable interpolation symbol."));
+      if (regexp.test(_start) || regexp.test(end)) {
+        throw new Error("['".concat(_start, "', '").concat(end, "'] contains unusable interpolation symbol."));
       }
     });
   }
@@ -10531,7 +10571,7 @@ var SourceMapGenerator = /*#__PURE__*/function () {
   }, {
     key: "toJSON",
     value: function toJSON() {
-      var _this80 = this;
+      var _this79 = this;
 
       if (!this.hasMappings) {
         return null;
@@ -10543,7 +10583,7 @@ var SourceMapGenerator = /*#__PURE__*/function () {
       Array.from(this.sourcesContent.keys()).forEach(function (url, i) {
         sourcesIndex.set(url, i);
         sources.push(url);
-        sourcesContent.push(_this80.sourcesContent.get(url) || null);
+        sourcesContent.push(_this79.sourcesContent.get(url) || null);
       });
       var mappings = '';
       var lastCol0 = 0;
@@ -10881,8 +10921,41 @@ var AbstractEmitterVisitor = /*#__PURE__*/function () {
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(AbstractEmitterVisitor, [{
+    key: "printLeadingComments",
+    value: function printLeadingComments(stmt, ctx) {
+      if (stmt.leadingComments === undefined) {
+        return;
+      }
+
+      var _iterator6 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(stmt.leadingComments),
+          _step6;
+
+      try {
+        for (_iterator6.s(); !(_step6 = _iterator6.n()).done;) {
+          var comment = _step6.value;
+
+          if (comment instanceof JSDocComment) {
+            ctx.print(stmt, "/*".concat(comment.toString(), "*/"), comment.trailingNewline);
+          } else {
+            if (comment.multiline) {
+              ctx.print(stmt, "/* ".concat(comment.text, " */"), comment.trailingNewline);
+            } else {
+              comment.text.split('\n').forEach(function (line) {
+                ctx.println(stmt, "// ".concat(line));
+              });
+            }
+          }
+        }
+      } catch (err) {
+        _iterator6.e(err);
+      } finally {
+        _iterator6.f();
+      }
+    }
+  }, {
     key: "visitExpressionStmt",
     value: function visitExpressionStmt(stmt, ctx) {
+      this.printLeadingComments(stmt, ctx);
       stmt.expr.visitExpression(this, ctx);
       ctx.println(stmt, ';');
       return null;
@@ -10890,6 +10963,7 @@ var AbstractEmitterVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitReturnStmt",
     value: function visitReturnStmt(stmt, ctx) {
+      this.printLeadingComments(stmt, ctx);
       ctx.print(stmt, "return ");
       stmt.value.visitExpression(this, ctx);
       ctx.println(stmt, ';');
@@ -10898,6 +10972,7 @@ var AbstractEmitterVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitIfStmt",
     value: function visitIfStmt(stmt, ctx) {
+      this.printLeadingComments(stmt, ctx);
       ctx.print(stmt, "if (");
       stmt.condition.visitExpression(this, ctx);
       ctx.print(stmt, ") {");
@@ -10928,28 +11003,10 @@ var AbstractEmitterVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitThrowStmt",
     value: function visitThrowStmt(stmt, ctx) {
+      this.printLeadingComments(stmt, ctx);
       ctx.print(stmt, "throw ");
       stmt.error.visitExpression(this, ctx);
       ctx.println(stmt, ";");
-      return null;
-    }
-  }, {
-    key: "visitCommentStmt",
-    value: function visitCommentStmt(stmt, ctx) {
-      if (stmt.multiline) {
-        ctx.println(stmt, "/* ".concat(stmt.comment, " */"));
-      } else {
-        stmt.comment.split('\n').forEach(function (line) {
-          ctx.println(stmt, "// ".concat(line));
-        });
-      }
-
-      return null;
-    }
-  }, {
-    key: "visitJSDocCommentStmt",
-    value: function visitJSDocCommentStmt(stmt, ctx) {
-      ctx.println(stmt, "/*".concat(stmt.toString(), "*/"));
       return null;
     }
   }, {
@@ -11277,12 +11334,12 @@ var AbstractEmitterVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitLiteralMapExpr",
     value: function visitLiteralMapExpr(ast, ctx) {
-      var _this81 = this;
+      var _this80 = this;
 
       ctx.print(ast, "{");
       this.visitAllObjects(function (entry) {
-        ctx.print(ast, "".concat(escapeIdentifier(entry.key, _this81._escapeDollarInStrings, entry.quoted), ":"));
-        entry.value.visitExpression(_this81, ctx);
+        ctx.print(ast, "".concat(escapeIdentifier(entry.key, _this80._escapeDollarInStrings, entry.quoted), ":"));
+        entry.value.visitExpression(_this80, ctx);
       }, ast.entries, ctx, ',');
       ctx.print(ast, "}");
       return null;
@@ -11298,10 +11355,10 @@ var AbstractEmitterVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitAllExpressions",
     value: function visitAllExpressions(expressions, ctx, separator) {
-      var _this82 = this;
+      var _this81 = this;
 
       this.visitAllObjects(function (expr) {
-        return expr.visitExpression(_this82, ctx);
+        return expr.visitExpression(_this81, ctx);
       }, expressions, ctx, separator);
     }
   }, {
@@ -11337,10 +11394,10 @@ var AbstractEmitterVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitAllStatements",
     value: function visitAllStatements(statements, ctx) {
-      var _this83 = this;
+      var _this82 = this;
 
       statements.forEach(function (stmt) {
-        return stmt.visitStatement(_this83, ctx);
+        return stmt.visitStatement(_this82, ctx);
       });
     }
   }]);
@@ -11391,18 +11448,18 @@ function _createIndent(count) {
 var AbstractJsEmitterVisitor = /*#__PURE__*/function (_AbstractEmitterVisit) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(AbstractJsEmitterVisitor, _AbstractEmitterVisit);
 
-  var _super50 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(AbstractJsEmitterVisitor);
+  var _super51 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(AbstractJsEmitterVisitor);
 
   function AbstractJsEmitterVisitor() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, AbstractJsEmitterVisitor);
 
-    return _super50.call(this, false);
+    return _super51.call(this, false);
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(AbstractJsEmitterVisitor, [{
     key: "visitDeclareClassStmt",
     value: function visitDeclareClassStmt(stmt, ctx) {
-      var _this84 = this;
+      var _this83 = this;
 
       ctx.pushClass(stmt);
 
@@ -11415,10 +11472,10 @@ var AbstractJsEmitterVisitor = /*#__PURE__*/function (_AbstractEmitterVisit) {
       }
 
       stmt.getters.forEach(function (getter) {
-        return _this84._visitClassGetter(stmt, getter, ctx);
+        return _this83._visitClassGetter(stmt, getter, ctx);
       });
       stmt.methods.forEach(function (method) {
-        return _this84._visitClassMethod(stmt, method, ctx);
+        return _this83._visitClassMethod(stmt, method, ctx);
       });
       ctx.popClass();
       return null;
@@ -11581,7 +11638,7 @@ var AbstractJsEmitterVisitor = /*#__PURE__*/function (_AbstractEmitterVisit) {
   }, {
     key: "visitLocalizedString",
     value: function visitLocalizedString(ast, ctx) {
-      var _this85 = this;
+      var _this84 = this;
 
       // The following convoluted piece of code is effectively the downlevelled equivalent of
       // ```
@@ -11616,7 +11673,7 @@ var AbstractJsEmitterVisitor = /*#__PURE__*/function (_AbstractEmitterVisit) {
       }).join(', '), "])"));
       ast.expressions.forEach(function (expression) {
         ctx.print(ast, ', ');
-        expression.visitExpression(_this85, ctx);
+        expression.visitExpression(_this84, ctx);
       });
       ctx.print(ast, ')');
       return null;
@@ -11765,19 +11822,19 @@ var JitEvaluator = /*#__PURE__*/function () {
 var JitEmitterVisitor = /*#__PURE__*/function (_AbstractJsEmitterVis) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(JitEmitterVisitor, _AbstractJsEmitterVis);
 
-  var _super51 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(JitEmitterVisitor);
+  var _super52 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(JitEmitterVisitor);
 
   function JitEmitterVisitor(reflector) {
-    var _this86;
+    var _this85;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, JitEmitterVisitor);
 
-    _this86 = _super51.call(this);
-    _this86.reflector = reflector;
-    _this86._evalArgNames = [];
-    _this86._evalArgValues = [];
-    _this86._evalExportedVars = [];
-    return _this86;
+    _this85 = _super52.call(this);
+    _this85.reflector = reflector;
+    _this85._evalArgNames = [];
+    _this85._evalArgValues = [];
+    _this85._evalExportedVars = [];
+    return _this85;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(JitEmitterVisitor, [{
@@ -12368,16 +12425,16 @@ var AST = /*#__PURE__*/function () {
 var ASTWithName = /*#__PURE__*/function (_AST) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ASTWithName, _AST);
 
-  var _super52 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ASTWithName);
+  var _super53 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ASTWithName);
 
   function ASTWithName(span, sourceSpan, nameSpan) {
-    var _this87;
+    var _this86;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ASTWithName);
 
-    _this87 = _super52.call(this, span, sourceSpan);
-    _this87.nameSpan = nameSpan;
-    return _this87;
+    _this86 = _super53.call(this, span, sourceSpan);
+    _this86.nameSpan = nameSpan;
+    return _this86;
   }
 
   return ASTWithName;
@@ -12400,18 +12457,18 @@ var ASTWithName = /*#__PURE__*/function (_AST) {
 var Quote = /*#__PURE__*/function (_AST2) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Quote, _AST2);
 
-  var _super53 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Quote);
+  var _super54 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Quote);
 
   function Quote(span, sourceSpan, prefix, uninterpretedExpression, location) {
-    var _this88;
+    var _this87;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Quote);
 
-    _this88 = _super53.call(this, span, sourceSpan);
-    _this88.prefix = prefix;
-    _this88.uninterpretedExpression = uninterpretedExpression;
-    _this88.location = location;
-    return _this88;
+    _this87 = _super54.call(this, span, sourceSpan);
+    _this87.prefix = prefix;
+    _this87.uninterpretedExpression = uninterpretedExpression;
+    _this87.location = location;
+    return _this87;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Quote, [{
@@ -12433,12 +12490,12 @@ var Quote = /*#__PURE__*/function (_AST2) {
 var EmptyExpr = /*#__PURE__*/function (_AST3) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(EmptyExpr, _AST3);
 
-  var _super54 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(EmptyExpr);
+  var _super55 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(EmptyExpr);
 
   function EmptyExpr() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, EmptyExpr);
 
-    return _super54.apply(this, arguments);
+    return _super55.apply(this, arguments);
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(EmptyExpr, [{
@@ -12455,12 +12512,12 @@ var EmptyExpr = /*#__PURE__*/function (_AST3) {
 var ImplicitReceiver = /*#__PURE__*/function (_AST4) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ImplicitReceiver, _AST4);
 
-  var _super55 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ImplicitReceiver);
+  var _super56 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ImplicitReceiver);
 
   function ImplicitReceiver() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ImplicitReceiver);
 
-    return _super55.apply(this, arguments);
+    return _super56.apply(this, arguments);
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(ImplicitReceiver, [{
@@ -12481,16 +12538,16 @@ var ImplicitReceiver = /*#__PURE__*/function (_AST4) {
 var Chain = /*#__PURE__*/function (_AST5) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Chain, _AST5);
 
-  var _super56 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Chain);
+  var _super57 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Chain);
 
   function Chain(span, sourceSpan, expressions) {
-    var _this89;
+    var _this88;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Chain);
 
-    _this89 = _super56.call(this, span, sourceSpan);
-    _this89.expressions = expressions;
-    return _this89;
+    _this88 = _super57.call(this, span, sourceSpan);
+    _this88.expressions = expressions;
+    return _this88;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Chain, [{
@@ -12507,18 +12564,18 @@ var Chain = /*#__PURE__*/function (_AST5) {
 var Conditional = /*#__PURE__*/function (_AST6) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Conditional, _AST6);
 
-  var _super57 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Conditional);
+  var _super58 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Conditional);
 
   function Conditional(span, sourceSpan, condition, trueExp, falseExp) {
-    var _this90;
+    var _this89;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Conditional);
 
-    _this90 = _super57.call(this, span, sourceSpan);
-    _this90.condition = condition;
-    _this90.trueExp = trueExp;
-    _this90.falseExp = falseExp;
-    return _this90;
+    _this89 = _super58.call(this, span, sourceSpan);
+    _this89.condition = condition;
+    _this89.trueExp = trueExp;
+    _this89.falseExp = falseExp;
+    return _this89;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Conditional, [{
@@ -12535,17 +12592,17 @@ var Conditional = /*#__PURE__*/function (_AST6) {
 var PropertyRead = /*#__PURE__*/function (_ASTWithName) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(PropertyRead, _ASTWithName);
 
-  var _super58 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(PropertyRead);
+  var _super59 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(PropertyRead);
 
   function PropertyRead(span, sourceSpan, nameSpan, receiver, name) {
-    var _this91;
+    var _this90;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, PropertyRead);
 
-    _this91 = _super58.call(this, span, sourceSpan, nameSpan);
-    _this91.receiver = receiver;
-    _this91.name = name;
-    return _this91;
+    _this90 = _super59.call(this, span, sourceSpan, nameSpan);
+    _this90.receiver = receiver;
+    _this90.name = name;
+    return _this90;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(PropertyRead, [{
@@ -12562,18 +12619,18 @@ var PropertyRead = /*#__PURE__*/function (_ASTWithName) {
 var PropertyWrite = /*#__PURE__*/function (_ASTWithName2) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(PropertyWrite, _ASTWithName2);
 
-  var _super59 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(PropertyWrite);
+  var _super60 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(PropertyWrite);
 
   function PropertyWrite(span, sourceSpan, nameSpan, receiver, name, value) {
-    var _this92;
+    var _this91;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, PropertyWrite);
 
-    _this92 = _super59.call(this, span, sourceSpan, nameSpan);
-    _this92.receiver = receiver;
-    _this92.name = name;
-    _this92.value = value;
-    return _this92;
+    _this91 = _super60.call(this, span, sourceSpan, nameSpan);
+    _this91.receiver = receiver;
+    _this91.name = name;
+    _this91.value = value;
+    return _this91;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(PropertyWrite, [{
@@ -12590,17 +12647,17 @@ var PropertyWrite = /*#__PURE__*/function (_ASTWithName2) {
 var SafePropertyRead = /*#__PURE__*/function (_ASTWithName3) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(SafePropertyRead, _ASTWithName3);
 
-  var _super60 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(SafePropertyRead);
+  var _super61 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(SafePropertyRead);
 
   function SafePropertyRead(span, sourceSpan, nameSpan, receiver, name) {
-    var _this93;
+    var _this92;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, SafePropertyRead);
 
-    _this93 = _super60.call(this, span, sourceSpan, nameSpan);
-    _this93.receiver = receiver;
-    _this93.name = name;
-    return _this93;
+    _this92 = _super61.call(this, span, sourceSpan, nameSpan);
+    _this92.receiver = receiver;
+    _this92.name = name;
+    return _this92;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(SafePropertyRead, [{
@@ -12617,17 +12674,17 @@ var SafePropertyRead = /*#__PURE__*/function (_ASTWithName3) {
 var KeyedRead = /*#__PURE__*/function (_AST7) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(KeyedRead, _AST7);
 
-  var _super61 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(KeyedRead);
+  var _super62 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(KeyedRead);
 
   function KeyedRead(span, sourceSpan, obj, key) {
-    var _this94;
+    var _this93;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, KeyedRead);
 
-    _this94 = _super61.call(this, span, sourceSpan);
-    _this94.obj = obj;
-    _this94.key = key;
-    return _this94;
+    _this93 = _super62.call(this, span, sourceSpan);
+    _this93.obj = obj;
+    _this93.key = key;
+    return _this93;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(KeyedRead, [{
@@ -12644,18 +12701,18 @@ var KeyedRead = /*#__PURE__*/function (_AST7) {
 var KeyedWrite = /*#__PURE__*/function (_AST8) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(KeyedWrite, _AST8);
 
-  var _super62 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(KeyedWrite);
+  var _super63 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(KeyedWrite);
 
   function KeyedWrite(span, sourceSpan, obj, key, value) {
-    var _this95;
+    var _this94;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, KeyedWrite);
 
-    _this95 = _super62.call(this, span, sourceSpan);
-    _this95.obj = obj;
-    _this95.key = key;
-    _this95.value = value;
-    return _this95;
+    _this94 = _super63.call(this, span, sourceSpan);
+    _this94.obj = obj;
+    _this94.key = key;
+    _this94.value = value;
+    return _this94;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(KeyedWrite, [{
@@ -12672,18 +12729,18 @@ var KeyedWrite = /*#__PURE__*/function (_AST8) {
 var BindingPipe = /*#__PURE__*/function (_ASTWithName4) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(BindingPipe, _ASTWithName4);
 
-  var _super63 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(BindingPipe);
+  var _super64 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(BindingPipe);
 
   function BindingPipe(span, sourceSpan, exp, name, args, nameSpan) {
-    var _this96;
+    var _this95;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, BindingPipe);
 
-    _this96 = _super63.call(this, span, sourceSpan, nameSpan);
-    _this96.exp = exp;
-    _this96.name = name;
-    _this96.args = args;
-    return _this96;
+    _this95 = _super64.call(this, span, sourceSpan, nameSpan);
+    _this95.exp = exp;
+    _this95.name = name;
+    _this95.args = args;
+    return _this95;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(BindingPipe, [{
@@ -12700,16 +12757,16 @@ var BindingPipe = /*#__PURE__*/function (_ASTWithName4) {
 var LiteralPrimitive = /*#__PURE__*/function (_AST9) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(LiteralPrimitive, _AST9);
 
-  var _super64 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LiteralPrimitive);
+  var _super65 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LiteralPrimitive);
 
   function LiteralPrimitive(span, sourceSpan, value) {
-    var _this97;
+    var _this96;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, LiteralPrimitive);
 
-    _this97 = _super64.call(this, span, sourceSpan);
-    _this97.value = value;
-    return _this97;
+    _this96 = _super65.call(this, span, sourceSpan);
+    _this96.value = value;
+    return _this96;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(LiteralPrimitive, [{
@@ -12726,16 +12783,16 @@ var LiteralPrimitive = /*#__PURE__*/function (_AST9) {
 var LiteralArray = /*#__PURE__*/function (_AST10) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(LiteralArray, _AST10);
 
-  var _super65 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LiteralArray);
+  var _super66 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LiteralArray);
 
   function LiteralArray(span, sourceSpan, expressions) {
-    var _this98;
+    var _this97;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, LiteralArray);
 
-    _this98 = _super65.call(this, span, sourceSpan);
-    _this98.expressions = expressions;
-    return _this98;
+    _this97 = _super66.call(this, span, sourceSpan);
+    _this97.expressions = expressions;
+    return _this97;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(LiteralArray, [{
@@ -12752,17 +12809,17 @@ var LiteralArray = /*#__PURE__*/function (_AST10) {
 var LiteralMap = /*#__PURE__*/function (_AST11) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(LiteralMap, _AST11);
 
-  var _super66 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LiteralMap);
+  var _super67 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LiteralMap);
 
   function LiteralMap(span, sourceSpan, keys, values) {
-    var _this99;
+    var _this98;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, LiteralMap);
 
-    _this99 = _super66.call(this, span, sourceSpan);
-    _this99.keys = keys;
-    _this99.values = values;
-    return _this99;
+    _this98 = _super67.call(this, span, sourceSpan);
+    _this98.keys = keys;
+    _this98.values = values;
+    return _this98;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(LiteralMap, [{
@@ -12779,17 +12836,17 @@ var LiteralMap = /*#__PURE__*/function (_AST11) {
 var Interpolation = /*#__PURE__*/function (_AST12) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Interpolation, _AST12);
 
-  var _super67 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Interpolation);
+  var _super68 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Interpolation);
 
   function Interpolation(span, sourceSpan, strings, expressions) {
-    var _this100;
+    var _this99;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Interpolation);
 
-    _this100 = _super67.call(this, span, sourceSpan);
-    _this100.strings = strings;
-    _this100.expressions = expressions;
-    return _this100;
+    _this99 = _super68.call(this, span, sourceSpan);
+    _this99.strings = strings;
+    _this99.expressions = expressions;
+    return _this99;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Interpolation, [{
@@ -12806,18 +12863,18 @@ var Interpolation = /*#__PURE__*/function (_AST12) {
 var Binary = /*#__PURE__*/function (_AST13) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Binary, _AST13);
 
-  var _super68 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Binary);
+  var _super69 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Binary);
 
   function Binary(span, sourceSpan, operation, left, right) {
-    var _this101;
+    var _this100;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Binary);
 
-    _this101 = _super68.call(this, span, sourceSpan);
-    _this101.operation = operation;
-    _this101.left = left;
-    _this101.right = right;
-    return _this101;
+    _this100 = _super69.call(this, span, sourceSpan);
+    _this100.operation = operation;
+    _this100.left = left;
+    _this100.right = right;
+    return _this100;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Binary, [{
@@ -12840,21 +12897,21 @@ var Binary = /*#__PURE__*/function (_AST13) {
 var Unary = /*#__PURE__*/function (_Binary) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Unary, _Binary);
 
-  var _super69 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Unary);
+  var _super70 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Unary);
 
   /**
    * During the deprecation period this constructor is private, to avoid consumers from creating
    * a `Unary` with the fallback properties for `Binary`.
    */
   function Unary(span, sourceSpan, operator, expr, binaryOp, binaryLeft, binaryRight) {
-    var _this102;
+    var _this101;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Unary);
 
-    _this102 = _super69.call(this, span, sourceSpan, binaryOp, binaryLeft, binaryRight);
-    _this102.operator = operator;
-    _this102.expr = expr;
-    return _this102;
+    _this101 = _super70.call(this, span, sourceSpan, binaryOp, binaryLeft, binaryRight);
+    _this101.operator = operator;
+    _this101.expr = expr;
+    return _this101;
   }
   /**
    * Creates a unary minus expression "-x", represented as `Binary` using "0 - x".
@@ -12894,16 +12951,16 @@ var Unary = /*#__PURE__*/function (_Binary) {
 var PrefixNot = /*#__PURE__*/function (_AST14) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(PrefixNot, _AST14);
 
-  var _super70 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(PrefixNot);
+  var _super71 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(PrefixNot);
 
   function PrefixNot(span, sourceSpan, expression) {
-    var _this103;
+    var _this102;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, PrefixNot);
 
-    _this103 = _super70.call(this, span, sourceSpan);
-    _this103.expression = expression;
-    return _this103;
+    _this102 = _super71.call(this, span, sourceSpan);
+    _this102.expression = expression;
+    return _this102;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(PrefixNot, [{
@@ -12920,16 +12977,16 @@ var PrefixNot = /*#__PURE__*/function (_AST14) {
 var NonNullAssert = /*#__PURE__*/function (_AST15) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(NonNullAssert, _AST15);
 
-  var _super71 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(NonNullAssert);
+  var _super72 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(NonNullAssert);
 
   function NonNullAssert(span, sourceSpan, expression) {
-    var _this104;
+    var _this103;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, NonNullAssert);
 
-    _this104 = _super71.call(this, span, sourceSpan);
-    _this104.expression = expression;
-    return _this104;
+    _this103 = _super72.call(this, span, sourceSpan);
+    _this103.expression = expression;
+    return _this103;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(NonNullAssert, [{
@@ -12946,18 +13003,18 @@ var NonNullAssert = /*#__PURE__*/function (_AST15) {
 var MethodCall = /*#__PURE__*/function (_ASTWithName5) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(MethodCall, _ASTWithName5);
 
-  var _super72 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(MethodCall);
+  var _super73 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(MethodCall);
 
   function MethodCall(span, sourceSpan, nameSpan, receiver, name, args) {
-    var _this105;
+    var _this104;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, MethodCall);
 
-    _this105 = _super72.call(this, span, sourceSpan, nameSpan);
-    _this105.receiver = receiver;
-    _this105.name = name;
-    _this105.args = args;
-    return _this105;
+    _this104 = _super73.call(this, span, sourceSpan, nameSpan);
+    _this104.receiver = receiver;
+    _this104.name = name;
+    _this104.args = args;
+    return _this104;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(MethodCall, [{
@@ -12974,18 +13031,18 @@ var MethodCall = /*#__PURE__*/function (_ASTWithName5) {
 var SafeMethodCall = /*#__PURE__*/function (_ASTWithName6) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(SafeMethodCall, _ASTWithName6);
 
-  var _super73 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(SafeMethodCall);
+  var _super74 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(SafeMethodCall);
 
   function SafeMethodCall(span, sourceSpan, nameSpan, receiver, name, args) {
-    var _this106;
+    var _this105;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, SafeMethodCall);
 
-    _this106 = _super73.call(this, span, sourceSpan, nameSpan);
-    _this106.receiver = receiver;
-    _this106.name = name;
-    _this106.args = args;
-    return _this106;
+    _this105 = _super74.call(this, span, sourceSpan, nameSpan);
+    _this105.receiver = receiver;
+    _this105.name = name;
+    _this105.args = args;
+    return _this105;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(SafeMethodCall, [{
@@ -13002,17 +13059,17 @@ var SafeMethodCall = /*#__PURE__*/function (_ASTWithName6) {
 var FunctionCall = /*#__PURE__*/function (_AST16) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(FunctionCall, _AST16);
 
-  var _super74 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(FunctionCall);
+  var _super75 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(FunctionCall);
 
   function FunctionCall(span, sourceSpan, target, args) {
-    var _this107;
+    var _this106;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, FunctionCall);
 
-    _this107 = _super74.call(this, span, sourceSpan);
-    _this107.target = target;
-    _this107.args = args;
-    return _this107;
+    _this106 = _super75.call(this, span, sourceSpan);
+    _this106.target = target;
+    _this106.args = args;
+    return _this106;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(FunctionCall, [{
@@ -13041,19 +13098,19 @@ var AbsoluteSourceSpan = function AbsoluteSourceSpan(start, end) {
 var ASTWithSource = /*#__PURE__*/function (_AST17) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ASTWithSource, _AST17);
 
-  var _super75 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ASTWithSource);
+  var _super76 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ASTWithSource);
 
   function ASTWithSource(ast, source, location, absoluteOffset, errors) {
-    var _this108;
+    var _this107;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ASTWithSource);
 
-    _this108 = _super75.call(this, new ParseSpan(0, source === null ? 0 : source.length), new AbsoluteSourceSpan(absoluteOffset, source === null ? absoluteOffset : absoluteOffset + source.length));
-    _this108.ast = ast;
-    _this108.source = source;
-    _this108.location = location;
-    _this108.errors = errors;
-    return _this108;
+    _this107 = _super76.call(this, new ParseSpan(0, source === null ? 0 : source.length), new AbsoluteSourceSpan(absoluteOffset, source === null ? absoluteOffset : absoluteOffset + source.length));
+    _this107.ast = ast;
+    _this107.source = source;
+    _this107.location = location;
+    _this107.errors = errors;
+    return _this107;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(ASTWithSource, [{
@@ -13240,18 +13297,18 @@ var RecursiveAstVisitor$1 = /*#__PURE__*/function () {
   }, {
     key: "visitAll",
     value: function visitAll(asts, context) {
-      var _iterator6 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(asts),
-          _step6;
+      var _iterator7 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(asts),
+          _step7;
 
       try {
-        for (_iterator6.s(); !(_step6 = _iterator6.n()).done;) {
-          var ast = _step6.value;
+        for (_iterator7.s(); !(_step7 = _iterator7.n()).done;) {
+          var ast = _step7.value;
           this.visit(ast, context);
         }
       } catch (err) {
-        _iterator6.e(err);
+        _iterator7.e(err);
       } finally {
-        _iterator6.f();
+        _iterator7.f();
       }
     }
   }]);
@@ -13991,45 +14048,45 @@ function convertToStatementIfNeeded(mode, expr) {
 var _BuiltinAstConverter = /*#__PURE__*/function (_AstTransformer$) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(_BuiltinAstConverter, _AstTransformer$);
 
-  var _super76 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_BuiltinAstConverter);
+  var _super77 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_BuiltinAstConverter);
 
   function _BuiltinAstConverter(_converterFactory) {
-    var _this109;
+    var _this108;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, _BuiltinAstConverter);
 
-    _this109 = _super76.call(this);
-    _this109._converterFactory = _converterFactory;
-    return _this109;
+    _this108 = _super77.call(this);
+    _this108._converterFactory = _converterFactory;
+    return _this108;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(_BuiltinAstConverter, [{
     key: "visitPipe",
     value: function visitPipe(ast, context) {
-      var _this110 = this;
+      var _this109 = this;
 
       var args = [ast.exp].concat(Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(ast.args)).map(function (ast) {
-        return ast.visit(_this110, context);
+        return ast.visit(_this109, context);
       });
       return new BuiltinFunctionCall(ast.span, ast.sourceSpan, args, this._converterFactory.createPipeConverter(ast.name, args.length));
     }
   }, {
     key: "visitLiteralArray",
     value: function visitLiteralArray(ast, context) {
-      var _this111 = this;
+      var _this110 = this;
 
       var args = ast.expressions.map(function (ast) {
-        return ast.visit(_this111, context);
+        return ast.visit(_this110, context);
       });
       return new BuiltinFunctionCall(ast.span, ast.sourceSpan, args, this._converterFactory.createLiteralArrayConverter(ast.expressions.length));
     }
   }, {
     key: "visitLiteralMap",
     value: function visitLiteralMap(ast, context) {
-      var _this112 = this;
+      var _this111 = this;
 
       var args = ast.values.map(function (ast) {
-        return ast.visit(_this112, context);
+        return ast.visit(_this111, context);
       });
       return new BuiltinFunctionCall(ast.span, ast.sourceSpan, args, this._converterFactory.createLiteralMapConverter(ast.keys));
     }
@@ -14388,10 +14445,10 @@ var _AstToIrVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitAll",
     value: function visitAll(asts, mode) {
-      var _this113 = this;
+      var _this112 = this;
 
       return asts.map(function (ast) {
-        return _this113._visit(ast, mode);
+        return _this112._visit(ast, mode);
       });
     }
   }, {
@@ -14493,10 +14550,10 @@ var _AstToIrVisitor = /*#__PURE__*/function () {
   }, {
     key: "leftMostSafeNode",
     value: function leftMostSafeNode(ast) {
-      var _this114 = this;
+      var _this113 = this;
 
       var visit = function visit(visitor, ast) {
-        return (_this114._nodeMap.get(ast) || ast).visit(visitor);
+        return (_this113._nodeMap.get(ast) || ast).visit(visitor);
       };
 
       return ast.visit({
@@ -14571,10 +14628,10 @@ var _AstToIrVisitor = /*#__PURE__*/function () {
   }, {
     key: "needsTemporary",
     value: function needsTemporary(ast) {
-      var _this115 = this;
+      var _this114 = this;
 
       var visit = function visit(visitor, ast) {
-        return ast && (_this115._nodeMap.get(ast) || ast).visit(visitor);
+        return ast && (_this114._nodeMap.get(ast) || ast).visit(visitor);
       };
 
       var visitSome = function visitSome(visitor, ast) {
@@ -14681,9 +14738,11 @@ var _AstToIrVisitor = /*#__PURE__*/function () {
     key: "convertSourceSpan",
     value: function convertSourceSpan(span) {
       if (this.baseSourceSpan) {
-        var start = this.baseSourceSpan.start.moveBy(span.start);
+        var _start2 = this.baseSourceSpan.start.moveBy(span.start);
+
         var end = this.baseSourceSpan.start.moveBy(span.end);
-        return new ParseSourceSpan(start, end);
+        var fullStart = this.baseSourceSpan.fullStart.moveBy(span.start);
+        return new ParseSourceSpan(_start2, end, fullStart);
       } else {
         return null;
       }
@@ -14755,17 +14814,17 @@ function convertStmtIntoExpression(stmt) {
 var BuiltinFunctionCall = /*#__PURE__*/function (_FunctionCall) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(BuiltinFunctionCall, _FunctionCall);
 
-  var _super77 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(BuiltinFunctionCall);
+  var _super78 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(BuiltinFunctionCall);
 
   function BuiltinFunctionCall(span, sourceSpan, args, converter) {
-    var _this116;
+    var _this115;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, BuiltinFunctionCall);
 
-    _this116 = _super77.call(this, span, sourceSpan, null, args);
-    _this116.args = args;
-    _this116.converter = converter;
-    return _this116;
+    _this115 = _super78.call(this, span, sourceSpan, null, args);
+    _this115.args = args;
+    _this115.converter = converter;
+    return _this115;
   }
 
   return BuiltinFunctionCall;
@@ -15138,16 +15197,16 @@ var ShadowCss = /*#__PURE__*/function () {
   }, {
     key: "_scopeSelectors",
     value: function _scopeSelectors(cssText, scopeSelector, hostSelector) {
-      var _this117 = this;
+      var _this116 = this;
 
       return processRules(cssText, function (rule) {
         var selector = rule.selector;
         var content = rule.content;
 
         if (rule.selector[0] != '@') {
-          selector = _this117._scopeSelector(rule.selector, scopeSelector, hostSelector, _this117.strictStyling);
+          selector = _this116._scopeSelector(rule.selector, scopeSelector, hostSelector, _this116.strictStyling);
         } else if (rule.selector.startsWith('@media') || rule.selector.startsWith('@supports') || rule.selector.startsWith('@page') || rule.selector.startsWith('@document')) {
-          content = _this117._scopeSelectors(rule.content, scopeSelector, hostSelector);
+          content = _this116._scopeSelectors(rule.content, scopeSelector, hostSelector);
         }
 
         return new CssRule(selector, content);
@@ -15156,7 +15215,7 @@ var ShadowCss = /*#__PURE__*/function () {
   }, {
     key: "_scopeSelector",
     value: function _scopeSelector(selector, scopeSelector, hostSelector, strict) {
-      var _this118 = this;
+      var _this117 = this;
 
       return selector.split(',').map(function (part) {
         return part.trim().split(_shadowDeepSelectors);
@@ -15166,8 +15225,8 @@ var ShadowCss = /*#__PURE__*/function () {
             otherParts = _deepParts.slice(1);
 
         var applyScope = function applyScope(shallowPart) {
-          if (_this118._selectorNeedsScoping(shallowPart, scopeSelector)) {
-            return strict ? _this118._applyStrictSelectorScope(shallowPart, scopeSelector, hostSelector) : _this118._applySelectorScope(shallowPart, scopeSelector, hostSelector);
+          if (_this117._selectorNeedsScoping(shallowPart, scopeSelector)) {
+            return strict ? _this117._applyStrictSelectorScope(shallowPart, scopeSelector, hostSelector) : _this117._applySelectorScope(shallowPart, scopeSelector, hostSelector);
           } else {
             return shallowPart;
           }
@@ -15220,7 +15279,7 @@ var ShadowCss = /*#__PURE__*/function () {
   }, {
     key: "_applyStrictSelectorScope",
     value: function _applyStrictSelectorScope(selector, scopeSelector, hostSelector) {
-      var _this119 = this;
+      var _this118 = this;
 
       var isRe = /\[is=([^\]]*)\]/g;
       scopeSelector = scopeSelector.replace(isRe, function (_) {
@@ -15236,7 +15295,7 @@ var ShadowCss = /*#__PURE__*/function () {
         }
 
         if (p.indexOf(_polyfillHostNoCombinator) > -1) {
-          scopedP = _this119._applySimpleSelectorScope(p, scopeSelector, hostSelector);
+          scopedP = _this118._applySimpleSelectorScope(p, scopeSelector, hostSelector);
         } else {
           // remove :host since it should be unnecessary
           var t = p.replace(_polyfillHostRe, '');
@@ -15303,7 +15362,7 @@ var ShadowCss = /*#__PURE__*/function () {
 
 var SafeSelector = /*#__PURE__*/function () {
   function SafeSelector(selector) {
-    var _this120 = this;
+    var _this119 = this;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, SafeSelector);
 
@@ -15312,21 +15371,21 @@ var SafeSelector = /*#__PURE__*/function () {
     // The WS in [attr="va lue"] would otherwise be interpreted as a selector separator.
 
     selector = selector.replace(/(\[[^\]]*\])/g, function (_, keep) {
-      var replaceBy = "__ph-".concat(_this120.index, "__");
+      var replaceBy = "__ph-".concat(_this119.index, "__");
 
-      _this120.placeholders.push(keep);
+      _this119.placeholders.push(keep);
 
-      _this120.index++;
+      _this119.index++;
       return replaceBy;
     }); // Replaces the expression in `:nth-child(2n + 1)` with a placeholder.
     // WS and "+" would otherwise be interpreted as selector separators.
 
     this._content = selector.replace(/(:nth-[-\w]+)(\([^)]+\))/g, function (_, pseudo, exp) {
-      var replaceBy = "__ph-".concat(_this120.index, "__");
+      var replaceBy = "__ph-".concat(_this119.index, "__");
 
-      _this120.placeholders.push(exp);
+      _this119.placeholders.push(exp);
 
-      _this120.index++;
+      _this119.index++;
       return pseudo + replaceBy;
     });
   }
@@ -15334,10 +15393,10 @@ var SafeSelector = /*#__PURE__*/function () {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(SafeSelector, [{
     key: "restore",
     value: function restore(content) {
-      var _this121 = this;
+      var _this120 = this;
 
       return content.replace(/__ph-(\d+)__/g, function (ph, index) {
-        return _this121.placeholders[+index];
+        return _this120.placeholders[+index];
       });
     }
   }, {
@@ -15388,11 +15447,12 @@ function extractCommentsWithHash(input) {
   return input.match(_commentWithHashRe) || [];
 }
 
-var _ruleRe = /(\s*)([^;\{\}]+?)(\s*)((?:{%BLOCK%}?\s*;?)|(?:\s*;))/g;
-var _curlyRe = /([{}])/g;
-var OPEN_CURLY = '{';
-var CLOSE_CURLY = '}';
 var BLOCK_PLACEHOLDER = '%BLOCK%';
+var QUOTE_PLACEHOLDER = '%QUOTED%';
+var _ruleRe = /(\s*)([^;\{\}]+?)(\s*)((?:{%BLOCK%}?\s*;?)|(?:\s*;))/g;
+var _quotedRe = /%QUOTED%/g;
+var CONTENT_PAIRS = new Map([['{', '}']]);
+var QUOTE_PAIRS = new Map([["\"", "\""], ["'", "'"]]);
 
 var CssRule = function CssRule(selector, content) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, CssRule);
@@ -15402,8 +15462,10 @@ var CssRule = function CssRule(selector, content) {
 };
 
 function processRules(input, ruleCallback) {
-  var inputWithEscapedBlocks = escapeBlocks(input);
+  var inputWithEscapedQuotes = escapeBlocks(input, QUOTE_PAIRS, QUOTE_PLACEHOLDER);
+  var inputWithEscapedBlocks = escapeBlocks(inputWithEscapedQuotes.escapedString, CONTENT_PAIRS, BLOCK_PLACEHOLDER);
   var nextBlockIndex = 0;
+  var nextQuoteIndex = 0;
   return inputWithEscapedBlocks.escapedString.replace(_ruleRe, function () {
     var selector = arguments.length <= 2 ? undefined : arguments[2];
     var content = '';
@@ -15418,6 +15480,8 @@ function processRules(input, ruleCallback) {
 
     var rule = ruleCallback(new CssRule(selector, content));
     return "".concat(arguments.length <= 1 ? undefined : arguments[1]).concat(rule.selector).concat(arguments.length <= 3 ? undefined : arguments[3]).concat(contentPrefix).concat(rule.content).concat(suffix);
+  }).replace(_quotedRe, function () {
+    return inputWithEscapedQuotes.blocks[nextQuoteIndex++];
   });
 }
 
@@ -15428,40 +15492,46 @@ var StringWithEscapedBlocks = function StringWithEscapedBlocks(escapedString, bl
   this.blocks = blocks;
 };
 
-function escapeBlocks(input) {
-  var inputParts = input.split(_curlyRe);
+function escapeBlocks(input, charPairs, placeholder) {
   var resultParts = [];
   var escapedBlocks = [];
-  var bracketCount = 0;
-  var currentBlockParts = [];
+  var openCharCount = 0;
+  var nonBlockStartIndex = 0;
+  var blockStartIndex = -1;
+  var openChar;
+  var closeChar;
 
-  for (var partIndex = 0; partIndex < inputParts.length; partIndex++) {
-    var part = inputParts[partIndex];
+  for (var i = 0; i < input.length; i++) {
+    var char = input[i];
 
-    if (part == CLOSE_CURLY) {
-      bracketCount--;
-    }
+    if (char === '\\') {
+      i++;
+    } else if (char === closeChar) {
+      openCharCount--;
 
-    if (bracketCount > 0) {
-      currentBlockParts.push(part);
-    } else {
-      if (currentBlockParts.length > 0) {
-        escapedBlocks.push(currentBlockParts.join(''));
-        resultParts.push(BLOCK_PLACEHOLDER);
-        currentBlockParts = [];
+      if (openCharCount === 0) {
+        escapedBlocks.push(input.substring(blockStartIndex, i));
+        resultParts.push(placeholder);
+        nonBlockStartIndex = i;
+        blockStartIndex = -1;
+        openChar = closeChar = undefined;
       }
-
-      resultParts.push(part);
-    }
-
-    if (part == OPEN_CURLY) {
-      bracketCount++;
+    } else if (char === openChar) {
+      openCharCount++;
+    } else if (openCharCount === 0 && charPairs.has(char)) {
+      openChar = char;
+      closeChar = charPairs.get(char);
+      openCharCount = 1;
+      blockStartIndex = i + 1;
+      resultParts.push(input.substring(nonBlockStartIndex, blockStartIndex));
     }
   }
 
-  if (currentBlockParts.length > 0) {
-    escapedBlocks.push(currentBlockParts.join(''));
-    resultParts.push(BLOCK_PLACEHOLDER);
+  if (blockStartIndex !== -1) {
+    escapedBlocks.push(input.substring(blockStartIndex));
+    resultParts.push(placeholder);
+  } else {
+    resultParts.push(input.substring(nonBlockStartIndex));
   }
 
   return new StringWithEscapedBlocks(resultParts.join(''), escapedBlocks);
@@ -15529,10 +15599,10 @@ var StyleCompiler = /*#__PURE__*/function () {
   }, {
     key: "_compileStyles",
     value: function _compileStyles(outputCtx, comp, stylesheet, shim, isComponentStylesheet) {
-      var _this122 = this;
+      var _this121 = this;
 
       var styleExpressions = stylesheet.styles.map(function (plainStyle) {
-        return literal(_this122._shimIfNeeded(plainStyle, shim));
+        return literal(_this121._shimIfNeeded(plainStyle, shim));
       });
       var dependencies = [];
       stylesheet.styleUrls.forEach(function (styleUrl) {
@@ -15672,16 +15742,16 @@ var NodeWithI18n = function NodeWithI18n(sourceSpan, i18n) {
 var Text$3 = /*#__PURE__*/function (_NodeWithI18n) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Text$3, _NodeWithI18n);
 
-  var _super78 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Text$3);
+  var _super79 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Text$3);
 
   function Text$3(value, sourceSpan, i18n) {
-    var _this123;
+    var _this122;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Text$3);
 
-    _this123 = _super78.call(this, sourceSpan, i18n);
-    _this123.value = value;
-    return _this123;
+    _this122 = _super79.call(this, sourceSpan, i18n);
+    _this122.value = value;
+    return _this122;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Text$3, [{
@@ -15697,19 +15767,19 @@ var Text$3 = /*#__PURE__*/function (_NodeWithI18n) {
 var Expansion = /*#__PURE__*/function (_NodeWithI18n2) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Expansion, _NodeWithI18n2);
 
-  var _super79 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Expansion);
+  var _super80 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Expansion);
 
   function Expansion(switchValue, type, cases, sourceSpan, switchValueSourceSpan, i18n) {
-    var _this124;
+    var _this123;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Expansion);
 
-    _this124 = _super79.call(this, sourceSpan, i18n);
-    _this124.switchValue = switchValue;
-    _this124.type = type;
-    _this124.cases = cases;
-    _this124.switchValueSourceSpan = switchValueSourceSpan;
-    return _this124;
+    _this123 = _super80.call(this, sourceSpan, i18n);
+    _this123.switchValue = switchValue;
+    _this123.type = type;
+    _this123.cases = cases;
+    _this123.switchValueSourceSpan = switchValueSourceSpan;
+    return _this123;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Expansion, [{
@@ -15746,18 +15816,18 @@ var ExpansionCase = /*#__PURE__*/function () {
 var Attribute = /*#__PURE__*/function (_NodeWithI18n3) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Attribute, _NodeWithI18n3);
 
-  var _super80 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Attribute);
+  var _super81 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Attribute);
 
   function Attribute(name, value, sourceSpan, valueSpan, i18n) {
-    var _this125;
+    var _this124;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Attribute);
 
-    _this125 = _super80.call(this, sourceSpan, i18n);
-    _this125.name = name;
-    _this125.value = value;
-    _this125.valueSpan = valueSpan;
-    return _this125;
+    _this124 = _super81.call(this, sourceSpan, i18n);
+    _this124.name = name;
+    _this124.value = value;
+    _this124.valueSpan = valueSpan;
+    return _this124;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Attribute, [{
@@ -15773,10 +15843,10 @@ var Attribute = /*#__PURE__*/function (_NodeWithI18n3) {
 var Element$1 = /*#__PURE__*/function (_NodeWithI18n4) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Element$1, _NodeWithI18n4);
 
-  var _super81 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Element$1);
+  var _super82 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Element$1);
 
   function Element$1(name, attrs, children, sourceSpan) {
-    var _this126;
+    var _this125;
 
     var startSourceSpan = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : null;
     var endSourceSpan = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : null;
@@ -15784,13 +15854,13 @@ var Element$1 = /*#__PURE__*/function (_NodeWithI18n4) {
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Element$1);
 
-    _this126 = _super81.call(this, sourceSpan, i18n);
-    _this126.name = name;
-    _this126.attrs = attrs;
-    _this126.children = children;
-    _this126.startSourceSpan = startSourceSpan;
-    _this126.endSourceSpan = endSourceSpan;
-    return _this126;
+    _this125 = _super82.call(this, sourceSpan, i18n);
+    _this125.name = name;
+    _this125.attrs = attrs;
+    _this125.children = children;
+    _this125.startSourceSpan = startSourceSpan;
+    _this125.endSourceSpan = endSourceSpan;
+    return _this125;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Element$1, [{
@@ -15912,12 +15982,12 @@ function findNode(nodes, position) {
   var visitor = new ( /*#__PURE__*/function (_RecursiveVisitor$) {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(_class, _RecursiveVisitor$);
 
-    var _super82 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_class);
+    var _super83 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_class);
 
     function _class() {
       Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, _class);
 
-      return _super82.apply(this, arguments);
+      return _super83.apply(this, arguments);
     }
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(_class, [{
@@ -15985,16 +16055,16 @@ var Token = function Token(type, parts, sourceSpan) {
 var TokenError = /*#__PURE__*/function (_ParseError) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(TokenError, _ParseError);
 
-  var _super83 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(TokenError);
+  var _super84 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(TokenError);
 
   function TokenError(errorMsg, tokenType, span) {
-    var _this127;
+    var _this126;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, TokenError);
 
-    _this127 = _super83.call(this, span, errorMsg);
-    _this127.tokenType = tokenType;
-    return _this127;
+    _this126 = _super84.call(this, span, errorMsg);
+    _this126.tokenType = tokenType;
+    return _this126;
   }
 
   return TokenError;
@@ -16101,22 +16171,22 @@ var _Tokenizer = /*#__PURE__*/function () {
     key: "tokenize",
     value: function tokenize() {
       while (this._cursor.peek() !== $EOF) {
-        var start = this._cursor.clone();
+        var _start3 = this._cursor.clone();
 
         try {
           if (this._attemptCharCode($LT)) {
             if (this._attemptCharCode($BANG)) {
               if (this._attemptCharCode($LBRACKET)) {
-                this._consumeCdata(start);
+                this._consumeCdata(_start3);
               } else if (this._attemptCharCode($MINUS)) {
-                this._consumeComment(start);
+                this._consumeComment(_start3);
               } else {
-                this._consumeDocType(start);
+                this._consumeDocType(_start3);
               }
             } else if (this._attemptCharCode($SLASH)) {
-              this._consumeTagClose(start);
+              this._consumeTagClose(_start3);
             } else {
-              this._consumeTagOpen(start);
+              this._consumeTagOpen(_start3);
             }
           } else if (!(this._tokenizeIcu && this._tokenizeExpansionForm())) {
             this._consumeText();
@@ -16409,7 +16479,7 @@ var _Tokenizer = /*#__PURE__*/function () {
   }, {
     key: "_consumeComment",
     value: function _consumeComment(start) {
-      var _this128 = this;
+      var _this127 = this;
 
       this._beginToken(TokenType.COMMENT_START, start);
 
@@ -16418,7 +16488,7 @@ var _Tokenizer = /*#__PURE__*/function () {
       this._endToken([]);
 
       this._consumeRawText(false, function () {
-        return _this128._attemptStr('-->');
+        return _this127._attemptStr('-->');
       });
 
       this._beginToken(TokenType.COMMENT_END);
@@ -16430,7 +16500,7 @@ var _Tokenizer = /*#__PURE__*/function () {
   }, {
     key: "_consumeCdata",
     value: function _consumeCdata(start) {
-      var _this129 = this;
+      var _this128 = this;
 
       this._beginToken(TokenType.CDATA_START, start);
 
@@ -16439,7 +16509,7 @@ var _Tokenizer = /*#__PURE__*/function () {
       this._endToken([]);
 
       this._consumeRawText(false, function () {
-        return _this129._attemptStr(']]>');
+        return _this128._attemptStr(']]>');
       });
 
       this._beginToken(TokenType.CDATA_END);
@@ -16559,19 +16629,19 @@ var _Tokenizer = /*#__PURE__*/function () {
   }, {
     key: "_consumeRawTextWithTagClose",
     value: function _consumeRawTextWithTagClose(prefix, tagName, decodeEntities) {
-      var _this130 = this;
+      var _this129 = this;
 
       var textToken = this._consumeRawText(decodeEntities, function () {
-        if (!_this130._attemptCharCode($LT)) return false;
-        if (!_this130._attemptCharCode($SLASH)) return false;
+        if (!_this129._attemptCharCode($LT)) return false;
+        if (!_this129._attemptCharCode($SLASH)) return false;
 
-        _this130._attemptCharCodeUntilFn(isNotWhitespace);
+        _this129._attemptCharCodeUntilFn(isNotWhitespace);
 
-        if (!_this130._attemptStrCaseInsensitive(tagName)) return false;
+        if (!_this129._attemptStrCaseInsensitive(tagName)) return false;
 
-        _this130._attemptCharCodeUntilFn(isNotWhitespace);
+        _this129._attemptCharCodeUntilFn(isNotWhitespace);
 
-        return _this130._attemptCharCode($GT);
+        return _this129._attemptCharCode($GT);
       });
 
       this._beginToken(TokenType.TAG_CLOSE);
@@ -16839,11 +16909,11 @@ var _Tokenizer = /*#__PURE__*/function () {
       }
 
       if (this._interpolationConfig) {
-        var start = this._cursor.clone();
+        var _start4 = this._cursor.clone();
 
         var isInterpolation = this._attemptStr(this._interpolationConfig.start);
 
-        this._cursor = start;
+        this._cursor = _start4;
         return !isInterpolation;
       }
 
@@ -16975,20 +17045,22 @@ var PlainCharacterCursor = /*#__PURE__*/function () {
     key: "getSpan",
     value: function getSpan(start, leadingTriviaCodePoints) {
       start = start || this;
-      var cloned = false;
+      var fullStart = start;
 
       if (leadingTriviaCodePoints) {
         while (this.diff(start) > 0 && leadingTriviaCodePoints.indexOf(start.peek()) !== -1) {
-          if (!cloned) {
+          if (fullStart === start) {
             start = start.clone();
-            cloned = true;
           }
 
           start.advance();
         }
       }
 
-      return new ParseSourceSpan(new ParseLocation(start.file, start.state.offset, start.state.line, start.state.column), new ParseLocation(this.file, this.state.offset, this.state.line, this.state.column));
+      var startLocation = this.locationFromCursor(start);
+      var endLocation = this.locationFromCursor(this);
+      var fullStartLocation = fullStart !== start ? this.locationFromCursor(fullStart) : startLocation;
+      return new ParseSourceSpan(startLocation, endLocation, fullStartLocation);
     }
   }, {
     key: "getChars",
@@ -17025,6 +17097,11 @@ var PlainCharacterCursor = /*#__PURE__*/function () {
     value: function updatePeek(state) {
       state.peek = state.offset >= this.end ? $EOF : this.charAt(state.offset);
     }
+  }, {
+    key: "locationFromCursor",
+    value: function locationFromCursor(cursor) {
+      return new ParseLocation(cursor.file, cursor.state.offset, cursor.state.line, cursor.state.column);
+    }
   }]);
 
   return PlainCharacterCursor;
@@ -17033,22 +17110,22 @@ var PlainCharacterCursor = /*#__PURE__*/function () {
 var EscapedCharacterCursor = /*#__PURE__*/function (_PlainCharacterCursor) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(EscapedCharacterCursor, _PlainCharacterCursor);
 
-  var _super84 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(EscapedCharacterCursor);
+  var _super85 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(EscapedCharacterCursor);
 
   function EscapedCharacterCursor(fileOrCursor, range) {
-    var _this131;
+    var _this130;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, EscapedCharacterCursor);
 
     if (fileOrCursor instanceof EscapedCharacterCursor) {
-      _this131 = _super84.call(this, fileOrCursor);
-      _this131.internalState = Object.assign({}, fileOrCursor.internalState);
+      _this130 = _super85.call(this, fileOrCursor);
+      _this130.internalState = Object.assign({}, fileOrCursor.internalState);
     } else {
-      _this131 = _super84.call(this, fileOrCursor, range);
-      _this131.internalState = _this131.state;
+      _this130 = _super85.call(this, fileOrCursor, range);
+      _this130.internalState = _this130.state;
     }
 
-    return Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_possibleConstructorReturn__WEBPACK_IMPORTED_MODULE_1__["default"])(_this131);
+    return Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_possibleConstructorReturn__WEBPACK_IMPORTED_MODULE_1__["default"])(_this130);
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(EscapedCharacterCursor, [{
@@ -17094,10 +17171,10 @@ var EscapedCharacterCursor = /*#__PURE__*/function (_PlainCharacterCursor) {
   }, {
     key: "processEscapeSequence",
     value: function processEscapeSequence() {
-      var _this132 = this;
+      var _this131 = this;
 
       var peek = function peek() {
-        return _this132.internalState.peek;
+        return _this131.internalState.peek;
       };
 
       if (peek() === $BACKSLASH) {
@@ -17219,16 +17296,16 @@ var CursorError = function CursorError(msg, cursor) {
 var TreeError = /*#__PURE__*/function (_ParseError2) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(TreeError, _ParseError2);
 
-  var _super85 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(TreeError);
+  var _super86 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(TreeError);
 
   function TreeError(elementName, span, msg) {
-    var _this133;
+    var _this132;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, TreeError);
 
-    _this133 = _super85.call(this, span, msg);
-    _this133.elementName = elementName;
-    return _this133;
+    _this132 = _super86.call(this, span, msg);
+    _this132.elementName = elementName;
+    return _this132;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(TreeError, null, [{
@@ -17373,7 +17450,7 @@ var _TreeBuilder = /*#__PURE__*/function () {
         return;
       }
 
-      var sourceSpan = new ParseSourceSpan(token.sourceSpan.start, this._peek.sourceSpan.end);
+      var sourceSpan = new ParseSourceSpan(token.sourceSpan.start, this._peek.sourceSpan.end, token.sourceSpan.fullStart);
 
       this._addToParent(new Expansion(switchValue.parts[0], type.parts[0], cases, sourceSpan, switchValue.sourceSpan));
 
@@ -17409,8 +17486,8 @@ var _TreeBuilder = /*#__PURE__*/function () {
         return null;
       }
 
-      var sourceSpan = new ParseSourceSpan(value.sourceSpan.start, end.sourceSpan.end);
-      var expSourceSpan = new ParseSourceSpan(start.sourceSpan.start, end.sourceSpan.end);
+      var sourceSpan = new ParseSourceSpan(value.sourceSpan.start, end.sourceSpan.end, value.sourceSpan.fullStart);
+      var expSourceSpan = new ParseSourceSpan(start.sourceSpan.start, end.sourceSpan.end, start.sourceSpan.fullStart);
       return new ExpansionCase(value.parts[0], expansionCaseParser.rootNodes, sourceSpan, value.sourceSpan, expSourceSpan);
     }
   }, {
@@ -17509,8 +17586,10 @@ var _TreeBuilder = /*#__PURE__*/function () {
       }
 
       var end = this._peek.sourceSpan.start;
-      var span = new ParseSourceSpan(startTagToken.sourceSpan.start, end);
-      var el = new Element$1(fullName, attrs, [], span, span, undefined);
+      var span = new ParseSourceSpan(startTagToken.sourceSpan.start, end, startTagToken.sourceSpan.fullStart); // Create a separate `startSpan` because `span` may be modified when there is an `end` span.
+
+      var startSpan = new ParseSourceSpan(startTagToken.sourceSpan.start, end, startTagToken.sourceSpan.fullStart);
+      var el = new Element$1(fullName, attrs, [], span, startSpan, undefined);
 
       this._pushElement(el);
 
@@ -17595,7 +17674,7 @@ var _TreeBuilder = /*#__PURE__*/function () {
         end = quoteToken.sourceSpan.end;
       }
 
-      return new Attribute(fullName, value, new ParseSourceSpan(attrName.sourceSpan.start, end), valueSpan);
+      return new Attribute(fullName, value, new ParseSourceSpan(attrName.sourceSpan.start, end, attrName.sourceSpan.fullStart), valueSpan);
     }
   }, {
     key: "_getParentElement",
@@ -17651,12 +17730,12 @@ function lastOnStack(stack, element) {
 var HtmlParser = /*#__PURE__*/function (_Parser) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(HtmlParser, _Parser);
 
-  var _super86 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(HtmlParser);
+  var _super87 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(HtmlParser);
 
   function HtmlParser() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, HtmlParser);
 
-    return _super86.call(this, getHtmlTagDefinition);
+    return _super87.call(this, getHtmlTagDefinition);
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(HtmlParser, [{
@@ -17841,12 +17920,12 @@ var ExpansionResult = function ExpansionResult(nodes, expanded, errors) {
 var ExpansionError = /*#__PURE__*/function (_ParseError3) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ExpansionError, _ParseError3);
 
-  var _super87 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ExpansionError);
+  var _super88 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ExpansionError);
 
   function ExpansionError(span, errorMsg) {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ExpansionError);
 
-    return _super87.call(this, span, errorMsg);
+    return _super88.call(this, span, errorMsg);
   }
 
   return ExpansionError;
@@ -18407,12 +18486,12 @@ var NullTemplateVisitor = /*#__PURE__*/function () {
 var RecursiveTemplateAstVisitor = /*#__PURE__*/function (_NullTemplateVisitor) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(RecursiveTemplateAstVisitor, _NullTemplateVisitor);
 
-  var _super88 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(RecursiveTemplateAstVisitor);
+  var _super89 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(RecursiveTemplateAstVisitor);
 
   function RecursiveTemplateAstVisitor() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, RecursiveTemplateAstVisitor);
 
-    return _super88.call(this);
+    return _super89.call(this);
   } // Nodes with children
 
 
@@ -18501,19 +18580,19 @@ function templateVisitAll(visitor, asts) {
 var ProviderError = /*#__PURE__*/function (_ParseError4) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ProviderError, _ParseError4);
 
-  var _super89 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ProviderError);
+  var _super90 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ProviderError);
 
   function ProviderError(message, span) {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ProviderError);
 
-    return _super89.call(this, span, message);
+    return _super90.call(this, span, message);
   }
 
   return ProviderError;
 }(ParseError);
 
 var ProviderViewContext = function ProviderViewContext(reflector, component) {
-  var _this134 = this;
+  var _this133 = this;
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ProviderViewContext);
 
@@ -18523,15 +18602,15 @@ var ProviderViewContext = function ProviderViewContext(reflector, component) {
   this.viewQueries = _getViewQueries(component);
   this.viewProviders = new Map();
   component.viewProviders.forEach(function (provider) {
-    if (_this134.viewProviders.get(tokenReference(provider.token)) == null) {
-      _this134.viewProviders.set(tokenReference(provider.token), true);
+    if (_this133.viewProviders.get(tokenReference(provider.token)) == null) {
+      _this133.viewProviders.set(tokenReference(provider.token), true);
     }
   });
 };
 
 var ProviderElementContext = /*#__PURE__*/function () {
   function ProviderElementContext(viewContext, _parent, _isViewRoot, _directiveAsts, attrs, refs, isTemplate, contentQueryStartId, _sourceSpan) {
-    var _this135 = this;
+    var _this134 = this;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ProviderElementContext);
 
@@ -18546,7 +18625,7 @@ var ProviderElementContext = /*#__PURE__*/function () {
     this.transformedHasViewContainer = false;
     this._attrs = {};
     attrs.forEach(function (attrAst) {
-      return _this135._attrs[attrAst.name] = attrAst.value;
+      return _this134._attrs[attrAst.name] = attrAst.value;
     });
 
     var directivesMeta = _directiveAsts.map(function (directiveAst) {
@@ -18556,7 +18635,7 @@ var ProviderElementContext = /*#__PURE__*/function () {
     this._allProviders = _resolveProvidersFromDirectives(directivesMeta, _sourceSpan, viewContext.errors);
     this._contentQueries = _getContentQueries(contentQueryStartId, directivesMeta);
     Array.from(this._allProviders.values()).forEach(function (provider) {
-      _this135._addQueryReadsTo(provider.token, provider.token, _this135._queriedTokens);
+      _this134._addQueryReadsTo(provider.token, provider.token, _this134._queriedTokens);
     });
 
     if (isTemplate) {
@@ -18566,11 +18645,11 @@ var ProviderElementContext = /*#__PURE__*/function () {
     }
 
     refs.forEach(function (refAst) {
-      var defaultQueryValue = refAst.value || createTokenForExternalReference(_this135.viewContext.reflector, Identifiers.ElementRef);
+      var defaultQueryValue = refAst.value || createTokenForExternalReference(_this134.viewContext.reflector, Identifiers.ElementRef);
 
-      _this135._addQueryReadsTo({
+      _this134._addQueryReadsTo({
         value: refAst.name
-      }, defaultQueryValue, _this135._queriedTokens);
+      }, defaultQueryValue, _this134._queriedTokens);
     });
 
     if (this._queriedTokens.get(this.viewContext.reflector.resolveExternalReference(Identifiers.ViewContainerRef))) {
@@ -18579,10 +18658,10 @@ var ProviderElementContext = /*#__PURE__*/function () {
 
 
     Array.from(this._allProviders.values()).forEach(function (provider) {
-      var eager = provider.eager || _this135._queriedTokens.get(tokenReference(provider.token));
+      var eager = provider.eager || _this134._queriedTokens.get(tokenReference(provider.token));
 
       if (eager) {
-        _this135._getOrCreateLocalProvider(provider.providerType, provider.token, true);
+        _this134._getOrCreateLocalProvider(provider.providerType, provider.token, true);
       }
     });
   }
@@ -18590,11 +18669,11 @@ var ProviderElementContext = /*#__PURE__*/function () {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(ProviderElementContext, [{
     key: "afterElement",
     value: function afterElement() {
-      var _this136 = this;
+      var _this135 = this;
 
       // collect lazy providers
       Array.from(this._allProviders.values()).forEach(function (provider) {
-        _this136._getOrCreateLocalProvider(provider.providerType, provider.token, false);
+        _this135._getOrCreateLocalProvider(provider.providerType, provider.token, false);
       });
     }
   }, {
@@ -18651,7 +18730,7 @@ var ProviderElementContext = /*#__PURE__*/function () {
   }, {
     key: "_getOrCreateLocalProvider",
     value: function _getOrCreateLocalProvider(requestingProviderType, token, eager) {
-      var _this137 = this;
+      var _this136 = this;
 
       var resolvedProvider = this._allProviders.get(tokenReference(token));
 
@@ -18678,7 +18757,7 @@ var ProviderElementContext = /*#__PURE__*/function () {
         var transformedDeps = undefined;
 
         if (provider.useExisting != null) {
-          var existingDiDep = _this137._getDependency(resolvedProvider.providerType, {
+          var existingDiDep = _this136._getDependency(resolvedProvider.providerType, {
             token: provider.useExisting
           }, eager);
 
@@ -18691,13 +18770,13 @@ var ProviderElementContext = /*#__PURE__*/function () {
         } else if (provider.useFactory) {
           var deps = provider.deps || provider.useFactory.diDeps;
           transformedDeps = deps.map(function (dep) {
-            return _this137._getDependency(resolvedProvider.providerType, dep, eager);
+            return _this136._getDependency(resolvedProvider.providerType, dep, eager);
           });
         } else if (provider.useClass) {
           var _deps = provider.deps || provider.useClass.diDeps;
 
           transformedDeps = _deps.map(function (dep) {
-            return _this137._getDependency(resolvedProvider.providerType, dep, eager);
+            return _this136._getDependency(resolvedProvider.providerType, dep, eager);
           });
         }
 
@@ -18854,7 +18933,7 @@ var ProviderElementContext = /*#__PURE__*/function () {
 
 var NgModuleProviderAnalyzer = /*#__PURE__*/function () {
   function NgModuleProviderAnalyzer(reflector, ngModule, extraProviders, sourceSpan) {
-    var _this138 = this;
+    var _this137 = this;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, NgModuleProviderAnalyzer);
 
@@ -18871,7 +18950,7 @@ var NgModuleProviderAnalyzer = /*#__PURE__*/function () {
         useClass: ngModuleType
       };
 
-      _resolveProviders([ngModuleProvider], ProviderAstType.PublicService, true, sourceSpan, _this138._errors, _this138._allProviders,
+      _resolveProviders([ngModuleProvider], ProviderAstType.PublicService, true, sourceSpan, _this137._errors, _this137._allProviders,
       /* isModule */
       true);
     });
@@ -18886,10 +18965,10 @@ var NgModuleProviderAnalyzer = /*#__PURE__*/function () {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(NgModuleProviderAnalyzer, [{
     key: "parse",
     value: function parse() {
-      var _this139 = this;
+      var _this138 = this;
 
       Array.from(this._allProviders.values()).forEach(function (provider) {
-        _this139._getOrCreateLocalProvider(provider.token, provider.eager);
+        _this138._getOrCreateLocalProvider(provider.token, provider.eager);
       });
 
       if (this._errors.length > 0) {
@@ -18915,7 +18994,7 @@ var NgModuleProviderAnalyzer = /*#__PURE__*/function () {
   }, {
     key: "_getOrCreateLocalProvider",
     value: function _getOrCreateLocalProvider(token, eager) {
-      var _this140 = this;
+      var _this139 = this;
 
       var resolvedProvider = this._allProviders.get(tokenReference(token));
 
@@ -18943,7 +19022,7 @@ var NgModuleProviderAnalyzer = /*#__PURE__*/function () {
         var transformedDeps = undefined;
 
         if (provider.useExisting != null) {
-          var existingDiDep = _this140._getDependency({
+          var existingDiDep = _this139._getDependency({
             token: provider.useExisting
           }, eager, resolvedProvider.sourceSpan);
 
@@ -18956,13 +19035,13 @@ var NgModuleProviderAnalyzer = /*#__PURE__*/function () {
         } else if (provider.useFactory) {
           var deps = provider.deps || provider.useFactory.diDeps;
           transformedDeps = deps.map(function (dep) {
-            return _this140._getDependency(dep, eager, resolvedProvider.sourceSpan);
+            return _this139._getDependency(dep, eager, resolvedProvider.sourceSpan);
           });
         } else if (provider.useClass) {
           var _deps2 = provider.deps || provider.useClass.diDeps;
 
           transformedDeps = _deps2.map(function (dep) {
-            return _this140._getDependency(dep, eager, resolvedProvider.sourceSpan);
+            return _this139._getDependency(dep, eager, resolvedProvider.sourceSpan);
           });
         }
 
@@ -19219,7 +19298,7 @@ var BindingParser = /*#__PURE__*/function () {
   }, {
     key: "createBoundHostProperties",
     value: function createBoundHostProperties(dirMeta, sourceSpan) {
-      var _this141 = this;
+      var _this140 = this;
 
       if (dirMeta.hostProperties) {
         var boundProps = [];
@@ -19227,9 +19306,9 @@ var BindingParser = /*#__PURE__*/function () {
           var expression = dirMeta.hostProperties[propName];
 
           if (typeof expression === 'string') {
-            _this141.parsePropertyBinding(propName, expression, true, sourceSpan, sourceSpan.start.offset, undefined, [], boundProps);
+            _this140.parsePropertyBinding(propName, expression, true, sourceSpan, sourceSpan.start.offset, undefined, [], boundProps);
           } else {
-            _this141._reportError("Value of the host property binding \"".concat(propName, "\" needs to be a string representing an expression but got \"").concat(expression, "\" (").concat(typeof expression, ")"), sourceSpan);
+            _this140._reportError("Value of the host property binding \"".concat(propName, "\" needs to be a string representing an expression but got \"").concat(expression, "\" (").concat(typeof expression, ")"), sourceSpan);
           }
         });
         return boundProps;
@@ -19240,17 +19319,17 @@ var BindingParser = /*#__PURE__*/function () {
   }, {
     key: "createDirectiveHostPropertyAsts",
     value: function createDirectiveHostPropertyAsts(dirMeta, elementSelector, sourceSpan) {
-      var _this142 = this;
+      var _this141 = this;
 
       var boundProps = this.createBoundHostProperties(dirMeta, sourceSpan);
       return boundProps && boundProps.map(function (prop) {
-        return _this142.createBoundElementProperty(elementSelector, prop);
+        return _this141.createBoundElementProperty(elementSelector, prop);
       });
     }
   }, {
     key: "createDirectiveHostEventAsts",
     value: function createDirectiveHostEventAsts(dirMeta, sourceSpan) {
-      var _this143 = this;
+      var _this142 = this;
 
       if (dirMeta.hostListeners) {
         var targetEvents = [];
@@ -19259,9 +19338,9 @@ var BindingParser = /*#__PURE__*/function () {
 
           if (typeof expression === 'string') {
             // TODO: pass a more accurate handlerSpan for this event.
-            _this143.parseEvent(propName, expression, sourceSpan, sourceSpan, [], targetEvents);
+            _this142.parseEvent(propName, expression, sourceSpan, sourceSpan, [], targetEvents);
           } else {
-            _this143._reportError("Value of the host listener \"".concat(propName, "\" needs to be a string representing an expression but got \"").concat(expression, "\" (").concat(typeof expression, ")"), sourceSpan);
+            _this142._reportError("Value of the host listener \"".concat(propName, "\" needs to be a string representing an expression but got \"").concat(expression, "\" (").concat(typeof expression, ")"), sourceSpan);
           }
         });
         return targetEvents;
@@ -19308,12 +19387,12 @@ var BindingParser = /*#__PURE__*/function () {
 
       var bindings = this._parseTemplateBindings(tplKey, tplValue, sourceSpan, absoluteKeyOffset, absoluteValueOffset);
 
-      var _iterator7 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(bindings),
-          _step7;
+      var _iterator8 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(bindings),
+          _step8;
 
       try {
-        for (_iterator7.s(); !(_step7 = _iterator7.n()).done;) {
-          var binding = _step7.value;
+        for (_iterator8.s(); !(_step8 = _iterator8.n()).done;) {
+          var binding = _step8.value;
           // sourceSpan is for the entire HTML attribute. bindingSpan is for a particular
           // binding within the microsyntax expression so it's more narrow than sourceSpan.
           var bindingSpan = moveParseSourceSpan(sourceSpan, binding.sourceSpan);
@@ -19334,9 +19413,9 @@ var BindingParser = /*#__PURE__*/function () {
           }
         }
       } catch (err) {
-        _iterator7.e(err);
+        _iterator8.e(err);
       } finally {
-        _iterator7.f();
+        _iterator8.f();
       }
     }
     /**
@@ -19355,7 +19434,7 @@ var BindingParser = /*#__PURE__*/function () {
   }, {
     key: "_parseTemplateBindings",
     value: function _parseTemplateBindings(tplKey, tplValue, sourceSpan, absoluteKeyOffset, absoluteValueOffset) {
-      var _this144 = this;
+      var _this143 = this;
 
       var sourceInfo = sourceSpan.start.toString();
 
@@ -19366,11 +19445,11 @@ var BindingParser = /*#__PURE__*/function () {
 
         bindingsResult.templateBindings.forEach(function (binding) {
           if (binding.value instanceof ASTWithSource) {
-            _this144._checkPipes(binding.value, sourceSpan);
+            _this143._checkPipes(binding.value, sourceSpan);
           }
         });
         bindingsResult.warnings.forEach(function (warning) {
-          _this144._reportError(warning, sourceSpan, ParseErrorLevel.WARNING);
+          _this143._reportError(warning, sourceSpan, ParseErrorLevel.WARNING);
         });
         return bindingsResult.templateBindings;
       } catch (e) {
@@ -19643,37 +19722,37 @@ var BindingParser = /*#__PURE__*/function () {
   }, {
     key: "_reportExpressionParserErrors",
     value: function _reportExpressionParserErrors(errors, sourceSpan) {
-      var _iterator8 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(errors),
-          _step8;
+      var _iterator9 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(errors),
+          _step9;
 
       try {
-        for (_iterator8.s(); !(_step8 = _iterator8.n()).done;) {
-          var _error = _step8.value;
+        for (_iterator9.s(); !(_step9 = _iterator9.n()).done;) {
+          var _error = _step9.value;
 
           this._reportError(_error.message, sourceSpan);
         }
       } catch (err) {
-        _iterator8.e(err);
+        _iterator9.e(err);
       } finally {
-        _iterator8.f();
+        _iterator9.f();
       }
     } // Make sure all the used pipes are known in `this.pipesByName`
 
   }, {
     key: "_checkPipes",
     value: function _checkPipes(ast, sourceSpan) {
-      var _this145 = this;
+      var _this144 = this;
 
       if (ast && this.pipesByName) {
         var collector = new PipeCollector();
         ast.visit(collector);
         collector.pipes.forEach(function (ast, pipeName) {
-          var pipeMeta = _this145.pipesByName.get(pipeName);
+          var pipeMeta = _this144.pipesByName.get(pipeName);
 
           if (!pipeMeta) {
-            _this145._reportError("The pipe '".concat(pipeName, "' could not be found"), new ParseSourceSpan(sourceSpan.start.moveBy(ast.span.start), sourceSpan.start.moveBy(ast.span.end)));
+            _this144._reportError("The pipe '".concat(pipeName, "' could not be found"), new ParseSourceSpan(sourceSpan.start.moveBy(ast.span.start), sourceSpan.start.moveBy(ast.span.end)));
           } else {
-            _this145._usedPipes.set(pipeName, pipeMeta);
+            _this144._usedPipes.set(pipeName, pipeMeta);
           }
         });
       }
@@ -19706,16 +19785,16 @@ var BindingParser = /*#__PURE__*/function () {
 var PipeCollector = /*#__PURE__*/function (_RecursiveAstVisitor$) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(PipeCollector, _RecursiveAstVisitor$);
 
-  var _super90 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(PipeCollector);
+  var _super91 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(PipeCollector);
 
   function PipeCollector() {
-    var _this146;
+    var _this145;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, PipeCollector);
 
-    _this146 = _super90.apply(this, arguments);
-    _this146.pipes = new Map();
-    return _this146;
+    _this145 = _super91.apply(this, arguments);
+    _this145.pipes = new Map();
+    return _this145;
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(PipeCollector, [{
@@ -19766,7 +19845,7 @@ function moveParseSourceSpan(sourceSpan, absoluteSpan) {
   // The difference of two absolute offsets provide the relative offset
   var startDiff = absoluteSpan.start - sourceSpan.start.offset;
   var endDiff = absoluteSpan.end - sourceSpan.end.offset;
-  return new ParseSourceSpan(sourceSpan.start.moveBy(startDiff), sourceSpan.end.moveBy(endDiff));
+  return new ParseSourceSpan(sourceSpan.start.moveBy(startDiff), sourceSpan.end.moveBy(endDiff), sourceSpan.fullStart.moveBy(startDiff), sourceSpan.details);
 }
 /**
  * @license
@@ -19900,12 +19979,12 @@ function TEXT_CSS_SELECTOR() {
 var TemplateParseError = /*#__PURE__*/function (_ParseError5) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(TemplateParseError, _ParseError5);
 
-  var _super91 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(TemplateParseError);
+  var _super92 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(TemplateParseError);
 
   function TemplateParseError(message, span, level) {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, TemplateParseError);
 
-    return _super91.call(this, span, message, level);
+    return _super92.call(this, span, message, level);
   }
 
   return TemplateParseError;
@@ -20074,7 +20153,7 @@ var TemplateParser = /*#__PURE__*/function () {
 
 var TemplateParseVisitor = /*#__PURE__*/function () {
   function TemplateParseVisitor(reflector, config, providerViewContext, directives, _bindingParser, _schemaRegistry, _schemas, _targetErrors) {
-    var _this147 = this;
+    var _this146 = this;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, TemplateParseVisitor);
 
@@ -20093,9 +20172,9 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
     directives.forEach(function (directive, index) {
       var selector = CssSelector.parse(directive.selector);
 
-      _this147.selectorMatcher.addSelectables(selector, directive);
+      _this146.selectorMatcher.addSelectables(selector, directive);
 
-      _this147.directivesIndex.set(directive, index);
+      _this146.directivesIndex.set(directive, index);
     });
   }
 
@@ -20132,7 +20211,7 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitElement",
     value: function visitElement(element, parent) {
-      var _this148 = this;
+      var _this147 = this;
 
       var queryStartIndex = this.contentQueryStartId;
       var elName = element.name;
@@ -20165,7 +20244,7 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
       element.attrs.forEach(function (attr) {
         var parsedVariables = [];
 
-        var hasBinding = _this148._parseAttr(isTemplateElement, attr, matchableAttrs, elementOrDirectiveProps, events, elementOrDirectiveRefs, elementVars);
+        var hasBinding = _this147._parseAttr(isTemplateElement, attr, matchableAttrs, elementOrDirectiveProps, events, elementOrDirectiveRefs, elementVars);
 
         elementVars.push.apply(elementVars, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(parsedVariables.map(function (v) {
           return VariableAst.fromParsedVariable(v);
@@ -20173,7 +20252,7 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
         var templateValue;
         var templateKey;
 
-        var normalizedName = _this148._normalizeAttributeName(attr.name);
+        var normalizedName = _this147._normalizeAttributeName(attr.name);
 
         if (normalizedName.startsWith(TEMPLATE_ATTR_PREFIX$1)) {
           templateValue = attr.value;
@@ -20184,14 +20263,14 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
 
         if (hasTemplateBinding) {
           if (hasInlineTemplates) {
-            _this148._reportError("Can't have multiple template bindings on one element. Use only one attribute prefixed with *", attr.sourceSpan);
+            _this147._reportError("Can't have multiple template bindings on one element. Use only one attribute prefixed with *", attr.sourceSpan);
           }
 
           hasInlineTemplates = true;
           var _parsedVariables = [];
           var absoluteOffset = (attr.valueSpan || attr.sourceSpan).start.offset;
 
-          _this148._bindingParser.parseInlineTemplateBinding(templateKey, templateValue, attr.sourceSpan, absoluteOffset, templateMatchableAttrs, templateElementOrDirectiveProps, _parsedVariables);
+          _this147._bindingParser.parseInlineTemplateBinding(templateKey, templateValue, attr.sourceSpan, absoluteOffset, templateMatchableAttrs, templateElementOrDirectiveProps, _parsedVariables);
 
           templateElementVars.push.apply(templateElementVars, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(_parsedVariables.map(function (v) {
             return VariableAst.fromParsedVariable(v);
@@ -20200,7 +20279,7 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
 
         if (!hasBinding && !hasTemplateBinding) {
           // don't include the bindings as attributes as well in the AST
-          attrs.push(_this148.visitAttribute(attr, null));
+          attrs.push(_this147.visitAttribute(attr, null));
           matchableAttrs.push([attr.name, attr.value]);
         }
       });
@@ -20368,7 +20447,7 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
   }, {
     key: "_parseDirectives",
     value: function _parseDirectives(selectorMatcher, elementCssSelector) {
-      var _this149 = this;
+      var _this148 = this;
 
       // Need to sort the directives so that we get consistent results throughout,
       // as selectorMatcher uses Maps inside.
@@ -20377,7 +20456,7 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
 
       var matchElement = false;
       selectorMatcher.match(elementCssSelector, function (selector, directive) {
-        directives[_this149.directivesIndex.get(directive)] = directive;
+        directives[_this148.directivesIndex.get(directive)] = directive;
         matchElement = matchElement || selector.hasElementSelector();
       });
       return {
@@ -20390,12 +20469,12 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
   }, {
     key: "_createDirectiveAsts",
     value: function _createDirectiveAsts(isTemplateElement, elementName, directives, props, elementOrDirectiveRefs, elementSourceSpan, targetReferences, targetBoundDirectivePropNames) {
-      var _this150 = this;
+      var _this149 = this;
 
       var matchedReferences = new Set();
       var component = null;
       var directiveAsts = directives.map(function (directive) {
-        var sourceSpan = new ParseSourceSpan(elementSourceSpan.start, elementSourceSpan.end, "Directive ".concat(identifierName(directive.type)));
+        var sourceSpan = new ParseSourceSpan(elementSourceSpan.start, elementSourceSpan.end, elementSourceSpan.fullStart, "Directive ".concat(identifierName(directive.type)));
 
         if (directive.isComponent) {
           component = directive;
@@ -20403,18 +20482,18 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
 
         var directiveProperties = [];
 
-        var boundProperties = _this150._bindingParser.createDirectiveHostPropertyAsts(directive, elementName, sourceSpan);
+        var boundProperties = _this149._bindingParser.createDirectiveHostPropertyAsts(directive, elementName, sourceSpan);
 
         var hostProperties = boundProperties.map(function (prop) {
           return BoundElementPropertyAst.fromBoundProperty(prop);
         }); // Note: We need to check the host properties here as well,
         // as we don't know the element name in the DirectiveWrapperCompiler yet.
 
-        hostProperties = _this150._checkPropertiesInSchema(elementName, hostProperties);
+        hostProperties = _this149._checkPropertiesInSchema(elementName, hostProperties);
 
-        var parsedEvents = _this150._bindingParser.createDirectiveHostEventAsts(directive, sourceSpan);
+        var parsedEvents = _this149._bindingParser.createDirectiveHostEventAsts(directive, sourceSpan);
 
-        _this150._createDirectivePropertyAsts(directive.inputs, props, directiveProperties, targetBoundDirectivePropNames);
+        _this149._createDirectivePropertyAsts(directive.inputs, props, directiveProperties, targetBoundDirectivePropNames);
 
         elementOrDirectiveRefs.forEach(function (elOrDirRef) {
           if (elOrDirRef.value.length === 0 && directive.isComponent || elOrDirRef.isReferenceToDirective(directive)) {
@@ -20425,20 +20504,20 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
         var hostEvents = parsedEvents.map(function (e) {
           return BoundEventAst.fromParsedEvent(e);
         });
-        var contentQueryStartId = _this150.contentQueryStartId;
-        _this150.contentQueryStartId += directive.queries.length;
+        var contentQueryStartId = _this149.contentQueryStartId;
+        _this149.contentQueryStartId += directive.queries.length;
         return new DirectiveAst(directive, directiveProperties, hostProperties, hostEvents, contentQueryStartId, sourceSpan);
       });
       elementOrDirectiveRefs.forEach(function (elOrDirRef) {
         if (elOrDirRef.value.length > 0) {
           if (!matchedReferences.has(elOrDirRef.name)) {
-            _this150._reportError("There is no directive with \"exportAs\" set to \"".concat(elOrDirRef.value, "\""), elOrDirRef.sourceSpan);
+            _this149._reportError("There is no directive with \"exportAs\" set to \"".concat(elOrDirRef.value, "\""), elOrDirRef.sourceSpan);
           }
         } else if (!component) {
           var refToken = null;
 
           if (isTemplateElement) {
-            refToken = createTokenForExternalReference(_this150.reflector, Identifiers.TemplateRef);
+            refToken = createTokenForExternalReference(_this149.reflector, Identifiers.TemplateRef);
           }
 
           targetReferences.push(new ReferenceAst(elOrDirRef.name, refToken, elOrDirRef.value, elOrDirRef.sourceSpan));
@@ -20476,12 +20555,12 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
   }, {
     key: "_createElementPropertyAsts",
     value: function _createElementPropertyAsts(elementName, props, boundDirectivePropNames) {
-      var _this151 = this;
+      var _this150 = this;
 
       var boundElementProps = [];
       props.forEach(function (prop) {
         if (!prop.isLiteral && !boundDirectivePropNames.has(prop.name)) {
-          var boundProp = _this151._bindingParser.createBoundElementProperty(elementName, prop);
+          var boundProp = _this150._bindingParser.createBoundElementProperty(elementName, prop);
 
           boundElementProps.push(BoundElementPropertyAst.fromBoundProperty(boundProp));
         }
@@ -20542,7 +20621,7 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
   }, {
     key: "_assertNoComponentsNorElementBindingsOnTemplate",
     value: function _assertNoComponentsNorElementBindingsOnTemplate(directives, elementProps, sourceSpan) {
-      var _this152 = this;
+      var _this151 = this;
 
       var componentTypeNames = this._findComponentDirectiveNames(directives);
 
@@ -20551,13 +20630,13 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
       }
 
       elementProps.forEach(function (prop) {
-        _this152._reportError("Property binding ".concat(prop.name, " not used by any directive on an embedded template. Make sure that the property name is spelled correctly and all directives are listed in the \"@NgModule.declarations\"."), sourceSpan);
+        _this151._reportError("Property binding ".concat(prop.name, " not used by any directive on an embedded template. Make sure that the property name is spelled correctly and all directives are listed in the \"@NgModule.declarations\"."), sourceSpan);
       });
     }
   }, {
     key: "_assertAllEventsPublishedByDirectives",
     value: function _assertAllEventsPublishedByDirectives(directives, events) {
-      var _this153 = this;
+      var _this152 = this;
 
       var allDirectiveEvents = new Set();
       directives.forEach(function (directive) {
@@ -20568,21 +20647,21 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
       });
       events.forEach(function (event) {
         if (event.target != null || !allDirectiveEvents.has(event.name)) {
-          _this153._reportError("Event binding ".concat(event.fullName, " not emitted by any directive on an embedded template. Make sure that the event name is spelled correctly and all directives are listed in the \"@NgModule.declarations\"."), event.sourceSpan);
+          _this152._reportError("Event binding ".concat(event.fullName, " not emitted by any directive on an embedded template. Make sure that the event name is spelled correctly and all directives are listed in the \"@NgModule.declarations\"."), event.sourceSpan);
         }
       });
     }
   }, {
     key: "_checkPropertiesInSchema",
     value: function _checkPropertiesInSchema(elementName, boundProps) {
-      var _this154 = this;
+      var _this153 = this;
 
       // Note: We can't filter out empty expressions before this method,
       // as we still want to validate them!
       return boundProps.filter(function (boundProp) {
         if (boundProp.type === 0
         /* Property */
-        && !_this154._schemaRegistry.hasProperty(elementName, boundProp.name, _this154._schemas)) {
+        && !_this153._schemaRegistry.hasProperty(elementName, boundProp.name, _this153._schemas)) {
           var errorMsg = "Can't bind to '".concat(boundProp.name, "' since it isn't a known property of '").concat(elementName, "'.");
 
           if (elementName.startsWith('ng-')) {
@@ -20591,7 +20670,7 @@ var TemplateParseVisitor = /*#__PURE__*/function () {
             errorMsg += "\n1. If '".concat(elementName, "' is an Angular component and it has '").concat(boundProp.name, "' input, then verify that it is part of this module.") + "\n2. If '".concat(elementName, "' is a Web Component then add 'CUSTOM_ELEMENTS_SCHEMA' to the '@NgModule.schemas' of this component to suppress this message.") + "\n3. To allow any property add 'NO_ERRORS_SCHEMA' to the '@NgModule.schemas' of this component.";
           }
 
-          _this154._reportError(errorMsg, boundProp.sourceSpan);
+          _this153._reportError(errorMsg, boundProp.sourceSpan);
         }
 
         return !isEmptyExpression(boundProp.value);
@@ -22161,11 +22240,13 @@ function parseIntAutoRadix(text) {
  */
 
 
-var SplitInterpolation = function SplitInterpolation(strings, expressions, offsets) {
+var SplitInterpolation = function SplitInterpolation(strings, stringSpans, expressions, expressionsSpans, offsets) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, SplitInterpolation);
 
   this.strings = strings;
+  this.stringSpans = stringSpans;
   this.expressions = expressions;
+  this.expressionsSpans = expressionsSpans;
   this.offsets = offsets;
 };
 
@@ -22346,45 +22427,97 @@ var Parser$1 = /*#__PURE__*/function () {
       var span = new ParseSpan(0, input == null ? 0 : input.length);
       return new ASTWithSource(new Interpolation(span, span.toAbsolute(absoluteOffset), split.strings, expressions), input, location, absoluteOffset, this.errors);
     }
+    /**
+     * Splits a string of text into "raw" text segments and expressions present in interpolations in
+     * the string.
+     * Returns `null` if there are no interpolations, otherwise a
+     * `SplitInterpolation` with splits that look like
+     *   <raw text> <expression> <raw text> ... <raw text> <expression> <raw text>
+     */
+
   }, {
     key: "splitInterpolation",
     value: function splitInterpolation(input, location) {
       var interpolationConfig = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : DEFAULT_INTERPOLATION_CONFIG;
-
-      var regexp = _getInterpolateRegExp(interpolationConfig);
-
-      var parts = input.split(regexp);
-
-      if (parts.length <= 1) {
-        return null;
-      }
-
       var strings = [];
       var expressions = [];
       var offsets = [];
-      var offset = 0;
+      var stringSpans = [];
+      var expressionSpans = [];
+      var i = 0;
+      var atInterpolation = false;
+      var extendLastString = false;
+      var interpStart = interpolationConfig.start,
+          interpEnd = interpolationConfig.end;
 
-      for (var i = 0; i < parts.length; i++) {
-        var part = parts[i];
+      while (i < input.length) {
+        if (!atInterpolation) {
+          // parse until starting {{
+          var _start5 = i;
+          i = input.indexOf(interpStart, i);
 
-        if (i % 2 === 0) {
-          // fixed string
+          if (i === -1) {
+            i = input.length;
+          }
+
+          var part = input.substring(_start5, i);
           strings.push(part);
-          offset += part.length;
-        } else if (part.trim().length > 0) {
-          offset += interpolationConfig.start.length;
-          expressions.push(part);
-          offsets.push(offset);
-          offset += part.length + interpolationConfig.end.length;
+          stringSpans.push({
+            start: _start5,
+            end: i
+          });
+          atInterpolation = true;
         } else {
-          this._reportError('Blank expressions are not allowed in interpolated strings', input, "at column ".concat(this._findInterpolationErrorColumn(parts, i, interpolationConfig), " in"), location);
+          // parse from starting {{ to ending }}
+          var fullStart = i;
+          var exprStart = fullStart + interpStart.length;
+          var exprEnd = input.indexOf(interpEnd, exprStart);
 
-          expressions.push('$implicit');
-          offsets.push(offset);
+          if (exprEnd === -1) {
+            // Could not find the end of the interpolation; do not parse an expression.
+            // Instead we should extend the content on the last raw string.
+            atInterpolation = false;
+            extendLastString = true;
+            break;
+          }
+
+          var fullEnd = exprEnd + interpEnd.length;
+
+          var _part2 = input.substring(exprStart, exprEnd);
+
+          if (_part2.trim().length > 0) {
+            expressions.push(_part2);
+          } else {
+            this._reportError('Blank expressions are not allowed in interpolated strings', input, "at column ".concat(i, " in"), location);
+
+            expressions.push('$implicit');
+          }
+
+          offsets.push(exprStart);
+          expressionSpans.push({
+            start: fullStart,
+            end: fullEnd
+          });
+          i = fullEnd;
+          atInterpolation = false;
         }
       }
 
-      return new SplitInterpolation(strings, expressions, offsets);
+      if (!atInterpolation) {
+        // If we are now at a text section, add the remaining content as a raw string.
+        if (extendLastString) {
+          strings[strings.length - 1] += input.substring(i);
+          stringSpans[stringSpans.length - 1].end = input.length;
+        } else {
+          strings.push(input.substring(i));
+          stringSpans.push({
+            start: i,
+            end: input.length
+          });
+        }
+      }
+
+      return expressions.length === 0 ? null : new SplitInterpolation(strings, stringSpans, expressions, expressionSpans, offsets);
     }
   }, {
     key: "wrapLiteralPrimitive",
@@ -22448,21 +22581,38 @@ var Parser$1 = /*#__PURE__*/function () {
 var IvyParser = /*#__PURE__*/function (_Parser$) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(IvyParser, _Parser$);
 
-  var _super92 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(IvyParser);
+  var _super93 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(IvyParser);
 
   function IvyParser() {
-    var _this155;
+    var _this154;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, IvyParser);
 
-    _this155 = _super92.apply(this, arguments);
-    _this155.simpleExpressionChecker = IvySimpleExpressionChecker; //
+    _this154 = _super93.apply(this, arguments);
+    _this154.simpleExpressionChecker = IvySimpleExpressionChecker; //
 
-    return _this155;
+    return _this154;
   }
 
   return IvyParser;
 }(Parser$1);
+/** Describes a stateful context an expression parser is in. */
+
+
+var ParseContextFlags;
+
+(function (ParseContextFlags) {
+  ParseContextFlags[ParseContextFlags["None"] = 0] = "None";
+  /**
+   * A Writable context is one in which a value may be written to an lvalue.
+   * For example, after we see a property access, we may expect a write to the
+   * property via the "=" operator.
+   *   prop
+   *        ^ possible "=" after
+   */
+
+  ParseContextFlags[ParseContextFlags["Writable"] = 1] = "Writable";
+})(ParseContextFlags || (ParseContextFlags = {}));
 
 var _ParseAST = /*#__PURE__*/function () {
   function _ParseAST(input, location, absoluteOffset, tokens, inputLength, parseAction, errors, offset) {
@@ -22478,7 +22628,8 @@ var _ParseAST = /*#__PURE__*/function () {
     this.offset = offset;
     this.rparensExpected = 0;
     this.rbracketsExpected = 0;
-    this.rbracesExpected = 0; // Cache of expression start and input indeces to the absolute source span they map to, used to
+    this.rbracesExpected = 0;
+    this.context = ParseContextFlags.None; // Cache of expression start and input indeces to the absolute source span they map to, used to
     // prevent creating superfluous source spans in `sourceSpan`.
     // A serial of the expression start and input index is used for mapping because both are stateful
     // and may change for subsequent expressions visited by the parser.
@@ -22514,6 +22665,18 @@ var _ParseAST = /*#__PURE__*/function () {
     value: function advance() {
       this.index++;
     }
+    /**
+     * Executes a callback in the provided context.
+     */
+
+  }, {
+    key: "withContext",
+    value: function withContext(context, cb) {
+      this.context |= context;
+      var ret = cb();
+      this.context ^= context;
+      return ret;
+    }
   }, {
     key: "consumeOptionalCharacter",
     value: function consumeOptionalCharacter(code) {
@@ -22534,6 +22697,13 @@ var _ParseAST = /*#__PURE__*/function () {
     value: function peekKeywordAs() {
       return this.next.isKeywordAs();
     }
+    /**
+     * Consumes an expected character, otherwise emits an error about the missing expected character
+     * and skips over the token stream until reaching a recoverable point.
+     *
+     * See `this.error` and `this.skip` for more details.
+     */
+
   }, {
     key: "expectCharacter",
     value: function expectCharacter(code) {
@@ -22557,12 +22727,17 @@ var _ParseAST = /*#__PURE__*/function () {
       this.error("Missing expected operator ".concat(operator));
     }
   }, {
+    key: "prettyPrintToken",
+    value: function prettyPrintToken(tok) {
+      return tok === EOF ? 'end of input' : "token ".concat(tok);
+    }
+  }, {
     key: "expectIdentifierOrKeyword",
     value: function expectIdentifierOrKeyword() {
       var n = this.next;
 
       if (!n.isIdentifier() && !n.isKeyword()) {
-        this.error("Unexpected token ".concat(n, ", expected identifier or keyword"));
+        this.error("Unexpected ".concat(this.prettyPrintToken(n), ", expected identifier or keyword"));
         return '';
       }
 
@@ -22575,7 +22750,7 @@ var _ParseAST = /*#__PURE__*/function () {
       var n = this.next;
 
       if (!n.isIdentifier() && !n.isKeyword() && !n.isString()) {
-        this.error("Unexpected token ".concat(n, ", expected identifier, keyword, or string"));
+        this.error("Unexpected ".concat(this.prettyPrintToken(n), ", expected identifier, keyword, or string"));
         return '';
       }
 
@@ -22628,8 +22803,8 @@ var _ParseAST = /*#__PURE__*/function () {
             args.push(this.parseExpression());
           }
 
-          var start = result.span.start;
-          result = new BindingPipe(this.span(start), this.sourceSpan(start), result, name, args, nameSpan);
+          var _start6 = result.span.start;
+          result = new BindingPipe(this.span(_start6), this.sourceSpan(_start6), result, name, args, nameSpan);
         } while (this.consumeOptionalOperator('|'));
       }
 
@@ -22672,8 +22847,8 @@ var _ParseAST = /*#__PURE__*/function () {
 
       while (this.consumeOptionalOperator('||')) {
         var right = this.parseLogicalAnd();
-        var start = result.span.start;
-        result = new Binary(this.span(start), this.sourceSpan(start), '||', result, right);
+        var _start7 = result.span.start;
+        result = new Binary(this.span(_start7), this.sourceSpan(_start7), '||', result, right);
       }
 
       return result;
@@ -22686,8 +22861,8 @@ var _ParseAST = /*#__PURE__*/function () {
 
       while (this.consumeOptionalOperator('&&')) {
         var right = this.parseEquality();
-        var start = result.span.start;
-        result = new Binary(this.span(start), this.sourceSpan(start), '&&', result, right);
+        var _start8 = result.span.start;
+        result = new Binary(this.span(_start8), this.sourceSpan(_start8), '&&', result, right);
       }
 
       return result;
@@ -22708,8 +22883,8 @@ var _ParseAST = /*#__PURE__*/function () {
           case '!==':
             this.advance();
             var right = this.parseRelational();
-            var start = result.span.start;
-            result = new Binary(this.span(start), this.sourceSpan(start), operator, result, right);
+            var _start9 = result.span.start;
+            result = new Binary(this.span(_start9), this.sourceSpan(_start9), operator, result, right);
             continue;
         }
 
@@ -22734,8 +22909,8 @@ var _ParseAST = /*#__PURE__*/function () {
           case '>=':
             this.advance();
             var right = this.parseAdditive();
-            var start = result.span.start;
-            result = new Binary(this.span(start), this.sourceSpan(start), operator, result, right);
+            var _start10 = result.span.start;
+            result = new Binary(this.span(_start10), this.sourceSpan(_start10), operator, result, right);
             continue;
         }
 
@@ -22758,8 +22933,8 @@ var _ParseAST = /*#__PURE__*/function () {
           case '-':
             this.advance();
             var right = this.parseMultiplicative();
-            var start = result.span.start;
-            result = new Binary(this.span(start), this.sourceSpan(start), operator, result, right);
+            var _start11 = result.span.start;
+            result = new Binary(this.span(_start11), this.sourceSpan(_start11), operator, result, right);
             continue;
         }
 
@@ -22783,8 +22958,8 @@ var _ParseAST = /*#__PURE__*/function () {
           case '/':
             this.advance();
             var right = this.parsePrefix();
-            var start = result.span.start;
-            result = new Binary(this.span(start), this.sourceSpan(start), operator, result, right);
+            var _start12 = result.span.start;
+            result = new Binary(this.span(_start12), this.sourceSpan(_start12), operator, result, right);
             continue;
         }
 
@@ -22797,7 +22972,7 @@ var _ParseAST = /*#__PURE__*/function () {
     key: "parsePrefix",
     value: function parsePrefix() {
       if (this.next.type == TokenType$1.Operator) {
-        var start = this.inputIndex;
+        var _start13 = this.inputIndex;
         var operator = this.next.strValue;
         var result;
 
@@ -22805,17 +22980,17 @@ var _ParseAST = /*#__PURE__*/function () {
           case '+':
             this.advance();
             result = this.parsePrefix();
-            return Unary.createPlus(this.span(start), this.sourceSpan(start), result);
+            return Unary.createPlus(this.span(_start13), this.sourceSpan(_start13), result);
 
           case '-':
             this.advance();
             result = this.parsePrefix();
-            return Unary.createMinus(this.span(start), this.sourceSpan(start), result);
+            return Unary.createMinus(this.span(_start13), this.sourceSpan(_start13), result);
 
           case '!':
             this.advance();
             result = this.parsePrefix();
-            return new PrefixNot(this.span(start), this.sourceSpan(start), result);
+            return new PrefixNot(this.span(_start13), this.sourceSpan(_start13), result);
         }
       }
 
@@ -22824,6 +22999,8 @@ var _ParseAST = /*#__PURE__*/function () {
   }, {
     key: "parseCallChain",
     value: function parseCallChain() {
+      var _this155 = this;
+
       var result = this.parsePrimary();
       var resultStart = result.span.start;
 
@@ -22833,17 +23010,27 @@ var _ParseAST = /*#__PURE__*/function () {
         } else if (this.consumeOptionalOperator('?.')) {
           result = this.parseAccessMemberOrMethodCall(result, true);
         } else if (this.consumeOptionalCharacter($LBRACKET)) {
-          this.rbracketsExpected++;
-          var key = this.parsePipe();
-          this.rbracketsExpected--;
-          this.expectCharacter($RBRACKET);
+          this.withContext(ParseContextFlags.Writable, function () {
+            _this155.rbracketsExpected++;
 
-          if (this.consumeOptionalOperator('=')) {
-            var value = this.parseConditional();
-            result = new KeyedWrite(this.span(resultStart), this.sourceSpan(resultStart), result, key, value);
-          } else {
-            result = new KeyedRead(this.span(resultStart), this.sourceSpan(resultStart), result, key);
-          }
+            var key = _this155.parsePipe();
+
+            if (key instanceof EmptyExpr) {
+              _this155.error("Key access cannot be empty");
+            }
+
+            _this155.rbracketsExpected--;
+
+            _this155.expectCharacter($RBRACKET);
+
+            if (_this155.consumeOptionalOperator('=')) {
+              var value = _this155.parseConditional();
+
+              result = new KeyedWrite(_this155.span(resultStart), _this155.sourceSpan(resultStart), result, key, value);
+            } else {
+              result = new KeyedRead(_this155.span(resultStart), _this155.sourceSpan(resultStart), result, key);
+            }
+          });
         } else if (this.consumeOptionalCharacter($LPAREN)) {
           this.rparensExpected++;
           var args = this.parseCallArguments();
@@ -23229,6 +23416,11 @@ var _ParseAST = /*#__PURE__*/function () {
     value: function consumeStatementTerminator() {
       this.consumeOptionalCharacter($SEMICOLON) || this.consumeOptionalCharacter($COMMA);
     }
+    /**
+     * Records an error and skips over the token stream until reaching a recoverable point. See
+     * `this.skip` for more details on token skipping.
+     */
+
   }, {
     key: "error",
     value: function error(message) {
@@ -23242,25 +23434,33 @@ var _ParseAST = /*#__PURE__*/function () {
       var index = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : null;
       if (index == null) index = this.index;
       return index < this.tokens.length ? "at column ".concat(this.tokens[index].index + 1, " in") : "at the end of the expression";
-    } // Error recovery should skip tokens until it encounters a recovery point. skip() treats
-    // the end of input and a ';' as unconditionally a recovery point. It also treats ')',
-    // '}' and ']' as conditional recovery points if one of calling productions is expecting
-    // one of these symbols. This allows skip() to recover from errors such as '(a.) + 1' allowing
-    // more of the AST to be retained (it doesn't skip any tokens as the ')' is retained because
-    // of the '(' begins an '(' <expr> ')' production). The recovery points of grouping symbols
-    // must be conditional as they must be skipped if none of the calling productions are not
-    // expecting the closing token else we will never make progress in the case of an
-    // extraneous group closing symbol (such as a stray ')'). This is not the case for ';' because
-    // parseChain() is always the root production and it expects a ';'.
-    // If a production expects one of these token it increments the corresponding nesting count,
-    // and then decrements it just prior to checking if the token is in the input.
+    }
+    /**
+     * Error recovery should skip tokens until it encounters a recovery point. skip() treats
+     * the end of input and a ';' as unconditionally a recovery point. It also treats ')',
+     * '}' and ']' as conditional recovery points if one of calling productions is expecting
+     * one of these symbols. This allows skip() to recover from errors such as '(a.) + 1' allowing
+     * more of the AST to be retained (it doesn't skip any tokens as the ')' is retained because
+     * of the '(' begins an '(' <expr> ')' production). The recovery points of grouping symbols
+     * must be conditional as they must be skipped if none of the calling productions are not
+     * expecting the closing token else we will never make progress in the case of an
+     * extraneous group closing symbol (such as a stray ')'). This is not the case for ';' because
+     * parseChain() is always the root production and it expects a ';'.
+     *
+     * Furthermore, the presence of a stateful context can add more recovery points.
+     *   - in a `Writable` context, we are able to recover after seeing the `=` operator, which
+     *     signals the presence of an independent rvalue expression following the `=` operator.
+     *
+     * If a production expects one of these token it increments the corresponding nesting count,
+     * and then decrements it just prior to checking if the token is in the input.
+     */
 
   }, {
     key: "skip",
     value: function skip() {
       var n = this.next;
 
-      while (this.index < this.tokens.length && !n.isCharacter($SEMICOLON) && (this.rparensExpected <= 0 || !n.isCharacter($RPAREN)) && (this.rbracesExpected <= 0 || !n.isCharacter($RBRACE)) && (this.rbracketsExpected <= 0 || !n.isCharacter($RBRACKET))) {
+      while (this.index < this.tokens.length && !n.isCharacter($SEMICOLON) && (this.rparensExpected <= 0 || !n.isCharacter($RPAREN)) && (this.rbracesExpected <= 0 || !n.isCharacter($RBRACE)) && (this.rbracketsExpected <= 0 || !n.isCharacter($RBRACKET)) && (!(this.context & ParseContextFlags.Writable) || !n.isOperator('='))) {
         if (this.next.isError()) {
           this.errors.push(new ParserError(this.next.toString(), this.input, this.locationText(), this.location));
         }
@@ -23427,14 +23627,14 @@ var SimpleExpressionChecker = /*#__PURE__*/function () {
 var IvySimpleExpressionChecker = /*#__PURE__*/function (_RecursiveAstVisitor$2) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(IvySimpleExpressionChecker, _RecursiveAstVisitor$2);
 
-  var _super93 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(IvySimpleExpressionChecker);
+  var _super94 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(IvySimpleExpressionChecker);
 
   function IvySimpleExpressionChecker() {
     var _this157;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, IvySimpleExpressionChecker);
 
-    _this157 = _super93.apply(this, arguments);
+    _this157 = _super94.apply(this, arguments);
     _this157.errors = [];
     return _this157;
   }
@@ -23486,18 +23686,18 @@ function SECURITY_SCHEMA() {
 }
 
 function registerContext(ctx, specs) {
-  var _iterator9 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(specs),
-      _step9;
+  var _iterator10 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(specs),
+      _step10;
 
   try {
-    for (_iterator9.s(); !(_step9 = _iterator9.n()).done;) {
-      var spec = _step9.value;
+    for (_iterator10.s(); !(_step10 = _iterator10.n()).done;) {
+      var spec = _step10.value;
       _SECURITY_SCHEMA[spec.toLowerCase()] = ctx;
     }
   } catch (err) {
-    _iterator9.e(err);
+    _iterator10.e(err);
   } finally {
-    _iterator9.f();
+    _iterator10.f();
   }
 }
 /**
@@ -23595,14 +23795,14 @@ var _ATTR_TO_PROP = {
 var DomElementSchemaRegistry = /*#__PURE__*/function (_ElementSchemaRegistr) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(DomElementSchemaRegistry, _ElementSchemaRegistr);
 
-  var _super94 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(DomElementSchemaRegistry);
+  var _super95 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(DomElementSchemaRegistry);
 
   function DomElementSchemaRegistry() {
     var _this158;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, DomElementSchemaRegistry);
 
-    _this158 = _super94.call(this);
+    _this158 = _super95.call(this);
     _this158._schema = {};
     SCHEMA.forEach(function (encodedType) {
       var type = {};
@@ -23898,15 +24098,6 @@ function htmlAstToRender3Ast(htmlNodes, bindingParser) {
   var ivyNodes = visitAll$1(transformer, htmlNodes); // Errors might originate in either the binding parser or the html to ivy transformer
 
   var allErrors = bindingParser.errors.concat(transformer.errors);
-  var errors = allErrors.filter(function (e) {
-    return e.level === ParseErrorLevel.ERROR;
-  });
-
-  if (errors.length > 0) {
-    var errorString = errors.join('\n');
-    throw syntaxError("Template parse errors:\n".concat(errorString), errors);
-  }
-
   return {
     nodes: ivyNodes,
     errors: allErrors,
@@ -23974,12 +24165,12 @@ var HtmlAstToIvyAst = /*#__PURE__*/function () {
 
       var elementHasInlineTemplate = false;
 
-      var _iterator10 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(element.attrs),
-          _step10;
+      var _iterator11 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(element.attrs),
+          _step11;
 
       try {
-        for (_iterator10.s(); !(_step10 = _iterator10.n()).done;) {
-          var attribute = _step10.value;
+        for (_iterator11.s(); !(_step11 = _iterator11.n()).done;) {
+          var attribute = _step11.value;
           var hasBinding = false;
           var normalizedName = normalizeAttributeName(attribute.name); // `*attr` defines template bindings
 
@@ -24019,9 +24210,9 @@ var HtmlAstToIvyAst = /*#__PURE__*/function () {
           }
         }
       } catch (err) {
-        _iterator10.e(err);
+        _iterator11.e(err);
       } finally {
-        _iterator10.f();
+        _iterator11.f();
       }
 
       var children = visitAll$1(preparsedElement.nonBindable ? NON_BINDABLE_VISITOR$1 : this, element.children);
@@ -24949,7 +25140,7 @@ var _I18nVisitor = /*#__PURE__*/function () {
         context.placeholderToContent[closePhName] = "</".concat(el.name, ">");
       }
 
-      var node = new TagPlaceholder(el.name, attrs, startPhName, closePhName, children, isVoid, el.sourceSpan);
+      var node = new TagPlaceholder(el.name, attrs, startPhName, closePhName, children, isVoid, el.sourceSpan, el.startSourceSpan, el.endSourceSpan);
       return context.visitNodeFn(el, node);
     }
   }, {
@@ -25034,10 +25225,12 @@ var _I18nVisitor = /*#__PURE__*/function () {
 
         if (splitInterpolation.strings[i].length) {
           // No need to add empty strings
-          nodes.push(new Text$1(splitInterpolation.strings[i], sourceSpan));
+          var stringSpan = getOffsetSourceSpan(sourceSpan, splitInterpolation.stringSpans[i]);
+          nodes.push(new Text$1(splitInterpolation.strings[i], stringSpan));
         }
 
-        nodes.push(new Placeholder(expression, phName, sourceSpan));
+        var expressionSpan = getOffsetSourceSpan(sourceSpan, splitInterpolation.expressionsSpans[i]);
+        nodes.push(new Placeholder(expression, phName, expressionSpan));
         context.placeholderToContent[phName] = sDelimiter + expression + eDelimiter;
       } // The last index contains no expression
 
@@ -25045,7 +25238,9 @@ var _I18nVisitor = /*#__PURE__*/function () {
       var lastStringIdx = splitInterpolation.strings.length - 1;
 
       if (splitInterpolation.strings[lastStringIdx].length) {
-        nodes.push(new Text$1(splitInterpolation.strings[lastStringIdx], sourceSpan));
+        var _stringSpan = getOffsetSourceSpan(sourceSpan, splitInterpolation.stringSpans[lastStringIdx]);
+
+        nodes.push(new Text$1(splitInterpolation.strings[lastStringIdx], _stringSpan));
       }
 
       return container;
@@ -25054,6 +25249,12 @@ var _I18nVisitor = /*#__PURE__*/function () {
 
   return _I18nVisitor;
 }();
+
+function getOffsetSourceSpan(sourceSpan, _ref14) {
+  var start = _ref14.start,
+      end = _ref14.end;
+  return new ParseSourceSpan(sourceSpan.fullStart.moveBy(start), sourceSpan.fullStart.moveBy(end));
+}
 
 var _CUSTOM_PH_EXP = /\/\/[\s\S]*i18n[\s\S]*\([\s\S]*ph[\s\S]*=[\s\S]*("|')([\s\S]*?)\1[\s\S]*\)/g;
 
@@ -25135,12 +25336,12 @@ var I18nMetaVisitor = /*#__PURE__*/function () {
         var attrs = [];
         var attrsMeta = {};
 
-        var _iterator11 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(element.attrs),
-            _step11;
+        var _iterator12 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(element.attrs),
+            _step12;
 
         try {
-          for (_iterator11.s(); !(_step11 = _iterator11.n()).done;) {
-            var _attr = _step11.value;
+          for (_iterator12.s(); !(_step12 = _iterator12.n()).done;) {
+            var _attr = _step12.value;
 
             if (_attr.name === I18N_ATTR) {
               // root 'i18n' node attribute
@@ -25164,18 +25365,18 @@ var I18nMetaVisitor = /*#__PURE__*/function () {
           } // set i18n meta for attributes
 
         } catch (err) {
-          _iterator11.e(err);
+          _iterator12.e(err);
         } finally {
-          _iterator11.f();
+          _iterator12.f();
         }
 
         if (Object.keys(attrsMeta).length) {
-          var _iterator12 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(attrs),
-              _step12;
+          var _iterator13 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(attrs),
+              _step13;
 
           try {
-            for (_iterator12.s(); !(_step12 = _iterator12.n()).done;) {
-              var attr = _step12.value;
+            for (_iterator13.s(); !(_step13 = _iterator13.n()).done;) {
+              var attr = _step13.value;
               var meta = attrsMeta[attr.name]; // do not create translation for empty attributes
 
               if (meta !== undefined && attr.value) {
@@ -25183,9 +25384,9 @@ var I18nMetaVisitor = /*#__PURE__*/function () {
               }
             }
           } catch (err) {
-            _iterator12.e(err);
+            _iterator13.e(err);
           } finally {
-            _iterator12.f();
+            _iterator13.f();
           }
         }
 
@@ -25326,19 +25527,19 @@ function parseI18nMeta() {
     var descIndex = meta.indexOf(I18N_MEANING_SEPARATOR);
     var meaningAndDesc;
 
-    var _ref14 = idIndex > -1 ? [meta.slice(0, idIndex), meta.slice(idIndex + 2)] : [meta, ''];
+    var _ref15 = idIndex > -1 ? [meta.slice(0, idIndex), meta.slice(idIndex + 2)] : [meta, ''];
 
-    var _ref15 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_4__["default"])(_ref14, 2);
+    var _ref16 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_4__["default"])(_ref15, 2);
 
-    meaningAndDesc = _ref15[0];
-    customId = _ref15[1];
+    meaningAndDesc = _ref16[0];
+    customId = _ref16[1];
 
-    var _ref16 = descIndex > -1 ? [meaningAndDesc.slice(0, descIndex), meaningAndDesc.slice(descIndex + 1)] : ['', meaningAndDesc];
+    var _ref17 = descIndex > -1 ? [meaningAndDesc.slice(0, descIndex), meaningAndDesc.slice(descIndex + 1)] : ['', meaningAndDesc];
 
-    var _ref17 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_4__["default"])(_ref16, 2);
+    var _ref18 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_4__["default"])(_ref17, 2);
 
-    meaning = _ref17[0];
-    description = _ref17[1];
+    meaning = _ref18[0];
+    description = _ref18[1];
   }
 
   return {
@@ -25350,7 +25551,7 @@ function parseI18nMeta() {
 // to a JsDoc statement formatted as expected by the Closure compiler.
 
 
-function i18nMetaToDocStmt(meta) {
+function i18nMetaToJSDoc(meta) {
   var tags = [];
 
   if (meta.description) {
@@ -25371,7 +25572,7 @@ function i18nMetaToDocStmt(meta) {
     });
   }
 
-  return tags.length == 0 ? null : new JSDocCommentStmt(tags);
+  return tags.length == 0 ? null : jsDocComment(tags);
 }
 /** Closure uses `goog.getMsg(message)` to lookup translations */
 
@@ -25392,16 +25593,15 @@ function createGoogleGetMsgStatements(variable$1, message, closureVar, params) {
   // I18N_X = MSG_...;
 
 
-  var statements = [];
-  var jsdocComment = i18nMetaToDocStmt(message);
+  var googGetMsgStmt = closureVar.set(variable(GOOG_GET_MSG).callFn(args)).toConstDecl();
+  var metaComment = i18nMetaToJSDoc(message);
 
-  if (jsdocComment !== null) {
-    statements.push(jsdocComment);
+  if (metaComment !== null) {
+    googGetMsgStmt.addLeadingComment(metaComment);
   }
 
-  statements.push(closureVar.set(variable(GOOG_GET_MSG).callFn(args)).toConstDecl());
-  statements.push(new ExpressionStatement(variable$1.set(closureVar)));
-  return statements;
+  var i18nAssignmentStmt = new ExpressionStatement(variable$1.set(closureVar));
+  return [googGetMsgStmt, i18nAssignmentStmt];
 }
 /**
  * This visitor walks over i18n tree and generates its string representation, including ICUs and
@@ -25477,48 +25677,12 @@ function createLocalizeStatements(variable, message, params) {
 
   var sourceSpan = getSourceSpan(message);
   var expressions = placeHolders.map(function (ph) {
-    return params[ph];
+    return params[ph.text];
   });
   var localizedString$1 = localizedString(message, messageParts, placeHolders, expressions, sourceSpan);
   var variableInitialization = variable.set(localizedString$1);
   return [new ExpressionStatement(variableInitialization)];
 }
-
-var MessagePiece = function MessagePiece(text) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, MessagePiece);
-
-  this.text = text;
-};
-
-var LiteralPiece = /*#__PURE__*/function (_MessagePiece) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(LiteralPiece, _MessagePiece);
-
-  var _super95 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(LiteralPiece);
-
-  function LiteralPiece() {
-    Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, LiteralPiece);
-
-    return _super95.apply(this, arguments);
-  }
-
-  return LiteralPiece;
-}(MessagePiece);
-
-var PlaceholderPiece = /*#__PURE__*/function (_MessagePiece2) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(PlaceholderPiece, _MessagePiece2);
-
-  var _super96 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(PlaceholderPiece);
-
-  function PlaceholderPiece(name) {
-    Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, PlaceholderPiece);
-
-    return _super96.call(this, formatI18nPlaceholderName(name,
-    /* useCamelCase */
-    false));
-  }
-
-  return PlaceholderPiece;
-}(MessagePiece);
 /**
  * This visitor walks over an i18n tree, capturing literal strings and placeholders.
  *
@@ -25538,7 +25702,7 @@ var LocalizeSerializerVisitor = /*#__PURE__*/function () {
         // Two literal pieces in a row means that there was some comment node in-between.
         context[context.length - 1].text += text.value;
       } else {
-        context.push(new LiteralPiece(text.value));
+        context.push(new LiteralPiece(text.value, text.sourceSpan));
       }
     }
   }, {
@@ -25553,31 +25717,40 @@ var LocalizeSerializerVisitor = /*#__PURE__*/function () {
   }, {
     key: "visitIcu",
     value: function visitIcu(icu, context) {
-      context.push(new LiteralPiece(serializeIcuNode(icu)));
+      context.push(new LiteralPiece(serializeIcuNode(icu), icu.sourceSpan));
     }
   }, {
     key: "visitTagPlaceholder",
     value: function visitTagPlaceholder(ph, context) {
       var _this171 = this;
 
-      context.push(new PlaceholderPiece(ph.startName));
+      var _a, _b;
+
+      context.push(this.createPlaceholderPiece(ph.startName, (_a = ph.startSourceSpan) !== null && _a !== void 0 ? _a : ph.sourceSpan));
 
       if (!ph.isVoid) {
         ph.children.forEach(function (child) {
           return child.visit(_this171, context);
         });
-        context.push(new PlaceholderPiece(ph.closeName));
+        context.push(this.createPlaceholderPiece(ph.closeName, (_b = ph.endSourceSpan) !== null && _b !== void 0 ? _b : ph.sourceSpan));
       }
     }
   }, {
     key: "visitPlaceholder",
     value: function visitPlaceholder(ph, context) {
-      context.push(new PlaceholderPiece(ph.name));
+      context.push(this.createPlaceholderPiece(ph.name, ph.sourceSpan));
     }
   }, {
     key: "visitIcuPlaceholder",
     value: function visitIcuPlaceholder(ph, context) {
-      context.push(new PlaceholderPiece(ph.name));
+      context.push(this.createPlaceholderPiece(ph.name, ph.sourceSpan));
+    }
+  }, {
+    key: "createPlaceholderPiece",
+    value: function createPlaceholderPiece(name, sourceSpan) {
+      return new PlaceholderPiece(formatI18nPlaceholderName(name,
+      /* useCamelCase */
+      false), sourceSpan);
     }
   }]);
 
@@ -25605,7 +25778,7 @@ function serializeI18nMessageForLocalize(message) {
 function getSourceSpan(message) {
   var startNode = message.nodes[0];
   var endNode = message.nodes[message.nodes.length - 1];
-  return new ParseSourceSpan(startNode.sourceSpan.start, endNode.sourceSpan.end, startNode.sourceSpan.details);
+  return new ParseSourceSpan(startNode.sourceSpan.start, endNode.sourceSpan.end, startNode.sourceSpan.fullStart, startNode.sourceSpan.details);
 }
 /**
  * Convert the list of serialized MessagePieces into two arrays.
@@ -25624,33 +25797,37 @@ function processMessagePieces(pieces) {
 
   if (pieces[0] instanceof PlaceholderPiece) {
     // The first piece was a placeholder so we need to add an initial empty message part.
-    messageParts.push('');
+    messageParts.push(createEmptyMessagePart(pieces[0].sourceSpan.start));
   }
 
   for (var i = 0; i < pieces.length; i++) {
     var part = pieces[i];
 
     if (part instanceof LiteralPiece) {
-      messageParts.push(part.text);
+      messageParts.push(part);
     } else {
-      placeHolders.push(part.text);
+      placeHolders.push(part);
 
       if (pieces[i - 1] instanceof PlaceholderPiece) {
         // There were two placeholders in a row, so we need to add an empty message part.
-        messageParts.push('');
+        messageParts.push(createEmptyMessagePart(pieces[i - 1].sourceSpan.end));
       }
     }
   }
 
   if (pieces[pieces.length - 1] instanceof PlaceholderPiece) {
     // The last piece was a placeholder so we need to add a final empty message part.
-    messageParts.push('');
+    messageParts.push(createEmptyMessagePart(pieces[pieces.length - 1].sourceSpan.end));
   }
 
   return {
     messageParts: messageParts,
     placeHolders: placeHolders
   };
+}
+
+function createEmptyMessagePart(location) {
+  return new LiteralPiece('', new ParseSourceSpan(location, location));
 }
 /**
  * @license
@@ -26317,12 +26494,12 @@ var TemplateDefinitionBuilder = /*#__PURE__*/function () {
 
       var isNgContainer$1 = isNgContainer(element.name); // Handle styling, i18n, ngNonBindable attributes
 
-      var _iterator13 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(element.attributes),
-          _step13;
+      var _iterator14 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(element.attributes),
+          _step14;
 
       try {
-        for (_iterator13.s(); !(_step13 = _iterator13.n()).done;) {
-          var attr = _step13.value;
+        for (_iterator14.s(); !(_step14 = _iterator14.n()).done;) {
+          var attr = _step14.value;
           var name = attr.name,
               value = attr.value;
 
@@ -26338,9 +26515,9 @@ var TemplateDefinitionBuilder = /*#__PURE__*/function () {
         } // Match directives on non i18n attributes
 
       } catch (err) {
-        _iterator13.e(err);
+        _iterator14.e(err);
       } finally {
-        _iterator13.f();
+        _iterator14.f();
       }
 
       this.matchDirectives(element.name, element); // Regular element or ng-container creation mode
@@ -26626,7 +26803,7 @@ var TemplateDefinitionBuilder = /*#__PURE__*/function () {
       this._nestedTemplateFns.push(function () {
         var templateFunctionExpr = templateVisitor.buildTemplateFunction(template.children, template.variables, _this180._ngContentReservedSlots.length + _this180._ngContentSelectorsOffset, template.i18n);
 
-        _this180.constantPool.statements.push(templateFunctionExpr.toDeclStmt(templateName, null));
+        _this180.constantPool.statements.push(templateFunctionExpr.toDeclStmt(templateName));
 
         if (templateVisitor._ngContentReservedSlots.length) {
           var _this180$_ngContentRe;
@@ -27222,14 +27399,14 @@ var TemplateDefinitionBuilder = /*#__PURE__*/function () {
 var ValueConverter = /*#__PURE__*/function (_AstMemoryEfficientTr) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ValueConverter, _AstMemoryEfficientTr);
 
-  var _super97 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ValueConverter);
+  var _super96 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ValueConverter);
 
   function ValueConverter(constantPool, allocateSlot, allocatePureFunctionSlots, definePipe) {
     var _this187;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ValueConverter);
 
-    _this187 = _super97.call(this);
+    _this187 = _super96.call(this);
     _this187.constantPool = constantPool;
     _this187.allocateSlot = allocateSlot;
     _this187.allocatePureFunctionSlots = allocatePureFunctionSlots;
@@ -28120,20 +28297,20 @@ function compileComponentFromMetadata(meta, constantPool, bindingParser) {
   if (meta.directives.length > 0) {
     var matcher = new SelectorMatcher();
 
-    var _iterator14 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(meta.directives),
-        _step14;
+    var _iterator15 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(meta.directives),
+        _step15;
 
     try {
-      for (_iterator14.s(); !(_step14 = _iterator14.n()).done;) {
-        var _step14$value = _step14.value,
-            _selector = _step14$value.selector,
-            _expression = _step14$value.expression;
+      for (_iterator15.s(); !(_step15 = _iterator15.n()).done;) {
+        var _step15$value = _step15.value,
+            _selector = _step15$value.selector,
+            _expression = _step15$value.expression;
         matcher.addSelectables(CssSelector.parse(_selector), _expression);
       }
     } catch (err) {
-      _iterator14.e(err);
+      _iterator15.e(err);
     } finally {
-      _iterator14.f();
+      _iterator15.f();
     }
 
     directiveMatcher = matcher;
@@ -28393,19 +28570,19 @@ function prepareQueryParams(query, constantPool) {
 function convertAttributesToExpressions(attributes) {
   var values = [];
 
-  var _iterator15 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(Object.getOwnPropertyNames(attributes)),
-      _step15;
+  var _iterator16 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(Object.getOwnPropertyNames(attributes)),
+      _step16;
 
   try {
-    for (_iterator15.s(); !(_step15 = _iterator15.n()).done;) {
-      var key = _step15.value;
+    for (_iterator16.s(); !(_step16 = _iterator16.n()).done;) {
+      var key = _step16.value;
       var value = attributes[key];
       values.push(literal(key), value);
     }
   } catch (err) {
-    _iterator15.e(err);
+    _iterator16.e(err);
   } finally {
-    _iterator15.f();
+    _iterator16.f();
   }
 
   return values;
@@ -28417,12 +28594,12 @@ function createContentQueriesFunction(queries, constantPool, name) {
   var updateStatements = [];
   var tempAllocator = temporaryAllocator(updateStatements, TEMPORARY_NAME);
 
-  var _iterator16 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(queries),
-      _step16;
+  var _iterator17 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(queries),
+      _step17;
 
   try {
-    for (_iterator16.s(); !(_step16 = _iterator16.n()).done;) {
-      var query = _step16.value;
+    for (_iterator17.s(); !(_step17 = _iterator17.n()).done;) {
+      var query = _step17.value;
       var queryInstruction = query.static ? Identifiers$1.staticContentQuery : Identifiers$1.contentQuery; // creation, e.g. r3.contentQuery(dirIndex, somePredicate, true, null);
 
       createStatements.push(importExpr(queryInstruction).callFn([variable('dirIndex')].concat(Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(prepareQueryParams(query, constantPool)))).toStmt()); // update, e.g. (r3.queryRefresh(tmp = r3.loadQuery()) && (ctx.someDir = tmp));
@@ -28434,9 +28611,9 @@ function createContentQueriesFunction(queries, constantPool, name) {
       updateStatements.push(refresh.and(updateDirective).toStmt());
     }
   } catch (err) {
-    _iterator16.e(err);
+    _iterator17.e(err);
   } finally {
-    _iterator16.f();
+    _iterator17.f();
   }
 
   var contentQueriesFnName = name ? "".concat(name, "_ContentQueries") : null;
@@ -28771,10 +28948,10 @@ function metadataAsSummary(meta) {
 
 function typeMapToExpressionMap(map, outputCtx) {
   // Convert each map entry into another entry where the value is an expression importing the type.
-  var entries = Array.from(map).map(function (_ref18) {
-    var _ref19 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_4__["default"])(_ref18, 2),
-        key = _ref19[0],
-        type = _ref19[1];
+  var entries = Array.from(map).map(function (_ref19) {
+    var _ref20 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_4__["default"])(_ref19, 2),
+        key = _ref20[0],
+        type = _ref20[1];
 
     return [key, outputCtx.importExpr(type)];
   });
@@ -29284,7 +29461,7 @@ function publishFacade(global) {
  */
 
 
-var VERSION$1 = new Version('10.1.0');
+var VERSION$1 = new Version('10.2.3');
 /**
  * @license
  * Copyright Google LLC All Rights Reserved.
@@ -29294,17 +29471,17 @@ var VERSION$1 = new Version('10.1.0');
  */
 
 var CompilerConfig = function CompilerConfig() {
-  var _ref20 = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {},
-      _ref20$defaultEncapsu = _ref20.defaultEncapsulation,
-      defaultEncapsulation = _ref20$defaultEncapsu === void 0 ? ViewEncapsulation.Emulated : _ref20$defaultEncapsu,
-      _ref20$useJit = _ref20.useJit,
-      useJit = _ref20$useJit === void 0 ? true : _ref20$useJit,
-      _ref20$jitDevMode = _ref20.jitDevMode,
-      jitDevMode = _ref20$jitDevMode === void 0 ? false : _ref20$jitDevMode,
-      _ref20$missingTransla = _ref20.missingTranslation,
-      missingTranslation = _ref20$missingTransla === void 0 ? null : _ref20$missingTransla,
-      preserveWhitespaces = _ref20.preserveWhitespaces,
-      strictInjectionParameters = _ref20.strictInjectionParameters;
+  var _ref21 = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {},
+      _ref21$defaultEncapsu = _ref21.defaultEncapsulation,
+      defaultEncapsulation = _ref21$defaultEncapsu === void 0 ? ViewEncapsulation.Emulated : _ref21$defaultEncapsu,
+      _ref21$useJit = _ref21.useJit,
+      useJit = _ref21$useJit === void 0 ? true : _ref21$useJit,
+      _ref21$jitDevMode = _ref21.jitDevMode,
+      jitDevMode = _ref21$jitDevMode === void 0 ? false : _ref21$jitDevMode,
+      _ref21$missingTransla = _ref21.missingTranslation,
+      missingTranslation = _ref21$missingTransla === void 0 ? null : _ref21$missingTransla,
+      preserveWhitespaces = _ref21.preserveWhitespaces,
+      strictInjectionParameters = _ref21.strictInjectionParameters;
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, CompilerConfig);
 
@@ -29922,12 +30099,12 @@ function findLast(arr, condition) {
 var I18nError = /*#__PURE__*/function (_ParseError6) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(I18nError, _ParseError6);
 
-  var _super98 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(I18nError);
+  var _super97 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(I18nError);
 
   function I18nError(span, msg) {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, I18nError);
 
-    return _super98.call(this, span, msg);
+    return _super97.call(this, span, msg);
   }
 
   return I18nError;
@@ -30456,15 +30633,15 @@ function _parseMessageMeta(i18n) {
   var idIndex = i18n.indexOf(ID_SEPARATOR);
   var descIndex = i18n.indexOf(MEANING_SEPARATOR);
 
-  var _ref21 = idIndex > -1 ? [i18n.slice(0, idIndex), i18n.slice(idIndex + 2)] : [i18n, ''],
-      _ref22 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_4__["default"])(_ref21, 2),
-      meaningAndDesc = _ref22[0],
-      id = _ref22[1];
+  var _ref22 = idIndex > -1 ? [i18n.slice(0, idIndex), i18n.slice(idIndex + 2)] : [i18n, ''],
+      _ref23 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_4__["default"])(_ref22, 2),
+      meaningAndDesc = _ref23[0],
+      id = _ref23[1];
 
-  var _ref23 = descIndex > -1 ? [meaningAndDesc.slice(0, descIndex), meaningAndDesc.slice(descIndex + 1)] : ['', meaningAndDesc],
-      _ref24 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_4__["default"])(_ref23, 2),
-      meaning = _ref24[0],
-      description = _ref24[1];
+  var _ref24 = descIndex > -1 ? [meaningAndDesc.slice(0, descIndex), meaningAndDesc.slice(descIndex + 1)] : ['', meaningAndDesc],
+      _ref25 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_4__["default"])(_ref24, 2),
+      meaning = _ref25[0],
+      description = _ref25[1];
 
   return {
     meaning: meaning,
@@ -30525,12 +30702,12 @@ function getXmlTagDefinition(tagName) {
 var XmlParser = /*#__PURE__*/function (_Parser2) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(XmlParser, _Parser2);
 
-  var _super99 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(XmlParser);
+  var _super98 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(XmlParser);
 
   function XmlParser() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, XmlParser);
 
-    return _super99.call(this, getXmlTagDefinition);
+    return _super98.call(this, getXmlTagDefinition);
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(XmlParser, [{
@@ -30570,12 +30747,12 @@ var _CONTEXT_TAG = 'context'; // http://docs.oasis-open.org/xliff/v1.2/os/xliff-
 var Xliff = /*#__PURE__*/function (_Serializer2) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Xliff, _Serializer2);
 
-  var _super100 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Xliff);
+  var _super99 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Xliff);
 
   function Xliff() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Xliff);
 
-    return _super100.apply(this, arguments);
+    return _super99.apply(this, arguments);
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Xliff, [{
@@ -30760,10 +30937,10 @@ var _WriteVisitor = /*#__PURE__*/function () {
   }, {
     key: "serialize",
     value: function serialize(nodes) {
-      var _ref25,
+      var _ref26,
           _this205 = this;
 
-      return (_ref25 = []).concat.apply(_ref25, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(nodes.map(function (node) {
+      return (_ref26 = []).concat.apply(_ref26, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(nodes.map(function (node) {
         return node.visit(_this205);
       })));
     }
@@ -30891,13 +31068,13 @@ var XmlToI18n = /*#__PURE__*/function () {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(XmlToI18n, [{
     key: "convert",
     value: function convert(message, url) {
-      var _ref26;
+      var _ref27;
 
       var xmlIcu = new XmlParser().parse(message, url, {
         tokenizeExpansionForms: true
       });
       this._errors = xmlIcu.errors;
-      var i18nNodes = this._errors.length > 0 || xmlIcu.rootNodes.length == 0 ? [] : (_ref26 = []).concat.apply(_ref26, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(visitAll$1(this, xmlIcu.rootNodes)));
+      var i18nNodes = this._errors.length > 0 || xmlIcu.rootNodes.length == 0 ? [] : (_ref27 = []).concat.apply(_ref27, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(visitAll$1(this, xmlIcu.rootNodes)));
       return {
         i18nNodes: i18nNodes,
         errors: this._errors
@@ -30926,9 +31103,9 @@ var XmlToI18n = /*#__PURE__*/function () {
       }
 
       if (el.name === _MARKER_TAG) {
-        var _ref27;
+        var _ref28;
 
-        return (_ref27 = []).concat.apply(_ref27, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(visitAll$1(this, el.children)));
+        return (_ref28 = []).concat.apply(_ref28, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(visitAll$1(this, el.children)));
       }
 
       this._addError(el, "Unexpected tag");
@@ -31004,12 +31181,12 @@ var _UNIT_TAG$1 = 'unit'; // http://docs.oasis-open.org/xliff/xliff-core/v2.0/os
 var Xliff2 = /*#__PURE__*/function (_Serializer3) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Xliff2, _Serializer3);
 
-  var _super101 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Xliff2);
+  var _super100 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Xliff2);
 
   function Xliff2() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Xliff2);
 
-    return _super101.apply(this, arguments);
+    return _super100.apply(this, arguments);
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Xliff2, [{
@@ -31141,7 +31318,7 @@ var _WriteVisitor$1 = /*#__PURE__*/function () {
   }, {
     key: "visitTagPlaceholder",
     value: function visitTagPlaceholder(ph, context) {
-      var _ref28,
+      var _ref29,
           _this208 = this;
 
       var type = getTypeForTag(ph.tag);
@@ -31165,7 +31342,7 @@ var _WriteVisitor$1 = /*#__PURE__*/function () {
         dispEnd: "</".concat(ph.tag, ">")
       });
 
-      var nodes = (_ref28 = []).concat.apply(_ref28, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(ph.children.map(function (node) {
+      var nodes = (_ref29 = []).concat.apply(_ref29, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(ph.children.map(function (node) {
         return node.visit(_this208);
       })));
 
@@ -31205,11 +31382,11 @@ var _WriteVisitor$1 = /*#__PURE__*/function () {
   }, {
     key: "serialize",
     value: function serialize(nodes) {
-      var _ref29,
+      var _ref30,
           _this209 = this;
 
       this._nextPlaceholderId = 0;
-      return (_ref29 = []).concat.apply(_ref29, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(nodes.map(function (node) {
+      return (_ref30 = []).concat.apply(_ref30, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(nodes.map(function (node) {
         return node.visit(_this209);
       })));
     }
@@ -31345,13 +31522,13 @@ var XmlToI18n$1 = /*#__PURE__*/function () {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(XmlToI18n$1, [{
     key: "convert",
     value: function convert(message, url) {
-      var _ref30;
+      var _ref31;
 
       var xmlIcu = new XmlParser().parse(message, url, {
         tokenizeExpansionForms: true
       });
       this._errors = xmlIcu.errors;
-      var i18nNodes = this._errors.length > 0 || xmlIcu.rootNodes.length == 0 ? [] : (_ref30 = []).concat.apply(_ref30, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(visitAll$1(this, xmlIcu.rootNodes)));
+      var i18nNodes = this._errors.length > 0 || xmlIcu.rootNodes.length == 0 ? [] : (_ref31 = []).concat.apply(_ref31, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(visitAll$1(this, xmlIcu.rootNodes)));
       return {
         i18nNodes: i18nNodes,
         errors: this._errors
@@ -31366,7 +31543,7 @@ var XmlToI18n$1 = /*#__PURE__*/function () {
     key: "visitElement",
     value: function visitElement(el, context) {
       var _this210 = this,
-          _ref31;
+          _ref32;
 
       switch (el.name) {
         case _PLACEHOLDER_TAG$2:
@@ -31406,7 +31583,7 @@ var XmlToI18n$1 = /*#__PURE__*/function () {
           break;
 
         case _MARKER_TAG$1:
-          return (_ref31 = []).concat.apply(_ref31, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(visitAll$1(this, el.children)));
+          return (_ref32 = []).concat.apply(_ref32, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(visitAll$1(this, el.children)));
 
         default:
           this._addError(el, "Unexpected tag");
@@ -31427,11 +31604,11 @@ var XmlToI18n$1 = /*#__PURE__*/function () {
   }, {
     key: "visitExpansionCase",
     value: function visitExpansionCase(icuCase, context) {
-      var _ref32;
+      var _ref33;
 
       return {
         value: icuCase.value,
-        nodes: (_ref32 = []).concat.apply(_ref32, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(visitAll$1(this, icuCase.expression)))
+        nodes: (_ref33 = []).concat.apply(_ref33, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(visitAll$1(this, icuCase.expression)))
       };
     }
   }, {
@@ -31484,12 +31661,12 @@ var _PLACEHOLDER_TAG$3 = 'ph';
 var Xtb = /*#__PURE__*/function (_Serializer4) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(Xtb, _Serializer4);
 
-  var _super102 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Xtb);
+  var _super101 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(Xtb);
 
   function Xtb() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, Xtb);
 
-    return _super102.apply(this, arguments);
+    return _super101.apply(this, arguments);
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(Xtb, [{
@@ -33838,12 +34015,12 @@ function extractIdentifiers(value, targetIdentifiers) {
 var _CompileValueConverter = /*#__PURE__*/function (_ValueTransformer) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(_CompileValueConverter, _ValueTransformer);
 
-  var _super103 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_CompileValueConverter);
+  var _super102 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_CompileValueConverter);
 
   function _CompileValueConverter() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, _CompileValueConverter);
 
-    return _super103.apply(this, arguments);
+    return _super102.apply(this, arguments);
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(_CompileValueConverter, [{
@@ -33914,10 +34091,10 @@ function providerDef(ctx, providerAst) {
     }
   });
 
-  var _ref33 = providerAst.multiProvider ? multiProviderDef(ctx, flags, providerAst.providers) : singleProviderDef(ctx, flags, providerAst.providerType, providerAst.providers[0]),
-      providerExpr = _ref33.providerExpr,
-      providerFlags = _ref33.flags,
-      depsExpr = _ref33.depsExpr;
+  var _ref34 = providerAst.multiProvider ? multiProviderDef(ctx, flags, providerAst.providers) : singleProviderDef(ctx, flags, providerAst.providerType, providerAst.providers[0]),
+      providerExpr = _ref34.providerExpr,
+      providerFlags = _ref34.flags,
+      depsExpr = _ref34.depsExpr;
 
   return {
     providerExpr: providerExpr,
@@ -34191,11 +34368,11 @@ var NgModuleCompiler = /*#__PURE__*/function () {
       /* None */
       , entryComponentFactories)].concat(providerParser.parse().map(function (provider) {
         return providerDef(ctx, provider);
-      })).map(function (_ref34) {
-        var providerExpr = _ref34.providerExpr,
-            depsExpr = _ref34.depsExpr,
-            flags = _ref34.flags,
-            tokenExpr = _ref34.tokenExpr;
+      })).map(function (_ref35) {
+        var providerExpr = _ref35.providerExpr,
+            depsExpr = _ref35.depsExpr,
+            flags = _ref35.flags,
+            tokenExpr = _ref35.tokenExpr;
         return importExpr(Identifiers.moduleProviderDef).callFn([literal(flags), tokenExpr, providerExpr, depsExpr]);
       });
       var ngModuleDef = importExpr(Identifiers.moduleDef).callFn([literalArr(providerDefs)]);
@@ -34358,14 +34535,14 @@ var TypeScriptEmitter = /*#__PURE__*/function () {
 var _TsEmitterVisitor = /*#__PURE__*/function (_AbstractEmitterVisit2) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(_TsEmitterVisitor, _AbstractEmitterVisit2);
 
-  var _super104 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_TsEmitterVisitor);
+  var _super103 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(_TsEmitterVisitor);
 
   function _TsEmitterVisitor(referenceFilter, importFilter) {
     var _this226;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, _TsEmitterVisitor);
 
-    _this226 = _super104.call(this, false);
+    _this226 = _super103.call(this, false);
     _this226.referenceFilter = referenceFilter;
     _this226.importFilter = importFilter;
     _this226.typeExpression = 0;
@@ -35038,19 +35215,19 @@ var ViewBuilder = /*#__PURE__*/function () {
     value: function getTypeGuardExpressions(ast) {
       var result = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_11__["default"])(this.guards);
 
-      var _iterator17 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(ast.directives),
-          _step17;
+      var _iterator18 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(ast.directives),
+          _step18;
 
       try {
-        for (_iterator17.s(); !(_step17 = _iterator17.n()).done;) {
-          var directive = _step17.value;
+        for (_iterator18.s(); !(_step18 = _iterator18.n()).done;) {
+          var directive = _step18.value;
 
-          var _iterator18 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(directive.inputs),
-              _step18;
+          var _iterator19 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(directive.inputs),
+              _step19;
 
           try {
-            for (_iterator18.s(); !(_step18 = _iterator18.n()).done;) {
-              var input = _step18.value;
+            for (_iterator19.s(); !(_step19 = _iterator19.n()).done;) {
+              var input = _step19.value;
               var guard = directive.directive.guards[input.directiveName];
 
               if (guard) {
@@ -35067,15 +35244,15 @@ var ViewBuilder = /*#__PURE__*/function () {
               }
             }
           } catch (err) {
-            _iterator18.e(err);
+            _iterator19.e(err);
           } finally {
-            _iterator18.f();
+            _iterator19.f();
           }
         }
       } catch (err) {
-        _iterator17.e(err);
+        _iterator18.e(err);
       } finally {
-        _iterator17.f();
+        _iterator18.f();
       }
 
       return result;
@@ -35118,12 +35295,12 @@ var ViewBuilder = /*#__PURE__*/function () {
           return applySourceSpanToStatementIfNeeded(stmt, sourceSpan);
         })));
       });
-      this.actions.forEach(function (_ref35) {
+      this.actions.forEach(function (_ref36) {
         var _viewStmts2;
 
-        var sourceSpan = _ref35.sourceSpan,
-            context = _ref35.context,
-            value = _ref35.value;
+        var sourceSpan = _ref36.sourceSpan,
+            context = _ref36.context,
+            value = _ref36.value;
         var bindingId = "".concat(bindingCount++);
         var nameResolver = context === _this232.component ? _this232 : defaultResolver;
 
@@ -35138,12 +35315,12 @@ var ViewBuilder = /*#__PURE__*/function () {
       if (this.guards.length) {
         var guardExpression = undefined;
 
-        var _iterator19 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(this.guards),
-            _step19;
+        var _iterator20 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(this.guards),
+            _step20;
 
         try {
-          for (_iterator19.s(); !(_step19 = _iterator19.n()).done;) {
-            var guard = _step19.value;
+          for (_iterator20.s(); !(_step20 = _iterator20.n()).done;) {
+            var guard = _step20.value;
 
             var _this$preprocessUpdat = this.preprocessUpdateExpression(guard.expression),
                 context = _this$preprocessUpdat.context,
@@ -35163,9 +35340,9 @@ var ViewBuilder = /*#__PURE__*/function () {
             }
           }
         } catch (err) {
-          _iterator19.e(err);
+          _iterator20.e(err);
         } finally {
-          _iterator19.f();
+          _iterator20.f();
         }
 
         if (guardExpression) {
@@ -35751,10 +35928,10 @@ var ViewBuilder$1 = /*#__PURE__*/function () {
           });
         }
 
-        outputDefs = usedEvents.map(function (_ref36) {
-          var _ref37 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_4__["default"])(_ref36, 2),
-              target = _ref37[0],
-              eventName = _ref37[1];
+        outputDefs = usedEvents.map(function (_ref37) {
+          var _ref38 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_4__["default"])(_ref37, 2),
+              target = _ref38[0],
+              eventName = _ref38[1];
 
           return literalArr([literal(target), literal(eventName)]);
         });
@@ -36334,10 +36511,10 @@ var ViewBuilder$1 = /*#__PURE__*/function () {
 
       function createUpdateStatements(nodeIndex, sourceSpan, expressions, allowEmptyExprs) {
         var updateStmts = [];
-        var exprs = expressions.map(function (_ref38) {
-          var sourceSpan = _ref38.sourceSpan,
-              context = _ref38.context,
-              value = _ref38.value;
+        var exprs = expressions.map(function (_ref39) {
+          var sourceSpan = _ref39.sourceSpan,
+              context = _ref39.context,
+              value = _ref39.value;
           var bindingId = "".concat(updateBindingCount++);
           var nameResolver = context === COMP_VAR ? self : null;
 
@@ -36365,10 +36542,10 @@ var ViewBuilder$1 = /*#__PURE__*/function () {
 
       var handleEventStmts = [];
       var handleEventBindingCount = 0;
-      handlers.forEach(function (_ref39) {
-        var context = _ref39.context,
-            eventAst = _ref39.eventAst,
-            dirAst = _ref39.dirAst;
+      handlers.forEach(function (_ref40) {
+        var context = _ref40.context,
+            eventAst = _ref40.eventAst,
+            dirAst = _ref40.dirAst;
         var bindingId = "".concat(handleEventBindingCount++);
         var nameResolver = context === COMP_VAR ? _this247 : null;
 
@@ -36681,12 +36858,12 @@ var MessageBundle = /*#__PURE__*/function () {
 var MapPlaceholderNames = /*#__PURE__*/function (_CloneVisitor) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(MapPlaceholderNames, _CloneVisitor);
 
-  var _super105 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(MapPlaceholderNames);
+  var _super104 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(MapPlaceholderNames);
 
   function MapPlaceholderNames() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, MapPlaceholderNames);
 
-    return _super105.apply(this, arguments);
+    return _super104.apply(this, arguments);
   }
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(MapPlaceholderNames, [{
@@ -36708,7 +36885,7 @@ var MapPlaceholderNames = /*#__PURE__*/function (_CloneVisitor) {
       var children = ph.children.map(function (n) {
         return n.visit(_this249, mapper);
       });
-      return new TagPlaceholder(ph.tag, ph.attrs, startName, closeName, children, ph.isVoid, ph.sourceSpan);
+      return new TagPlaceholder(ph.tag, ph.attrs, startName, closeName, children, ph.isVoid, ph.sourceSpan, ph.startSourceSpan, ph.endSourceSpan);
     }
   }, {
     key: "visitPlaceholder",
@@ -36794,37 +36971,37 @@ function toTypeScript(file) {
 function _listLazyRoutes(moduleMeta, reflector) {
   var allLazyRoutes = [];
 
-  var _iterator20 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(moduleMeta.transitiveModule.providers),
-      _step20;
+  var _iterator21 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(moduleMeta.transitiveModule.providers),
+      _step21;
 
   try {
-    for (_iterator20.s(); !(_step20 = _iterator20.n()).done;) {
-      var _step20$value = _step20.value,
-          provider = _step20$value.provider,
-          module = _step20$value.module;
+    for (_iterator21.s(); !(_step21 = _iterator21.n()).done;) {
+      var _step21$value = _step21.value,
+          provider = _step21$value.provider,
+          module = _step21$value.module;
 
       if (tokenReference(provider.token) === reflector.ROUTES) {
         var loadChildren = _collectLoadChildren(provider.useValue);
 
-        var _iterator21 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(loadChildren),
-            _step21;
+        var _iterator22 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(loadChildren),
+            _step22;
 
         try {
-          for (_iterator21.s(); !(_step21 = _iterator21.n()).done;) {
-            var route = _step21.value;
+          for (_iterator22.s(); !(_step22 = _iterator22.n()).done;) {
+            var route = _step22.value;
             allLazyRoutes.push(parseLazyRoute(route, reflector, module.reference));
           }
         } catch (err) {
-          _iterator21.e(err);
+          _iterator22.e(err);
         } finally {
-          _iterator21.f();
+          _iterator22.f();
         }
       }
     }
   } catch (err) {
-    _iterator20.e(err);
+    _iterator21.e(err);
   } finally {
-    _iterator20.f();
+    _iterator21.f();
   }
 
   return allLazyRoutes;
@@ -36836,19 +37013,19 @@ function _collectLoadChildren(routes) {
   if (typeof routes === 'string') {
     target.push(routes);
   } else if (Array.isArray(routes)) {
-    var _iterator22 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(routes),
-        _step22;
+    var _iterator23 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(routes),
+        _step23;
 
     try {
-      for (_iterator22.s(); !(_step22 = _iterator22.n()).done;) {
-        var route = _step22.value;
+      for (_iterator23.s(); !(_step23 = _iterator23.n()).done;) {
+        var route = _step23.value;
 
         _collectLoadChildren(route, target);
       }
     } catch (err) {
-      _iterator22.e(err);
+      _iterator23.e(err);
     } finally {
-      _iterator22.f();
+      _iterator23.f();
     }
   } else if (routes.loadChildren) {
     _collectLoadChildren(routes.loadChildren, target);
@@ -37062,20 +37239,20 @@ var StaticSymbolResolver = /*#__PURE__*/function () {
 
       this.symbolFromFile.delete(fileName);
 
-      var _iterator23 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(symbols),
-          _step23;
+      var _iterator24 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(symbols),
+          _step24;
 
       try {
-        for (_iterator23.s(); !(_step23 = _iterator23.n()).done;) {
-          var symbol = _step23.value;
+        for (_iterator24.s(); !(_step24 = _iterator24.n()).done;) {
+          var symbol = _step24.value;
           this.resolvedSymbols.delete(symbol);
           this.importAs.delete(symbol);
           this.symbolResourcePaths.delete(symbol);
         }
       } catch (err) {
-        _iterator23.e(err);
+        _iterator24.e(err);
       } finally {
-        _iterator23.f();
+        _iterator24.f();
       }
 
       return symbols;
@@ -37202,12 +37379,12 @@ var StaticSymbolResolver = /*#__PURE__*/function () {
 
 
       if (metadata['exports']) {
-        var _iterator24 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(metadata['exports']),
-            _step24;
+        var _iterator25 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(metadata['exports']),
+            _step25;
 
         try {
           var _loop3 = function _loop3() {
-            var moduleExport = _step24.value;
+            var moduleExport = _step25.value;
 
             // handle the symbols in the list of explicitly re-exported symbols.
             if (moduleExport.export) {
@@ -37253,13 +37430,13 @@ var StaticSymbolResolver = /*#__PURE__*/function () {
             }
           };
 
-          for (_iterator24.s(); !(_step24 = _iterator24.n()).done;) {
+          for (_iterator25.s(); !(_step25 = _iterator25.n()).done;) {
             _loop3();
           }
         } catch (err) {
-          _iterator24.e(err);
+          _iterator25.e(err);
         } finally {
-          _iterator24.f();
+          _iterator25.f();
         }
       } // handle the actual metadata. Has to be after the exports
       // as there might be collisions in the names, and we want the symbols
@@ -37344,12 +37521,12 @@ var StaticSymbolResolver = /*#__PURE__*/function () {
       var ReferenceTransformer = /*#__PURE__*/function (_ValueTransformer2) {
         Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ReferenceTransformer, _ValueTransformer2);
 
-        var _super106 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ReferenceTransformer);
+        var _super105 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ReferenceTransformer);
 
         function ReferenceTransformer() {
           Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ReferenceTransformer);
 
-          return _super106.apply(this, arguments);
+          return _super105.apply(this, arguments);
         }
 
         Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_13__["default"])(ReferenceTransformer, [{
@@ -37561,9 +37738,9 @@ function serializeSummaries(srcFileName, forJitCtx, summaryResolver, symbolResol
     });
   }); // Add type summaries.
 
-  types.forEach(function (_ref40) {
-    var summary = _ref40.summary,
-        metadata = _ref40.metadata;
+  types.forEach(function (_ref41) {
+    var summary = _ref41.summary,
+        metadata = _ref41.metadata;
     toJsonSerializer.addSummary({
       symbol: summary.type.reference,
       metadata: undefined,
@@ -37577,9 +37754,9 @@ function serializeSummaries(srcFileName, forJitCtx, summaryResolver, symbolResol
 
   if (forJitCtx) {
     var forJitSerializer = new ForJitSerializer(forJitCtx, symbolResolver, summaryResolver);
-    types.forEach(function (_ref41) {
-      var summary = _ref41.summary,
-          metadata = _ref41.metadata;
+    types.forEach(function (_ref42) {
+      var summary = _ref42.summary,
+          metadata = _ref42.metadata;
       forJitSerializer.addSourceType(summary, metadata);
     });
     toJsonSerializer.unprocessedSymbolSummariesBySymbol.forEach(function (summary) {
@@ -37613,14 +37790,14 @@ function createSummaryForJitFunction(outputCtx, reference, value) {
 var ToJsonSerializer = /*#__PURE__*/function (_ValueTransformer3) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(ToJsonSerializer, _ValueTransformer3);
 
-  var _super107 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ToJsonSerializer);
+  var _super106 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(ToJsonSerializer);
 
   function ToJsonSerializer(symbolResolver, summaryResolver, srcFileName) {
     var _this252;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, ToJsonSerializer);
 
-    _this252 = _super107.call(this);
+    _this252 = _super106.call(this);
     _this252.symbolResolver = symbolResolver;
     _this252.summaryResolver = summaryResolver;
     _this252.srcFileName = srcFileName; // Note: This only contains symbols without members.
@@ -37946,33 +38123,33 @@ var ForJitSerializer = /*#__PURE__*/function () {
 
       var exportAsBySymbol = new Map();
 
-      var _iterator25 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(exportAsArr),
-          _step25;
-
-      try {
-        for (_iterator25.s(); !(_step25 = _iterator25.n()).done;) {
-          var _step25$value = _step25.value,
-              symbol = _step25$value.symbol,
-              exportAs = _step25$value.exportAs;
-          exportAsBySymbol.set(symbol, exportAs);
-        }
-      } catch (err) {
-        _iterator25.e(err);
-      } finally {
-        _iterator25.f();
-      }
-
-      var ngModuleSymbols = new Set();
-
-      var _iterator26 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(this.data),
+      var _iterator26 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(exportAsArr),
           _step26;
 
       try {
         for (_iterator26.s(); !(_step26 = _iterator26.n()).done;) {
           var _step26$value = _step26.value,
-              summary = _step26$value.summary,
-              metadata = _step26$value.metadata,
-              isLibrary = _step26$value.isLibrary;
+              symbol = _step26$value.symbol,
+              exportAs = _step26$value.exportAs;
+          exportAsBySymbol.set(symbol, exportAs);
+        }
+      } catch (err) {
+        _iterator26.e(err);
+      } finally {
+        _iterator26.f();
+      }
+
+      var ngModuleSymbols = new Set();
+
+      var _iterator27 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(this.data),
+          _step27;
+
+      try {
+        for (_iterator27.s(); !(_step27 = _iterator27.n()).done;) {
+          var _step27$value = _step27.value,
+              summary = _step27$value.summary,
+              metadata = _step27$value.metadata,
+              isLibrary = _step27$value.isLibrary;
 
           if (summary.summaryKind === CompileSummaryKind.NgModule) {
             // collect the symbols that refer to NgModule classes.
@@ -37982,18 +38159,18 @@ var ForJitSerializer = /*#__PURE__*/function () {
             ngModuleSymbols.add(summary.type.reference);
             var modSummary = summary;
 
-            var _iterator27 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(modSummary.modules),
-                _step27;
+            var _iterator28 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(modSummary.modules),
+                _step28;
 
             try {
-              for (_iterator27.s(); !(_step27 = _iterator27.n()).done;) {
-                var mod = _step27.value;
+              for (_iterator28.s(); !(_step28 = _iterator28.n()).done;) {
+                var mod = _step28.value;
                 ngModuleSymbols.add(mod.reference);
               }
             } catch (err) {
-              _iterator27.e(err);
+              _iterator28.e(err);
             } finally {
-              _iterator27.f();
+              _iterator28.f();
             }
           }
 
@@ -38003,9 +38180,9 @@ var ForJitSerializer = /*#__PURE__*/function () {
           }
         }
       } catch (err) {
-        _iterator26.e(err);
+        _iterator27.e(err);
       } finally {
-        _iterator26.f();
+        _iterator27.f();
       }
 
       ngModuleSymbols.forEach(function (ngModuleSymbol) {
@@ -38127,14 +38304,14 @@ var ForJitSerializer = /*#__PURE__*/function () {
 var FromJsonDeserializer = /*#__PURE__*/function (_ValueTransformer4) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(FromJsonDeserializer, _ValueTransformer4);
 
-  var _super108 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(FromJsonDeserializer);
+  var _super107 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(FromJsonDeserializer);
 
   function FromJsonDeserializer(symbolCache, summaryResolver) {
     var _this259;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, FromJsonDeserializer);
 
-    _this259 = _super108.call(this);
+    _this259 = _super107.call(this);
     _this259.symbolCache = symbolCache;
     _this259.summaryResolver = summaryResolver;
     return _this259;
@@ -38501,12 +38678,12 @@ var AotCompiler = /*#__PURE__*/function () {
     value: function _externalIdentifierReferences(references) {
       var result = [];
 
-      var _iterator28 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(references),
-          _step28;
+      var _iterator29 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(references),
+          _step29;
 
       try {
-        for (_iterator28.s(); !(_step28 = _iterator28.n()).done;) {
-          var reference = _step28.value;
+        for (_iterator29.s(); !(_step29 = _iterator29.n()).done;) {
+          var reference = _step29.value;
           var token = createTokenForExternalReference(this.reflector, reference);
 
           if (token.identifier) {
@@ -38514,9 +38691,9 @@ var AotCompiler = /*#__PURE__*/function () {
           }
         }
       } catch (err) {
-        _iterator28.e(err);
+        _iterator29.e(err);
       } finally {
-        _iterator28.f();
+        _iterator29.f();
       }
 
       return result;
@@ -38570,11 +38747,11 @@ var AotCompiler = /*#__PURE__*/function () {
     }
   }, {
     key: "emitAllPartialModules",
-    value: function emitAllPartialModules(_ref42, r3Files) {
+    value: function emitAllPartialModules(_ref43, r3Files) {
       var _this268 = this;
 
-      var ngModuleByPipeOrDirective = _ref42.ngModuleByPipeOrDirective,
-          files = _ref42.files;
+      var ngModuleByPipeOrDirective = _ref43.ngModuleByPipeOrDirective,
+          files = _ref43.files;
       var contextMap = new Map();
 
       var getContext = function getContext(fileName) {
@@ -38925,10 +39102,10 @@ var AotCompiler = /*#__PURE__*/function () {
 
         var arity = _this277._symbolResolver.getTypeArity(symbol) || 0;
 
-        var _ref43 = _this277._symbolResolver.getImportAs(symbol, useSummaries) || symbol,
-            filePath = _ref43.filePath,
-            name = _ref43.name,
-            members = _ref43.members;
+        var _ref44 = _this277._symbolResolver.getImportAs(symbol, useSummaries) || symbol,
+            filePath = _ref44.filePath,
+            name = _ref44.name,
+            members = _ref44.members;
 
         var importModule = _this277._fileNameToModuleName(filePath, genFilePath); // It should be good enough to compare filePath to genFilePath and if they are equal
         // there is a self reference. However, ngfactory files generate to .ts but their
@@ -38991,33 +39168,33 @@ var AotCompiler = /*#__PURE__*/function () {
       } else if (analyzedModules) {
         var allLazyRoutes = [];
 
-        var _iterator29 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(analyzedModules.ngModules),
-            _step29;
+        var _iterator30 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(analyzedModules.ngModules),
+            _step30;
 
         try {
-          for (_iterator29.s(); !(_step29 = _iterator29.n()).done;) {
-            var ngModule = _step29.value;
+          for (_iterator30.s(); !(_step30 = _iterator30.n()).done;) {
+            var ngModule = _step30.value;
 
             var lazyRoutes = _listLazyRoutes(ngModule, this.reflector);
 
-            var _iterator30 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(lazyRoutes),
-                _step30;
+            var _iterator31 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(lazyRoutes),
+                _step31;
 
             try {
-              for (_iterator30.s(); !(_step30 = _iterator30.n()).done;) {
-                var lazyRoute = _step30.value;
+              for (_iterator31.s(); !(_step31 = _iterator31.n()).done;) {
+                var lazyRoute = _step31.value;
                 allLazyRoutes.push(lazyRoute);
               }
             } catch (err) {
-              _iterator30.e(err);
+              _iterator31.e(err);
             } finally {
-              _iterator30.f();
+              _iterator31.f();
             }
           }
         } catch (err) {
-          _iterator29.e(err);
+          _iterator30.e(err);
         } finally {
-          _iterator29.f();
+          _iterator30.f();
         }
 
         return allLazyRoutes;
@@ -39039,19 +39216,19 @@ var AotCompiler = /*#__PURE__*/function () {
 
         var lazyRoutes = _listLazyRoutes(self._metadataResolver.getNgModuleMetadata(symbol, true), self.reflector);
 
-        var _iterator31 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(lazyRoutes),
-            _step31;
+        var _iterator32 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(lazyRoutes),
+            _step32;
 
         try {
-          for (_iterator31.s(); !(_step31 = _iterator31.n()).done;) {
-            var _lazyRoute = _step31.value;
+          for (_iterator32.s(); !(_step32 = _iterator32.n()).done;) {
+            var _lazyRoute = _step32.value;
             allLazyRoutes.push(_lazyRoute);
             visitLazyRoute(_lazyRoute.referencedModule, seenRoutes, allLazyRoutes);
           }
         } catch (err) {
-          _iterator31.e(err);
+          _iterator32.e(err);
         } finally {
-          _iterator31.f();
+          _iterator32.f();
         }
 
         return allLazyRoutes;
@@ -39354,18 +39531,18 @@ function formatChain(chain) {
   var message = "".concat(prefix).concat(chain.message).concat(postfix);
 
   if (chain.next) {
-    var _iterator32 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(chain.next),
-        _step32;
+    var _iterator33 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(chain.next),
+        _step33;
 
     try {
-      for (_iterator32.s(); !(_step32 = _iterator32.n()).done;) {
-        var kid = _step32.value;
+      for (_iterator33.s(); !(_step33 = _iterator33.n()).done;) {
+        var kid = _step33.value;
         message += '\n' + formatChain(kid, indent + 2);
       }
     } catch (err) {
-      _iterator32.e(err);
+      _iterator33.e(err);
     } finally {
-      _iterator32.f();
+      _iterator33.f();
     }
   }
 
@@ -39463,12 +39640,12 @@ var StaticReflector = /*#__PURE__*/function () {
   }, {
     key: "invalidateSymbols",
     value: function invalidateSymbols(symbols) {
-      var _iterator33 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(symbols),
-          _step33;
+      var _iterator34 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(symbols),
+          _step34;
 
       try {
-        for (_iterator33.s(); !(_step33 = _iterator33.n()).done;) {
-          var symbol = _step33.value;
+        for (_iterator34.s(); !(_step34 = _iterator34.n()).done;) {
+          var symbol = _step34.value;
           this.annotationCache.delete(symbol);
           this.shallowAnnotationCache.delete(symbol);
           this.propertyCache.delete(symbol);
@@ -39478,9 +39655,9 @@ var StaticReflector = /*#__PURE__*/function () {
           this.conversionMap.delete(symbol);
         }
       } catch (err) {
-        _iterator33.e(err);
+        _iterator34.e(err);
       } finally {
-        _iterator33.f();
+        _iterator34.f();
       }
     }
   }, {
@@ -39812,12 +39989,12 @@ var StaticReflector = /*#__PURE__*/function () {
 
       var result = {};
 
-      var _iterator34 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(staticMembers),
-          _step34;
+      var _iterator35 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(staticMembers),
+          _step35;
 
       try {
-        for (_iterator34.s(); !(_step34 = _iterator34.n()).done;) {
-          var name = _step34.value;
+        for (_iterator35.s(); !(_step35 = _iterator35.n()).done;) {
+          var name = _step35.value;
 
           if (name.endsWith(TYPEGUARD_POSTFIX)) {
             var property = name.substr(0, name.length - TYPEGUARD_POSTFIX.length);
@@ -39834,9 +40011,9 @@ var StaticReflector = /*#__PURE__*/function () {
           }
         }
       } catch (err) {
-        _iterator34.e(err);
+        _iterator35.e(err);
       } finally {
-        _iterator34.f();
+        _iterator35.f();
       }
 
       return result;
@@ -40093,12 +40270,12 @@ var StaticReflector = /*#__PURE__*/function () {
           if (Array.isArray(expression)) {
             var _result2 = [];
 
-            var _iterator35 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(expression),
-                _step35;
+            var _iterator36 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(expression),
+                _step36;
 
             try {
-              for (_iterator35.s(); !(_step35 = _iterator35.n()).done;) {
-                var item = _step35.value;
+              for (_iterator36.s(); !(_step36 = _iterator36.n()).done;) {
+                var item = _step36.value;
 
                 // Check for a spread expression
                 if (item && item.__symbolic === 'spread') {
@@ -40107,19 +40284,19 @@ var StaticReflector = /*#__PURE__*/function () {
                   var spreadArray = simplifyEagerly(item.expression);
 
                   if (Array.isArray(spreadArray)) {
-                    var _iterator36 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(spreadArray),
-                        _step36;
+                    var _iterator37 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(spreadArray),
+                        _step37;
 
                     try {
-                      for (_iterator36.s(); !(_step36 = _iterator36.n()).done;) {
-                        var spreadItem = _step36.value;
+                      for (_iterator37.s(); !(_step37 = _iterator37.n()).done;) {
+                        var spreadItem = _step37.value;
 
                         _result2.push(spreadItem);
                       }
                     } catch (err) {
-                      _iterator36.e(err);
+                      _iterator37.e(err);
                     } finally {
-                      _iterator36.f();
+                      _iterator37.f();
                     }
 
                     continue;
@@ -40135,9 +40312,9 @@ var StaticReflector = /*#__PURE__*/function () {
                 _result2.push(_value7);
               }
             } catch (err) {
-              _iterator35.e(err);
+              _iterator36.e(err);
             } finally {
-              _iterator35.f();
+              _iterator36.f();
             }
 
             return _result2;
@@ -40450,15 +40627,15 @@ var StaticReflector = /*#__PURE__*/function () {
     }
   }, {
     key: "error",
-    value: function error(_ref44, reportingContext) {
-      var message = _ref44.message,
-          summary = _ref44.summary,
-          advise = _ref44.advise,
-          position = _ref44.position,
-          context = _ref44.context,
-          value = _ref44.value,
-          symbol = _ref44.symbol,
-          chain = _ref44.chain;
+    value: function error(_ref45, reportingContext) {
+      var message = _ref45.message,
+          summary = _ref45.summary,
+          advise = _ref45.advise,
+          position = _ref45.position,
+          context = _ref45.context,
+          value = _ref45.value,
+          symbol = _ref45.symbol,
+          chain = _ref45.chain;
       this.reportError(metadataError(message, summary, advise, position, symbol, context, chain), reportingContext);
     }
   }]);
@@ -40660,14 +40837,14 @@ BindingScope$1.empty = {
 var PopulatedScope = /*#__PURE__*/function (_BindingScope$) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(PopulatedScope, _BindingScope$);
 
-  var _super109 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(PopulatedScope);
+  var _super108 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(PopulatedScope);
 
   function PopulatedScope(bindings) {
     var _this286;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, PopulatedScope);
 
-    _this286 = _super109.call(this);
+    _this286 = _super108.call(this);
     _this286.bindings = bindings;
     return _this286;
   }
@@ -41318,16 +41495,6 @@ var StatementInterpreter = /*#__PURE__*/function () {
     key: "visitThrowStmt",
     value: function visitThrowStmt(stmt, ctx) {
       throw stmt.error.visitExpression(this, ctx);
-    }
-  }, {
-    key: "visitCommentStmt",
-    value: function visitCommentStmt(stmt, context) {
-      return null;
-    }
-  }, {
-    key: "visitJSDocCommentStmt",
-    value: function visitJSDocCommentStmt(stmt, context) {
-      return null;
     }
   }, {
     key: "visitInstantiateExpr",
@@ -42836,7 +43003,7 @@ var DirectiveBinder = /*#__PURE__*/function () {
 
       var setAttributeBinding = function setAttributeBinding(attribute, ioType) {
         var dir = directives.find(function (dir) {
-          return dir[ioType].hasOwnProperty(attribute.name);
+          return dir[ioType].hasBindingPropertyName(attribute.name);
         });
         var binding = dir !== undefined ? dir : node;
 
@@ -42930,14 +43097,14 @@ var DirectiveBinder = /*#__PURE__*/function () {
 var TemplateBinder = /*#__PURE__*/function (_RecursiveAstVisitor$3) {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_9__["default"])(TemplateBinder, _RecursiveAstVisitor$3);
 
-  var _super110 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(TemplateBinder);
+  var _super109 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_10__["default"])(TemplateBinder);
 
   function TemplateBinder(bindings, symbols, usedPipes, nestingLevel, scope, template, level) {
     var _this307;
 
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_12__["default"])(this, TemplateBinder);
 
-    _this307 = _super110.call(this);
+    _this307 = _super109.call(this);
     _this307.bindings = bindings;
     _this307.symbols = symbols;
     _this307.usedPipes = usedPipes;
@@ -43044,7 +43211,16 @@ var TemplateBinder = /*#__PURE__*/function (_RecursiveAstVisitor$3) {
     value: function visitTextAttribute(attribute) {}
   }, {
     key: "visitIcu",
-    value: function visitIcu(icu) {} // The remaining visitors are concerned with processing AST expressions within template bindings
+    value: function visitIcu(icu) {
+      var _this308 = this;
+
+      Object.keys(icu.vars).forEach(function (key) {
+        return icu.vars[key].visit(_this308);
+      });
+      Object.keys(icu.placeholders).forEach(function (key) {
+        return icu.placeholders[key].visit(_this308);
+      });
+    } // The remaining visitors are concerned with processing AST expressions within template bindings
 
   }, {
     key: "visitBoundAttribute",
@@ -44276,7 +44452,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 /**
- * @license Angular v10.1.0
+ * @license Angular v10.2.3
  * (c) 2010-2020 Google LLC. https://angular.io/
  * License: MIT
  */
@@ -44491,6 +44667,9 @@ function _isAndroid() {
 var COMPOSITION_BUFFER_MODE = new _angular_core__WEBPACK_IMPORTED_MODULE_7__["InjectionToken"]('CompositionEventMode');
 /**
  * @description
+ *
+ * {@searchKeywords ngDefaultControl}
+ *
  * The default `ControlValueAccessor` for writing a value and listening to changes on input
  * elements. The accessor is used by the `FormControlDirective`, `FormControlName`, and
  * `NgModel` directives.
@@ -44508,6 +44687,15 @@ var COMPOSITION_BUFFER_MODE = new _angular_core__WEBPACK_IMPORTED_MODULE_7__["In
  *
  * ```
  * <input type="text" [formControl]="firstNameControl">
+ * ```
+ *
+ * This value accessor is used by default for `<input type="text">` and `<textarea>` elements, but
+ * you could also use it for custom components that have similar behavior and do not require special
+ * processing. In order to attach the default value accessor to a custom element, add the
+ * `ngDefaultControl` attribute as shown below.
+ *
+ * ```
+ * <custom-input-component ngDefaultControl [(ngModel)]="value"></custom-input-component>
  * ```
  *
  * @ngModule ReactiveFormsModule
@@ -45751,6 +45939,25 @@ var Validators = /*#__PURE__*/function () {
      *
      * ```html
      * <input pattern="[a-zA-Z ]*">
+     * ```
+     *
+     * ### Pattern matching with the global or sticky flag
+     *
+     * `RegExp` objects created with the `g` or `y` flags that are passed into `Validators.pattern`
+     * can produce different results on the same input when validations are run consecutively. This is
+     * due to how the behavior of `RegExp.prototype.test` is
+     * specified in [ECMA-262](https://tc39.es/ecma262/#sec-regexpbuiltinexec)
+     * (`RegExp` preserves the index of the last match when the global or sticky flag is used).
+     * Due to this behavior, it is recommended that when using
+     * `Validators.pattern` you **do not** pass in a `RegExp` object with either the global or sticky
+     * flag enabled.
+     *
+     * ```typescript
+     * // Not recommended (since the `g` flag is used)
+     * const controlOne = new FormControl('1', Validators.pattern(/foo/g));
+     *
+     * // Good
+     * const controlTwo = new FormControl('1', Validators.pattern(/foo/));
      * ```
      *
      * @param pattern A regular expression to be used as is to test the values, or a string.
@@ -49367,7 +49574,7 @@ var FormGroup = /*#__PURE__*/function (_AbstractControl2) {
       this.updateValueAndValidity(options);
     }
     /**
-     * Resets the `FormGroup`, marks all descendants are marked `pristine` and `untouched`, and
+     * Resets the `FormGroup`, marks all descendants `pristine` and `untouched` and sets
      * the value of all descendants to null.
      *
      * You reset to a specific form state by passing in a map of states
@@ -50951,12 +51158,12 @@ var ɵ0$1 = function ɵ0$1() {
  * ```
  * I.e. `ngModel` can export itself on the element and then be used in the template.
  * Normally, this would result in expressions before the `input` that use the exported directive
- * to have and old value as they have been
+ * to have an old value as they have been
  * dirty checked before. As this is a very common case for `ngModel`, we added this second change
  * detection run.
  *
  * Notes:
- * - this is just one extra run no matter how many `ngModel` have been changed.
+ * - this is just one extra run no matter how many `ngModel`s have been changed.
  * - this is a general problem when using `exportAs` for directives!
  */
 
@@ -50976,16 +51183,17 @@ var resolvedPromise$1 = ɵ0$1();
  * `ngModel` selector to activate it.
  *
  * It accepts a domain model as an optional `Input`. If you have a one-way binding
- * to `ngModel` with `[]` syntax, changing the value of the domain model in the component
+ * to `ngModel` with `[]` syntax, changing the domain model's value in the component
  * class sets the value in the view. If you have a two-way binding with `[()]` syntax
- * (also known as 'banana-box syntax'), the value in the UI always syncs back to
+ * (also known as 'banana-in-a-box syntax'), the value in the UI always syncs back to
  * the domain model in your class.
  *
- * To inspect the properties of the associated `FormControl` (like validity state),
+ * To inspect the properties of the associated `FormControl` (like the validity state),
  * export the directive into a local template variable using `ngModel` as the key (ex:
- * `#myVar="ngModel"`). You then access the control using the directive's `control` property, but
- * most properties used (like `valid` and `dirty`) fall through to the control anyway for direct
- * access. See a full list of properties directly available in `AbstractControlDirective`.
+ * `#myVar="ngModel"`). You can then access the control using the directive's `control` property.
+ * However, the most commonly used properties (like `valid` and `dirty`) also exist on the control
+ * for direct access. See a full list of properties directly available in
+ * `AbstractControlDirective`.
  *
  * @see `RadioControlValueAccessor`
  * @see `SelectControlValueAccessor`
@@ -51029,15 +51237,16 @@ var resolvedPromise$1 = ɵ0$1();
  * <!-- form value: {login: ''} -->
  * ```
  *
- * ### Setting the ngModel name attribute through options
+ * ### Setting the ngModel `name` attribute through options
  *
- * The following example shows you an alternate way to set the name attribute. The name attribute is
- * used within a custom form component, and the name `@Input` property serves a different purpose.
+ * The following example shows you an alternate way to set the name attribute. Here,
+ * an attribute identified as name is used within a custom form control component. To still be able
+ * to specify the NgModel's name, you must specify it using the `ngModelOptions` input instead.
  *
  * ```html
  * <form>
- *   <my-person-control name="Nancy" ngModel [ngModelOptions]="{name: 'user'}">
- *   </my-person-control>
+ *   <my-custom-form-control name="Nancy" ngModel [ngModelOptions]="{name: 'user'}">
+ *   </my-custom-form-control>
  * </form>
  * <!-- form value: {user: ''} -->
  * ```
@@ -54008,7 +54217,7 @@ FormBuilder.ɵprov = _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵdefineInjec
  */
 
 
-var VERSION = new _angular_core__WEBPACK_IMPORTED_MODULE_7__["Version"]('10.1.0');
+var VERSION = new _angular_core__WEBPACK_IMPORTED_MODULE_7__["Version"]('10.2.3');
 /**
  * @license
  * Copyright Google LLC All Rights Reserved.
@@ -56020,15 +56229,15 @@ var TakeLastSubscriber = /*#__PURE__*/function (_Subscriber) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return _unsupportedIterableToArray; });
-/* harmony import */ var _arrayLikeToArray__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./arrayLikeToArray */ "a3WO");
+/* harmony import */ var _babel_runtime_helpers_esm_arrayLikeToArray__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @babel/runtime/helpers/esm/arrayLikeToArray */ "a3WO");
 
 function _unsupportedIterableToArray(o, minLen) {
   if (!o) return;
-  if (typeof o === "string") return Object(_arrayLikeToArray__WEBPACK_IMPORTED_MODULE_0__["default"])(o, minLen);
+  if (typeof o === "string") return Object(_babel_runtime_helpers_esm_arrayLikeToArray__WEBPACK_IMPORTED_MODULE_0__["default"])(o, minLen);
   var n = Object.prototype.toString.call(o).slice(8, -1);
   if (n === "Object" && o.constructor) n = o.constructor.name;
   if (n === "Map" || n === "Set") return Array.from(o);
-  if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return Object(_arrayLikeToArray__WEBPACK_IMPORTED_MODULE_0__["default"])(o, minLen);
+  if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return Object(_babel_runtime_helpers_esm_arrayLikeToArray__WEBPACK_IMPORTED_MODULE_0__["default"])(o, minLen);
 }
 
 /***/ }),
@@ -58107,7 +58316,7 @@ function startWith() {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return _inherits; });
-/* harmony import */ var _setPrototypeOf__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./setPrototypeOf */ "s4An");
+/* harmony import */ var _babel_runtime_helpers_esm_setPrototypeOf__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @babel/runtime/helpers/esm/setPrototypeOf */ "s4An");
 
 function _inherits(subClass, superClass) {
   if (typeof superClass !== "function" && superClass !== null) {
@@ -58121,7 +58330,7 @@ function _inherits(subClass, superClass) {
       configurable: true
     }
   });
-  if (superClass) Object(_setPrototypeOf__WEBPACK_IMPORTED_MODULE_0__["default"])(subClass, superClass);
+  if (superClass) Object(_babel_runtime_helpers_esm_setPrototypeOf__WEBPACK_IMPORTED_MODULE_0__["default"])(subClass, superClass);
 }
 
 /***/ }),
@@ -58176,16 +58385,16 @@ function findIndex(predicate, thisArg) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return _toConsumableArray; });
-/* harmony import */ var _arrayWithoutHoles__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./arrayWithoutHoles */ "YAWx");
-/* harmony import */ var _iterableToArray__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./iterableToArray */ "25BE");
-/* harmony import */ var _unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./unsupportedIterableToArray */ "BsWD");
-/* harmony import */ var _nonIterableSpread__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./nonIterableSpread */ "NCdM");
+/* harmony import */ var _babel_runtime_helpers_esm_arrayWithoutHoles__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @babel/runtime/helpers/esm/arrayWithoutHoles */ "YAWx");
+/* harmony import */ var _babel_runtime_helpers_esm_iterableToArray__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @babel/runtime/helpers/esm/iterableToArray */ "25BE");
+/* harmony import */ var _babel_runtime_helpers_esm_unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @babel/runtime/helpers/esm/unsupportedIterableToArray */ "BsWD");
+/* harmony import */ var _babel_runtime_helpers_esm_nonIterableSpread__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @babel/runtime/helpers/esm/nonIterableSpread */ "NCdM");
 
 
 
 
 function _toConsumableArray(arr) {
-  return Object(_arrayWithoutHoles__WEBPACK_IMPORTED_MODULE_0__["default"])(arr) || Object(_iterableToArray__WEBPACK_IMPORTED_MODULE_1__["default"])(arr) || Object(_unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_2__["default"])(arr) || Object(_nonIterableSpread__WEBPACK_IMPORTED_MODULE_3__["default"])();
+  return Object(_babel_runtime_helpers_esm_arrayWithoutHoles__WEBPACK_IMPORTED_MODULE_0__["default"])(arr) || Object(_babel_runtime_helpers_esm_iterableToArray__WEBPACK_IMPORTED_MODULE_1__["default"])(arr) || Object(_babel_runtime_helpers_esm_unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_2__["default"])(arr) || Object(_babel_runtime_helpers_esm_nonIterableSpread__WEBPACK_IMPORTED_MODULE_3__["default"])();
 }
 
 /***/ }),
@@ -58440,26 +58649,26 @@ function noop() {}
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return _createSuper; });
-/* harmony import */ var _getPrototypeOf__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./getPrototypeOf */ "foSv");
-/* harmony import */ var _isNativeReflectConstruct__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isNativeReflectConstruct */ "2WcH");
-/* harmony import */ var _possibleConstructorReturn__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./possibleConstructorReturn */ "md7G");
+/* harmony import */ var _babel_runtime_helpers_esm_getPrototypeOf__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @babel/runtime/helpers/esm/getPrototypeOf */ "foSv");
+/* harmony import */ var _babel_runtime_helpers_esm_isNativeReflectConstruct__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @babel/runtime/helpers/esm/isNativeReflectConstruct */ "2WcH");
+/* harmony import */ var _babel_runtime_helpers_esm_possibleConstructorReturn__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @babel/runtime/helpers/esm/possibleConstructorReturn */ "md7G");
 
 
 
 function _createSuper(Derived) {
-  var hasNativeReflectConstruct = Object(_isNativeReflectConstruct__WEBPACK_IMPORTED_MODULE_1__["default"])();
+  var hasNativeReflectConstruct = Object(_babel_runtime_helpers_esm_isNativeReflectConstruct__WEBPACK_IMPORTED_MODULE_1__["default"])();
   return function _createSuperInternal() {
-    var Super = Object(_getPrototypeOf__WEBPACK_IMPORTED_MODULE_0__["default"])(Derived),
+    var Super = Object(_babel_runtime_helpers_esm_getPrototypeOf__WEBPACK_IMPORTED_MODULE_0__["default"])(Derived),
         result;
 
     if (hasNativeReflectConstruct) {
-      var NewTarget = Object(_getPrototypeOf__WEBPACK_IMPORTED_MODULE_0__["default"])(this).constructor;
+      var NewTarget = Object(_babel_runtime_helpers_esm_getPrototypeOf__WEBPACK_IMPORTED_MODULE_0__["default"])(this).constructor;
       result = Reflect.construct(Super, arguments, NewTarget);
     } else {
       result = Super.apply(this, arguments);
     }
 
-    return Object(_possibleConstructorReturn__WEBPACK_IMPORTED_MODULE_2__["default"])(this, result);
+    return Object(_babel_runtime_helpers_esm_possibleConstructorReturn__WEBPACK_IMPORTED_MODULE_2__["default"])(this, result);
   };
 }
 
@@ -59231,16 +59440,16 @@ var SubscribeOnObservable = /*#__PURE__*/function (_Observable) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return _slicedToArray; });
-/* harmony import */ var _arrayWithHoles__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./arrayWithHoles */ "DSFK");
-/* harmony import */ var _iterableToArrayLimit__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./iterableToArrayLimit */ "CfBk");
-/* harmony import */ var _unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./unsupportedIterableToArray */ "BsWD");
-/* harmony import */ var _nonIterableRest__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./nonIterableRest */ "PYwp");
+/* harmony import */ var _babel_runtime_helpers_esm_arrayWithHoles__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @babel/runtime/helpers/esm/arrayWithHoles */ "DSFK");
+/* harmony import */ var _babel_runtime_helpers_esm_iterableToArrayLimit__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @babel/runtime/helpers/esm/iterableToArrayLimit */ "CfBk");
+/* harmony import */ var _babel_runtime_helpers_esm_unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @babel/runtime/helpers/esm/unsupportedIterableToArray */ "BsWD");
+/* harmony import */ var _babel_runtime_helpers_esm_nonIterableRest__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @babel/runtime/helpers/esm/nonIterableRest */ "PYwp");
 
 
 
 
 function _slicedToArray(arr, i) {
-  return Object(_arrayWithHoles__WEBPACK_IMPORTED_MODULE_0__["default"])(arr) || Object(_iterableToArrayLimit__WEBPACK_IMPORTED_MODULE_1__["default"])(arr, i) || Object(_unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_2__["default"])(arr, i) || Object(_nonIterableRest__WEBPACK_IMPORTED_MODULE_3__["default"])();
+  return Object(_babel_runtime_helpers_esm_arrayWithHoles__WEBPACK_IMPORTED_MODULE_0__["default"])(arr) || Object(_babel_runtime_helpers_esm_iterableToArrayLimit__WEBPACK_IMPORTED_MODULE_1__["default"])(arr, i) || Object(_babel_runtime_helpers_esm_unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_2__["default"])(arr, i) || Object(_babel_runtime_helpers_esm_nonIterableRest__WEBPACK_IMPORTED_MODULE_3__["default"])();
 }
 
 /***/ }),
@@ -60340,12 +60549,12 @@ function dispatchError(state) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return _construct; });
-/* harmony import */ var _setPrototypeOf__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./setPrototypeOf */ "s4An");
-/* harmony import */ var _isNativeReflectConstruct__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./isNativeReflectConstruct */ "2WcH");
+/* harmony import */ var _babel_runtime_helpers_esm_setPrototypeOf__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @babel/runtime/helpers/esm/setPrototypeOf */ "s4An");
+/* harmony import */ var _babel_runtime_helpers_esm_isNativeReflectConstruct__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @babel/runtime/helpers/esm/isNativeReflectConstruct */ "2WcH");
 
 
 function _construct(Parent, args, Class) {
-  if (Object(_isNativeReflectConstruct__WEBPACK_IMPORTED_MODULE_1__["default"])()) {
+  if (Object(_babel_runtime_helpers_esm_isNativeReflectConstruct__WEBPACK_IMPORTED_MODULE_1__["default"])()) {
     _construct = Reflect.construct;
   } else {
     _construct = function _construct(Parent, args, Class) {
@@ -60353,7 +60562,7 @@ function _construct(Parent, args, Class) {
       a.push.apply(a, args);
       var Constructor = Function.bind.apply(Parent, a);
       var instance = new Constructor();
-      if (Class) Object(_setPrototypeOf__WEBPACK_IMPORTED_MODULE_0__["default"])(instance, Class.prototype);
+      if (Class) Object(_babel_runtime_helpers_esm_setPrototypeOf__WEBPACK_IMPORTED_MODULE_0__["default"])(instance, Class.prototype);
       return instance;
     };
   }
@@ -60438,14 +60647,14 @@ var AsapScheduler = /*#__PURE__*/function (_AsyncScheduler) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return _get; });
-/* harmony import */ var _superPropBase__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./superPropBase */ "XTTE");
+/* harmony import */ var _babel_runtime_helpers_esm_superPropBase__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @babel/runtime/helpers/esm/superPropBase */ "XTTE");
 
 function _get(target, property, receiver) {
   if (typeof Reflect !== "undefined" && Reflect.get) {
     _get = Reflect.get;
   } else {
     _get = function _get(target, property, receiver) {
-      var base = Object(_superPropBase__WEBPACK_IMPORTED_MODULE_0__["default"])(target, property);
+      var base = Object(_babel_runtime_helpers_esm_superPropBase__WEBPACK_IMPORTED_MODULE_0__["default"])(target, property);
       if (!base) return;
       var desc = Object.getOwnPropertyDescriptor(base, property);
 
@@ -60569,16 +60778,16 @@ function first(predicate, defaultValue) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return _toArray; });
-/* harmony import */ var _arrayWithHoles__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./arrayWithHoles */ "DSFK");
-/* harmony import */ var _iterableToArray__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./iterableToArray */ "25BE");
-/* harmony import */ var _unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./unsupportedIterableToArray */ "BsWD");
-/* harmony import */ var _nonIterableRest__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./nonIterableRest */ "PYwp");
+/* harmony import */ var _babel_runtime_helpers_esm_arrayWithHoles__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @babel/runtime/helpers/esm/arrayWithHoles */ "DSFK");
+/* harmony import */ var _babel_runtime_helpers_esm_iterableToArray__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @babel/runtime/helpers/esm/iterableToArray */ "25BE");
+/* harmony import */ var _babel_runtime_helpers_esm_unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @babel/runtime/helpers/esm/unsupportedIterableToArray */ "BsWD");
+/* harmony import */ var _babel_runtime_helpers_esm_nonIterableRest__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @babel/runtime/helpers/esm/nonIterableRest */ "PYwp");
 
 
 
 
 function _toArray(arr) {
-  return Object(_arrayWithHoles__WEBPACK_IMPORTED_MODULE_0__["default"])(arr) || Object(_iterableToArray__WEBPACK_IMPORTED_MODULE_1__["default"])(arr) || Object(_unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_2__["default"])(arr) || Object(_nonIterableRest__WEBPACK_IMPORTED_MODULE_3__["default"])();
+  return Object(_babel_runtime_helpers_esm_arrayWithHoles__WEBPACK_IMPORTED_MODULE_0__["default"])(arr) || Object(_babel_runtime_helpers_esm_iterableToArray__WEBPACK_IMPORTED_MODULE_1__["default"])(arr) || Object(_babel_runtime_helpers_esm_unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_2__["default"])(arr) || Object(_babel_runtime_helpers_esm_nonIterableRest__WEBPACK_IMPORTED_MODULE_3__["default"])();
 }
 
 /***/ }),
@@ -61817,11 +62026,11 @@ var AnonymousSubject = /*#__PURE__*/function (_Subject) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return _superPropBase; });
-/* harmony import */ var _getPrototypeOf__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./getPrototypeOf */ "foSv");
+/* harmony import */ var _babel_runtime_helpers_esm_getPrototypeOf__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @babel/runtime/helpers/esm/getPrototypeOf */ "foSv");
 
 function _superPropBase(object, property) {
   while (!Object.prototype.hasOwnProperty.call(object, property)) {
-    object = Object(_getPrototypeOf__WEBPACK_IMPORTED_MODULE_0__["default"])(object);
+    object = Object(_babel_runtime_helpers_esm_getPrototypeOf__WEBPACK_IMPORTED_MODULE_0__["default"])(object);
     if (object === null) break;
   }
 
@@ -62110,10 +62319,10 @@ function isNumeric(val) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return _arrayWithoutHoles; });
-/* harmony import */ var _arrayLikeToArray__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./arrayLikeToArray */ "a3WO");
+/* harmony import */ var _babel_runtime_helpers_esm_arrayLikeToArray__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @babel/runtime/helpers/esm/arrayLikeToArray */ "a3WO");
 
 function _arrayWithoutHoles(arr) {
-  if (Array.isArray(arr)) return Object(_arrayLikeToArray__WEBPACK_IMPORTED_MODULE_0__["default"])(arr);
+  if (Array.isArray(arr)) return Object(_babel_runtime_helpers_esm_arrayLikeToArray__WEBPACK_IMPORTED_MODULE_0__["default"])(arr);
 }
 
 /***/ }),
@@ -62616,7 +62825,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 /**
- * @license Angular v10.1.0
+ * @license Angular v10.2.3
  * (c) 2010-2020 Google LLC. https://angular.io/
  * License: MIT
  */
@@ -63250,7 +63459,7 @@ var CachedResourceLoader = /*#__PURE__*/function (_ResourceLoader2) {
  */
 
 
-var VERSION = new _angular_core__WEBPACK_IMPORTED_MODULE_6__["Version"]('10.1.0');
+var VERSION = new _angular_core__WEBPACK_IMPORTED_MODULE_6__["Version"]('10.2.3');
 /**
  * @license
  * Copyright Google LLC All Rights Reserved.
@@ -64415,7 +64624,7 @@ function combineLatest() {
 /*!******************************************************************!*\
   !*** ./node_modules/@angular/core/__ivy_ngcc__/fesm2015/core.js ***!
   \******************************************************************/
-/*! exports provided: ANALYZE_FOR_ENTRY_COMPONENTS, APP_BOOTSTRAP_LISTENER, APP_ID, APP_INITIALIZER, ApplicationInitStatus, ApplicationModule, ApplicationRef, Attribute, COMPILER_OPTIONS, CUSTOM_ELEMENTS_SCHEMA, ChangeDetectionStrategy, ChangeDetectorRef, Compiler, CompilerFactory, Component, ComponentFactory, ComponentFactoryResolver, ComponentRef, ContentChild, ContentChildren, DEFAULT_CURRENCY_CODE, DebugElement, DebugEventListener, DebugNode, DefaultIterableDiffer, Directive, ElementRef, EmbeddedViewRef, ErrorHandler, EventEmitter, Host, HostBinding, HostListener, INJECTOR, Inject, InjectFlags, Injectable, InjectionToken, Injector, Input, IterableDiffers, KeyValueDiffers, LOCALE_ID, MissingTranslationStrategy, ModuleWithComponentFactories, NO_ERRORS_SCHEMA, NgModule, NgModuleFactory, NgModuleFactoryLoader, NgModuleRef, NgProbeToken, NgZone, Optional, Output, PACKAGE_ROOT_URL, PLATFORM_ID, PLATFORM_INITIALIZER, Pipe, PlatformRef, Query, QueryList, ReflectiveInjector, ReflectiveKey, Renderer2, RendererFactory2, RendererStyleFlags2, ResolvedReflectiveFactory, Sanitizer, SecurityContext, Self, SimpleChange, SkipSelf, SystemJsNgModuleLoader, SystemJsNgModuleLoaderConfig, TRANSLATIONS, TRANSLATIONS_FORMAT, TemplateRef, Testability, TestabilityRegistry, Type, VERSION, Version, ViewChild, ViewChildren, ViewContainerRef, ViewEncapsulation, ViewRef, WrappedValue, asNativeElements, assertPlatform, createPlatform, createPlatformFactory, defineInjectable, destroyPlatform, enableProdMode, forwardRef, getDebugNode, getModuleFactory, getPlatform, inject, isDevMode, platformCore, resolveForwardRef, setTestabilityGetter, ɵ0, ɵ1, ɵALLOW_MULTIPLE_PLATFORMS, ɵAPP_ID_RANDOM_PROVIDER, ɵChangeDetectorStatus, ɵCodegenComponentFactoryResolver, ɵCompiler_compileModuleAndAllComponentsAsync__POST_R3__, ɵCompiler_compileModuleAndAllComponentsSync__POST_R3__, ɵCompiler_compileModuleAsync__POST_R3__, ɵCompiler_compileModuleSync__POST_R3__, ɵComponentFactory, ɵConsole, ɵDEFAULT_LOCALE_ID, ɵEMPTY_ARRAY, ɵEMPTY_MAP, ɵINJECTOR_IMPL__POST_R3__, ɵINJECTOR_SCOPE, ɵLifecycleHooksFeature, ɵLocaleDataIndex, ɵNG_COMP_DEF, ɵNG_DIR_DEF, ɵNG_ELEMENT_ID, ɵNG_INJ_DEF, ɵNG_MOD_DEF, ɵNG_PIPE_DEF, ɵNG_PROV_DEF, ɵNOT_FOUND_CHECK_ONLY_ELEMENT_INJECTOR, ɵNO_CHANGE, ɵNgModuleFactory, ɵNoopNgZone, ɵReflectionCapabilities, ɵRender3ComponentFactory, ɵRender3ComponentRef, ɵRender3NgModuleRef, ɵSWITCH_CHANGE_DETECTOR_REF_FACTORY__POST_R3__, ɵSWITCH_COMPILE_COMPONENT__POST_R3__, ɵSWITCH_COMPILE_DIRECTIVE__POST_R3__, ɵSWITCH_COMPILE_INJECTABLE__POST_R3__, ɵSWITCH_COMPILE_NGMODULE__POST_R3__, ɵSWITCH_COMPILE_PIPE__POST_R3__, ɵSWITCH_ELEMENT_REF_FACTORY__POST_R3__, ɵSWITCH_IVY_ENABLED__POST_R3__, ɵSWITCH_RENDERER2_FACTORY__POST_R3__, ɵSWITCH_TEMPLATE_REF_FACTORY__POST_R3__, ɵSWITCH_VIEW_CONTAINER_REF_FACTORY__POST_R3__, ɵ_sanitizeHtml, ɵ_sanitizeUrl, ɵallowSanitizationBypassAndThrow, ɵand, ɵangular_packages_core_core_a, ɵangular_packages_core_core_b, ɵangular_packages_core_core_ba, ɵangular_packages_core_core_bb, ɵangular_packages_core_core_bc, ɵangular_packages_core_core_bd, ɵangular_packages_core_core_be, ɵangular_packages_core_core_bg, ɵangular_packages_core_core_bh, ɵangular_packages_core_core_bi, ɵangular_packages_core_core_bj, ɵangular_packages_core_core_bk, ɵangular_packages_core_core_bl, ɵangular_packages_core_core_bm, ɵangular_packages_core_core_bn, ɵangular_packages_core_core_bo, ɵangular_packages_core_core_bq, ɵangular_packages_core_core_br, ɵangular_packages_core_core_c, ɵangular_packages_core_core_d, ɵangular_packages_core_core_e, ɵangular_packages_core_core_f, ɵangular_packages_core_core_g, ɵangular_packages_core_core_h, ɵangular_packages_core_core_i, ɵangular_packages_core_core_j, ɵangular_packages_core_core_k, ɵangular_packages_core_core_l, ɵangular_packages_core_core_m, ɵangular_packages_core_core_n, ɵangular_packages_core_core_o, ɵangular_packages_core_core_p, ɵangular_packages_core_core_q, ɵangular_packages_core_core_r, ɵangular_packages_core_core_s, ɵangular_packages_core_core_t, ɵangular_packages_core_core_u, ɵangular_packages_core_core_v, ɵangular_packages_core_core_w, ɵangular_packages_core_core_x, ɵangular_packages_core_core_y, ɵangular_packages_core_core_z, ɵbypassSanitizationTrustHtml, ɵbypassSanitizationTrustResourceUrl, ɵbypassSanitizationTrustScript, ɵbypassSanitizationTrustStyle, ɵbypassSanitizationTrustUrl, ɵccf, ɵclearOverrides, ɵclearResolutionOfComponentResourcesQueue, ɵcmf, ɵcompileComponent, ɵcompileDirective, ɵcompileNgModule, ɵcompileNgModuleDefs, ɵcompileNgModuleFactory__POST_R3__, ɵcompilePipe, ɵcreateInjector, ɵcrt, ɵdefaultIterableDiffers, ɵdefaultKeyValueDiffers, ɵdetectChanges, ɵdevModeEqual, ɵdid, ɵeld, ɵfindLocaleData, ɵflushModuleScopingQueueAsMuchAsPossible, ɵgetComponentViewDefinitionFactory, ɵgetDebugNodeR2, ɵgetDebugNode__POST_R3__, ɵgetDirectives, ɵgetHostElement, ɵgetInjectableDef, ɵgetLContext, ɵgetLocaleCurrencyCode, ɵgetLocalePluralCase, ɵgetModuleFactory__POST_R3__, ɵgetSanitizationBypassType, ɵglobal, ɵinitServicesIfNeeded, ɵinlineInterpolate, ɵinterpolate, ɵisBoundToModule__POST_R3__, ɵisDefaultChangeDetectionStrategy, ɵisListLikeIterable, ɵisObservable, ɵisPromise, ɵivyEnabled, ɵmakeDecorator, ɵmarkDirty, ɵmod, ɵmpd, ɵncd, ɵnoSideEffects, ɵnov, ɵoverrideComponentView, ɵoverrideProvider, ɵpad, ɵpatchComponentDefWithScope, ɵpid, ɵpod, ɵppd, ɵprd, ɵpublishDefaultGlobalUtils, ɵpublishGlobalUtil, ɵqud, ɵregisterLocaleData, ɵregisterModuleFactory, ɵregisterNgModuleType, ɵrenderComponent, ɵresetCompiledComponents, ɵresetJitOptions, ɵresolveComponentResources, ɵsetClassMetadata, ɵsetCurrentInjector, ɵsetDocument, ɵsetLocaleId, ɵstore, ɵstringify, ɵted, ɵtransitiveScopesFor, ɵunregisterLocaleData, ɵunv, ɵunwrapSafeValue, ɵvid, ɵwhenRendered, ɵɵCopyDefinitionFeature, ɵɵInheritDefinitionFeature, ɵɵNgOnChangesFeature, ɵɵProvidersFeature, ɵɵadvance, ɵɵattribute, ɵɵattributeInterpolate1, ɵɵattributeInterpolate2, ɵɵattributeInterpolate3, ɵɵattributeInterpolate4, ɵɵattributeInterpolate5, ɵɵattributeInterpolate6, ɵɵattributeInterpolate7, ɵɵattributeInterpolate8, ɵɵattributeInterpolateV, ɵɵclassMap, ɵɵclassMapInterpolate1, ɵɵclassMapInterpolate2, ɵɵclassMapInterpolate3, ɵɵclassMapInterpolate4, ɵɵclassMapInterpolate5, ɵɵclassMapInterpolate6, ɵɵclassMapInterpolate7, ɵɵclassMapInterpolate8, ɵɵclassMapInterpolateV, ɵɵclassProp, ɵɵcontentQuery, ɵɵdefineComponent, ɵɵdefineDirective, ɵɵdefineInjectable, ɵɵdefineInjector, ɵɵdefineNgModule, ɵɵdefinePipe, ɵɵdirectiveInject, ɵɵdisableBindings, ɵɵelement, ɵɵelementContainer, ɵɵelementContainerEnd, ɵɵelementContainerStart, ɵɵelementEnd, ɵɵelementStart, ɵɵenableBindings, ɵɵgetCurrentView, ɵɵgetFactoryOf, ɵɵgetInheritedFactory, ɵɵhostProperty, ɵɵi18n, ɵɵi18nApply, ɵɵi18nAttributes, ɵɵi18nEnd, ɵɵi18nExp, ɵɵi18nPostprocess, ɵɵi18nStart, ɵɵinject, ɵɵinjectAttribute, ɵɵinjectPipeChangeDetectorRef, ɵɵinvalidFactory, ɵɵinvalidFactoryDep, ɵɵlistener, ɵɵloadQuery, ɵɵnamespaceHTML, ɵɵnamespaceMathML, ɵɵnamespaceSVG, ɵɵnextContext, ɵɵpipe, ɵɵpipeBind1, ɵɵpipeBind2, ɵɵpipeBind3, ɵɵpipeBind4, ɵɵpipeBindV, ɵɵprojection, ɵɵprojectionDef, ɵɵproperty, ɵɵpropertyInterpolate, ɵɵpropertyInterpolate1, ɵɵpropertyInterpolate2, ɵɵpropertyInterpolate3, ɵɵpropertyInterpolate4, ɵɵpropertyInterpolate5, ɵɵpropertyInterpolate6, ɵɵpropertyInterpolate7, ɵɵpropertyInterpolate8, ɵɵpropertyInterpolateV, ɵɵpureFunction0, ɵɵpureFunction1, ɵɵpureFunction2, ɵɵpureFunction3, ɵɵpureFunction4, ɵɵpureFunction5, ɵɵpureFunction6, ɵɵpureFunction7, ɵɵpureFunction8, ɵɵpureFunctionV, ɵɵqueryRefresh, ɵɵreference, ɵɵresolveBody, ɵɵresolveDocument, ɵɵresolveWindow, ɵɵrestoreView, ɵɵsanitizeHtml, ɵɵsanitizeResourceUrl, ɵɵsanitizeScript, ɵɵsanitizeStyle, ɵɵsanitizeUrl, ɵɵsanitizeUrlOrResourceUrl, ɵɵselect, ɵɵsetComponentScope, ɵɵsetNgModuleScope, ɵɵstaticContentQuery, ɵɵstaticViewQuery, ɵɵstyleMap, ɵɵstyleMapInterpolate1, ɵɵstyleMapInterpolate2, ɵɵstyleMapInterpolate3, ɵɵstyleMapInterpolate4, ɵɵstyleMapInterpolate5, ɵɵstyleMapInterpolate6, ɵɵstyleMapInterpolate7, ɵɵstyleMapInterpolate8, ɵɵstyleMapInterpolateV, ɵɵstyleProp, ɵɵstylePropInterpolate1, ɵɵstylePropInterpolate2, ɵɵstylePropInterpolate3, ɵɵstylePropInterpolate4, ɵɵstylePropInterpolate5, ɵɵstylePropInterpolate6, ɵɵstylePropInterpolate7, ɵɵstylePropInterpolate8, ɵɵstylePropInterpolateV, ɵɵsyntheticHostListener, ɵɵsyntheticHostProperty, ɵɵtemplate, ɵɵtemplateRefExtractor, ɵɵtext, ɵɵtextInterpolate, ɵɵtextInterpolate1, ɵɵtextInterpolate2, ɵɵtextInterpolate3, ɵɵtextInterpolate4, ɵɵtextInterpolate5, ɵɵtextInterpolate6, ɵɵtextInterpolate7, ɵɵtextInterpolate8, ɵɵtextInterpolateV, ɵɵviewQuery */
+/*! exports provided: ANALYZE_FOR_ENTRY_COMPONENTS, APP_BOOTSTRAP_LISTENER, APP_ID, APP_INITIALIZER, ApplicationInitStatus, ApplicationModule, ApplicationRef, Attribute, COMPILER_OPTIONS, CUSTOM_ELEMENTS_SCHEMA, ChangeDetectionStrategy, ChangeDetectorRef, Compiler, CompilerFactory, Component, ComponentFactory, ComponentFactoryResolver, ComponentRef, ContentChild, ContentChildren, DEFAULT_CURRENCY_CODE, DebugElement, DebugEventListener, DebugNode, DefaultIterableDiffer, Directive, ElementRef, EmbeddedViewRef, ErrorHandler, EventEmitter, Host, HostBinding, HostListener, INJECTOR, Inject, InjectFlags, Injectable, InjectionToken, Injector, Input, IterableDiffers, KeyValueDiffers, LOCALE_ID, MissingTranslationStrategy, ModuleWithComponentFactories, NO_ERRORS_SCHEMA, NgModule, NgModuleFactory, NgModuleFactoryLoader, NgModuleRef, NgProbeToken, NgZone, Optional, Output, PACKAGE_ROOT_URL, PLATFORM_ID, PLATFORM_INITIALIZER, Pipe, PlatformRef, Query, QueryList, ReflectiveInjector, ReflectiveKey, Renderer2, RendererFactory2, RendererStyleFlags2, ResolvedReflectiveFactory, Sanitizer, SecurityContext, Self, SimpleChange, SkipSelf, SystemJsNgModuleLoader, SystemJsNgModuleLoaderConfig, TRANSLATIONS, TRANSLATIONS_FORMAT, TemplateRef, Testability, TestabilityRegistry, Type, VERSION, Version, ViewChild, ViewChildren, ViewContainerRef, ViewEncapsulation, ViewRef, WrappedValue, asNativeElements, assertPlatform, createPlatform, createPlatformFactory, defineInjectable, destroyPlatform, enableProdMode, forwardRef, getDebugNode, getModuleFactory, getPlatform, inject, isDevMode, platformCore, resolveForwardRef, setTestabilityGetter, ɵ0, ɵ1, ɵALLOW_MULTIPLE_PLATFORMS, ɵAPP_ID_RANDOM_PROVIDER, ɵChangeDetectorStatus, ɵCodegenComponentFactoryResolver, ɵCompiler_compileModuleAndAllComponentsAsync__POST_R3__, ɵCompiler_compileModuleAndAllComponentsSync__POST_R3__, ɵCompiler_compileModuleAsync__POST_R3__, ɵCompiler_compileModuleSync__POST_R3__, ɵComponentFactory, ɵConsole, ɵDEFAULT_LOCALE_ID, ɵEMPTY_ARRAY, ɵEMPTY_MAP, ɵINJECTOR_IMPL__POST_R3__, ɵINJECTOR_SCOPE, ɵLifecycleHooksFeature, ɵLocaleDataIndex, ɵNG_COMP_DEF, ɵNG_DIR_DEF, ɵNG_ELEMENT_ID, ɵNG_INJ_DEF, ɵNG_MOD_DEF, ɵNG_PIPE_DEF, ɵNG_PROV_DEF, ɵNOT_FOUND_CHECK_ONLY_ELEMENT_INJECTOR, ɵNO_CHANGE, ɵNgModuleFactory, ɵNoopNgZone, ɵReflectionCapabilities, ɵRender3ComponentFactory, ɵRender3ComponentRef, ɵRender3NgModuleRef, ɵSWITCH_CHANGE_DETECTOR_REF_FACTORY__POST_R3__, ɵSWITCH_COMPILE_COMPONENT__POST_R3__, ɵSWITCH_COMPILE_DIRECTIVE__POST_R3__, ɵSWITCH_COMPILE_INJECTABLE__POST_R3__, ɵSWITCH_COMPILE_NGMODULE__POST_R3__, ɵSWITCH_COMPILE_PIPE__POST_R3__, ɵSWITCH_ELEMENT_REF_FACTORY__POST_R3__, ɵSWITCH_IVY_ENABLED__POST_R3__, ɵSWITCH_RENDERER2_FACTORY__POST_R3__, ɵSWITCH_TEMPLATE_REF_FACTORY__POST_R3__, ɵSWITCH_VIEW_CONTAINER_REF_FACTORY__POST_R3__, ɵ_sanitizeHtml, ɵ_sanitizeUrl, ɵallowSanitizationBypassAndThrow, ɵand, ɵangular_packages_core_core_a, ɵangular_packages_core_core_b, ɵangular_packages_core_core_ba, ɵangular_packages_core_core_bb, ɵangular_packages_core_core_bc, ɵangular_packages_core_core_bd, ɵangular_packages_core_core_bf, ɵangular_packages_core_core_bg, ɵangular_packages_core_core_bh, ɵangular_packages_core_core_bi, ɵangular_packages_core_core_bj, ɵangular_packages_core_core_bk, ɵangular_packages_core_core_bl, ɵangular_packages_core_core_bm, ɵangular_packages_core_core_bn, ɵangular_packages_core_core_bp, ɵangular_packages_core_core_bq, ɵangular_packages_core_core_c, ɵangular_packages_core_core_d, ɵangular_packages_core_core_e, ɵangular_packages_core_core_f, ɵangular_packages_core_core_g, ɵangular_packages_core_core_h, ɵangular_packages_core_core_i, ɵangular_packages_core_core_j, ɵangular_packages_core_core_k, ɵangular_packages_core_core_l, ɵangular_packages_core_core_m, ɵangular_packages_core_core_n, ɵangular_packages_core_core_o, ɵangular_packages_core_core_p, ɵangular_packages_core_core_q, ɵangular_packages_core_core_r, ɵangular_packages_core_core_s, ɵangular_packages_core_core_t, ɵangular_packages_core_core_u, ɵangular_packages_core_core_v, ɵangular_packages_core_core_w, ɵangular_packages_core_core_x, ɵangular_packages_core_core_y, ɵangular_packages_core_core_z, ɵbypassSanitizationTrustHtml, ɵbypassSanitizationTrustResourceUrl, ɵbypassSanitizationTrustScript, ɵbypassSanitizationTrustStyle, ɵbypassSanitizationTrustUrl, ɵccf, ɵclearOverrides, ɵclearResolutionOfComponentResourcesQueue, ɵcmf, ɵcompileComponent, ɵcompileDirective, ɵcompileNgModule, ɵcompileNgModuleDefs, ɵcompileNgModuleFactory__POST_R3__, ɵcompilePipe, ɵcreateInjector, ɵcrt, ɵdefaultIterableDiffers, ɵdefaultKeyValueDiffers, ɵdetectChanges, ɵdevModeEqual, ɵdid, ɵeld, ɵfindLocaleData, ɵflushModuleScopingQueueAsMuchAsPossible, ɵgetComponentViewDefinitionFactory, ɵgetDebugNodeR2, ɵgetDebugNode__POST_R3__, ɵgetDirectives, ɵgetHostElement, ɵgetInjectableDef, ɵgetLContext, ɵgetLocaleCurrencyCode, ɵgetLocalePluralCase, ɵgetModuleFactory__POST_R3__, ɵgetSanitizationBypassType, ɵglobal, ɵinitServicesIfNeeded, ɵinlineInterpolate, ɵinterpolate, ɵisBoundToModule__POST_R3__, ɵisDefaultChangeDetectionStrategy, ɵisListLikeIterable, ɵisObservable, ɵisPromise, ɵivyEnabled, ɵmakeDecorator, ɵmarkDirty, ɵmod, ɵmpd, ɵncd, ɵnoSideEffects, ɵnov, ɵoverrideComponentView, ɵoverrideProvider, ɵpad, ɵpatchComponentDefWithScope, ɵpid, ɵpod, ɵppd, ɵprd, ɵpublishDefaultGlobalUtils, ɵpublishGlobalUtil, ɵqud, ɵregisterLocaleData, ɵregisterModuleFactory, ɵregisterNgModuleType, ɵrenderComponent, ɵresetCompiledComponents, ɵresetJitOptions, ɵresolveComponentResources, ɵsetClassMetadata, ɵsetCurrentInjector, ɵsetDocument, ɵsetLocaleId, ɵstore, ɵstringify, ɵted, ɵtransitiveScopesFor, ɵunregisterLocaleData, ɵunv, ɵunwrapSafeValue, ɵvid, ɵwhenRendered, ɵɵCopyDefinitionFeature, ɵɵInheritDefinitionFeature, ɵɵNgOnChangesFeature, ɵɵProvidersFeature, ɵɵadvance, ɵɵattribute, ɵɵattributeInterpolate1, ɵɵattributeInterpolate2, ɵɵattributeInterpolate3, ɵɵattributeInterpolate4, ɵɵattributeInterpolate5, ɵɵattributeInterpolate6, ɵɵattributeInterpolate7, ɵɵattributeInterpolate8, ɵɵattributeInterpolateV, ɵɵclassMap, ɵɵclassMapInterpolate1, ɵɵclassMapInterpolate2, ɵɵclassMapInterpolate3, ɵɵclassMapInterpolate4, ɵɵclassMapInterpolate5, ɵɵclassMapInterpolate6, ɵɵclassMapInterpolate7, ɵɵclassMapInterpolate8, ɵɵclassMapInterpolateV, ɵɵclassProp, ɵɵcontentQuery, ɵɵdefineComponent, ɵɵdefineDirective, ɵɵdefineInjectable, ɵɵdefineInjector, ɵɵdefineNgModule, ɵɵdefinePipe, ɵɵdirectiveInject, ɵɵdisableBindings, ɵɵelement, ɵɵelementContainer, ɵɵelementContainerEnd, ɵɵelementContainerStart, ɵɵelementEnd, ɵɵelementStart, ɵɵenableBindings, ɵɵgetCurrentView, ɵɵgetFactoryOf, ɵɵgetInheritedFactory, ɵɵhostProperty, ɵɵi18n, ɵɵi18nApply, ɵɵi18nAttributes, ɵɵi18nEnd, ɵɵi18nExp, ɵɵi18nPostprocess, ɵɵi18nStart, ɵɵinject, ɵɵinjectAttribute, ɵɵinjectPipeChangeDetectorRef, ɵɵinvalidFactory, ɵɵinvalidFactoryDep, ɵɵlistener, ɵɵloadQuery, ɵɵnamespaceHTML, ɵɵnamespaceMathML, ɵɵnamespaceSVG, ɵɵnextContext, ɵɵpipe, ɵɵpipeBind1, ɵɵpipeBind2, ɵɵpipeBind3, ɵɵpipeBind4, ɵɵpipeBindV, ɵɵprojection, ɵɵprojectionDef, ɵɵproperty, ɵɵpropertyInterpolate, ɵɵpropertyInterpolate1, ɵɵpropertyInterpolate2, ɵɵpropertyInterpolate3, ɵɵpropertyInterpolate4, ɵɵpropertyInterpolate5, ɵɵpropertyInterpolate6, ɵɵpropertyInterpolate7, ɵɵpropertyInterpolate8, ɵɵpropertyInterpolateV, ɵɵpureFunction0, ɵɵpureFunction1, ɵɵpureFunction2, ɵɵpureFunction3, ɵɵpureFunction4, ɵɵpureFunction5, ɵɵpureFunction6, ɵɵpureFunction7, ɵɵpureFunction8, ɵɵpureFunctionV, ɵɵqueryRefresh, ɵɵreference, ɵɵresolveBody, ɵɵresolveDocument, ɵɵresolveWindow, ɵɵrestoreView, ɵɵsanitizeHtml, ɵɵsanitizeResourceUrl, ɵɵsanitizeScript, ɵɵsanitizeStyle, ɵɵsanitizeUrl, ɵɵsanitizeUrlOrResourceUrl, ɵɵsetComponentScope, ɵɵsetNgModuleScope, ɵɵstaticContentQuery, ɵɵstaticViewQuery, ɵɵstyleMap, ɵɵstyleMapInterpolate1, ɵɵstyleMapInterpolate2, ɵɵstyleMapInterpolate3, ɵɵstyleMapInterpolate4, ɵɵstyleMapInterpolate5, ɵɵstyleMapInterpolate6, ɵɵstyleMapInterpolate7, ɵɵstyleMapInterpolate8, ɵɵstyleMapInterpolateV, ɵɵstyleProp, ɵɵstylePropInterpolate1, ɵɵstylePropInterpolate2, ɵɵstylePropInterpolate3, ɵɵstylePropInterpolate4, ɵɵstylePropInterpolate5, ɵɵstylePropInterpolate6, ɵɵstylePropInterpolate7, ɵɵstylePropInterpolate8, ɵɵstylePropInterpolateV, ɵɵsyntheticHostListener, ɵɵsyntheticHostProperty, ɵɵtemplate, ɵɵtemplateRefExtractor, ɵɵtext, ɵɵtextInterpolate, ɵɵtextInterpolate1, ɵɵtextInterpolate2, ɵɵtextInterpolate3, ɵɵtextInterpolate4, ɵɵtextInterpolate5, ɵɵtextInterpolate6, ɵɵtextInterpolate7, ɵɵtextInterpolate8, ɵɵtextInterpolateV, ɵɵviewQuery */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -64577,20 +64786,19 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_b", function() { return injectInjectorOnly; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_ba", function() { return instructionState; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bb", function() { return getLView; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bc", function() { return getPreviousOrParentTNode; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bd", function() { return getBindingRoot; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_be", function() { return nextContextImpl; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bg", function() { return pureFunction1Internal; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bh", function() { return pureFunction2Internal; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bi", function() { return pureFunction3Internal; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bj", function() { return pureFunction4Internal; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bk", function() { return pureFunctionVInternal; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bl", function() { return getUrlSanitizer; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bm", function() { return makeParamDecorator; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bn", function() { return makePropDecorator; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bo", function() { return getClosureSafeProperty; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bq", function() { return getRootContext; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_br", function() { return i18nPostprocess; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bc", function() { return getBindingRoot; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bd", function() { return nextContextImpl; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bf", function() { return pureFunction1Internal; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bg", function() { return pureFunction2Internal; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bh", function() { return pureFunction3Internal; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bi", function() { return pureFunction4Internal; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bj", function() { return pureFunctionVInternal; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bk", function() { return getUrlSanitizer; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bl", function() { return makeParamDecorator; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bm", function() { return makePropDecorator; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bn", function() { return getClosureSafeProperty; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bp", function() { return getRootContext; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_bq", function() { return i18nPostprocess; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_c", function() { return NullInjector; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_d", function() { return ReflectiveInjector_; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵangular_packages_core_core_e", function() { return ReflectiveDependency; });
@@ -64804,7 +65012,6 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵɵsanitizeStyle", function() { return ɵɵsanitizeStyle; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵɵsanitizeUrl", function() { return ɵɵsanitizeUrl; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵɵsanitizeUrlOrResourceUrl", function() { return ɵɵsanitizeUrlOrResourceUrl; });
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵɵselect", function() { return ɵɵselect; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵɵsetComponentScope", function() { return ɵɵsetComponentScope; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵɵsetNgModuleScope", function() { return ɵɵsetNgModuleScope; });
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵɵstaticContentQuery", function() { return ɵɵstaticContentQuery; });
@@ -64851,10 +65058,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/slicedToArray */ "ODXe");
 /* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/toConsumableArray */ "KQm4");
 /* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_defineProperty__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/defineProperty */ "rePB");
-/* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toArray__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/toArray */ "T5bk");
-/* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/createForOfIteratorHelper */ "uFwe");
-/* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/inherits */ "Ji7U");
-/* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/createSuper */ "LK+K");
+/* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/createForOfIteratorHelper */ "uFwe");
+/* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/inherits */ "Ji7U");
+/* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/createSuper */ "LK+K");
+/* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toArray__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/toArray */ "T5bk");
 /* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/classCallCheck */ "1OyB");
 /* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/createClass */ "vuIU");
 /* harmony import */ var _home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_construct__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/construct */ "RHh3");
@@ -64875,7 +65082,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 /**
- * @license Angular v10.1.0
+ * @license Angular v10.2.3
  * (c) 2010-2020 Google LLC. https://angular.io/
  * License: MIT
  */
@@ -65665,10 +65872,110 @@ function initNgDevMode() {
       ngDevModeResetPerfCounters();
     }
 
-    return !!ngDevMode;
+    return typeof ngDevMode !== 'undefined' && !!ngDevMode;
   }
 
   return false;
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
+
+function assertNumber(actual, msg) {
+  if (!(typeof actual === 'number')) {
+    throwError(msg, typeof actual, 'number', '===');
+  }
+}
+
+function assertNumberInRange(actual, minInclusive, maxInclusive) {
+  assertNumber(actual, 'Expected a number');
+  assertLessThanOrEqual(actual, maxInclusive, 'Expected number to be less than or equal to');
+  assertGreaterThanOrEqual(actual, minInclusive, 'Expected number to be greater than or equal to');
+}
+
+function assertString(actual, msg) {
+  if (!(typeof actual === 'string')) {
+    throwError(msg, actual === null ? 'null' : typeof actual, 'string', '===');
+  }
+}
+
+function assertEqual(actual, expected, msg) {
+  if (!(actual == expected)) {
+    throwError(msg, actual, expected, '==');
+  }
+}
+
+function assertNotEqual(actual, expected, msg) {
+  if (!(actual != expected)) {
+    throwError(msg, actual, expected, '!=');
+  }
+}
+
+function assertSame(actual, expected, msg) {
+  if (!(actual === expected)) {
+    throwError(msg, actual, expected, '===');
+  }
+}
+
+function assertNotSame(actual, expected, msg) {
+  if (!(actual !== expected)) {
+    throwError(msg, actual, expected, '!==');
+  }
+}
+
+function assertLessThan(actual, expected, msg) {
+  if (!(actual < expected)) {
+    throwError(msg, actual, expected, '<');
+  }
+}
+
+function assertLessThanOrEqual(actual, expected, msg) {
+  if (!(actual <= expected)) {
+    throwError(msg, actual, expected, '<=');
+  }
+}
+
+function assertGreaterThan(actual, expected, msg) {
+  if (!(actual > expected)) {
+    throwError(msg, actual, expected, '>');
+  }
+}
+
+function assertGreaterThanOrEqual(actual, expected, msg) {
+  if (!(actual >= expected)) {
+    throwError(msg, actual, expected, '>=');
+  }
+}
+
+function assertNotDefined(actual, msg) {
+  if (actual != null) {
+    throwError(msg, actual, null, '==');
+  }
+}
+
+function assertDefined(actual, msg) {
+  if (actual == null) {
+    throwError(msg, actual, null, '!=');
+  }
+}
+
+function throwError(msg, actual, expected, comparison) {
+  throw new Error("ASSERTION ERROR: ".concat(msg) + (comparison == null ? '' : " [Expected=> ".concat(expected, " ").concat(comparison, " ").concat(actual, " <=Actual]")));
+}
+
+function assertDomNode(node) {
+  // If we're in a worker, `Node` will not be defined.
+  assertEqual(typeof Node !== 'undefined' && node instanceof Node || typeof node === 'object' && node != null && node.constructor.name === 'WebWorkerRenderNode', true, "The provided value must be an instance of a DOM Node but got ".concat(stringify(node)));
+}
+
+function assertIndexInRange(arr, index) {
+  var maxLen = arr ? arr.length : 0;
+  assertLessThan(index, maxLen, "Index expected to be less than ".concat(maxLen, " but got ").concat(index));
 }
 /**
  * @license
@@ -65820,6 +66127,18 @@ function setInjectImplementation(impl) {
   var previous = _injectImplementation;
   _injectImplementation = impl;
   return previous;
+}
+/**
+ * Assert that `_injectImplementation` is not `fn`.
+ *
+ * This is useful, to prevent infinite recursion.
+ *
+ * @param fn Function which it should not equal to
+ */
+
+
+function assertInjectImplementationNot(fn) {
+  ngDevMode && assertNotEqual(_injectImplementation, fn, 'Calling ɵɵinject would cause infinite recursion');
 }
 
 function injectInjectorOnly(token) {
@@ -66072,106 +66391,6 @@ var NgModuleRef = function NgModuleRef() {
 var NgModuleFactory = function NgModuleFactory() {
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__["default"])(this, NgModuleFactory);
 };
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-
-function assertNumber(actual, msg) {
-  if (!(typeof actual === 'number')) {
-    throwError(msg, typeof actual, 'number', '===');
-  }
-}
-
-function assertNumberInRange(actual, minInclusive, maxInclusive) {
-  assertNumber(actual, 'Expected a number');
-  assertLessThanOrEqual(actual, maxInclusive, 'Expected number to be less than or equal to');
-  assertGreaterThanOrEqual(actual, minInclusive, 'Expected number to be greater than or equal to');
-}
-
-function assertString(actual, msg) {
-  if (!(typeof actual === 'string')) {
-    throwError(msg, actual === null ? 'null' : typeof actual, 'string', '===');
-  }
-}
-
-function assertEqual(actual, expected, msg) {
-  if (!(actual == expected)) {
-    throwError(msg, actual, expected, '==');
-  }
-}
-
-function assertNotEqual(actual, expected, msg) {
-  if (!(actual != expected)) {
-    throwError(msg, actual, expected, '!=');
-  }
-}
-
-function assertSame(actual, expected, msg) {
-  if (!(actual === expected)) {
-    throwError(msg, actual, expected, '===');
-  }
-}
-
-function assertNotSame(actual, expected, msg) {
-  if (!(actual !== expected)) {
-    throwError(msg, actual, expected, '!==');
-  }
-}
-
-function assertLessThan(actual, expected, msg) {
-  if (!(actual < expected)) {
-    throwError(msg, actual, expected, '<');
-  }
-}
-
-function assertLessThanOrEqual(actual, expected, msg) {
-  if (!(actual <= expected)) {
-    throwError(msg, actual, expected, '<=');
-  }
-}
-
-function assertGreaterThan(actual, expected, msg) {
-  if (!(actual > expected)) {
-    throwError(msg, actual, expected, '>');
-  }
-}
-
-function assertGreaterThanOrEqual(actual, expected, msg) {
-  if (!(actual >= expected)) {
-    throwError(msg, actual, expected, '>=');
-  }
-}
-
-function assertNotDefined(actual, msg) {
-  if (actual != null) {
-    throwError(msg, actual, null, '==');
-  }
-}
-
-function assertDefined(actual, msg) {
-  if (actual == null) {
-    throwError(msg, actual, null, '!=');
-  }
-}
-
-function throwError(msg, actual, expected, comparison) {
-  throw new Error("ASSERTION ERROR: ".concat(msg) + (comparison == null ? '' : " [Expected=> ".concat(expected, " ").concat(comparison, " ").concat(actual, " <=Actual]")));
-}
-
-function assertDomNode(node) {
-  // If we're in a worker, `Node` will not be defined.
-  assertEqual(typeof Node !== 'undefined' && node instanceof Node || typeof node === 'object' && node != null && node.constructor.name === 'WebWorkerRenderNode', true, "The provided value must be an instance of a DOM Node but got ".concat(stringify(node)));
-}
-
-function assertIndexInRange(arr, index) {
-  var maxLen = arr ? arr.length : 0;
-  assertLessThan(index, maxLen, "Index expected to be less than ".concat(maxLen, " but got ").concat(index));
-}
 /**
  * @license
  * Copyright Google LLC All Rights Reserved.
@@ -67069,7 +67288,8 @@ var RENDERER_FACTORY = 10;
 var RENDERER = 11;
 var SANITIZER = 12;
 var CHILD_HEAD = 13;
-var CHILD_TAIL = 14;
+var CHILD_TAIL = 14; // FIXME(misko): Investigate if the three declarations aren't all same thing.
+
 var DECLARATION_VIEW = 15;
 var DECLARATION_COMPONENT_VIEW = 16;
 var DECLARATION_LCONTAINER = 17;
@@ -67077,7 +67297,13 @@ var PREORDER_HOOK_FLAGS = 18;
 var QUERIES = 19;
 /** Size of LView's header. Necessary to adjust for it when setting slots.  */
 
-var HEADER_OFFSET = 20; // Note: This hack is necessary so we don't erroneously get a circular dependency
+var HEADER_OFFSET = 20;
+/**
+ * Converts `TViewType` into human readable text.
+ * Make sure this matches with `TViewType`
+ */
+
+var TViewTypeAsString = ['Root', 'Component', 'Embedded']; // Note: This hack is necessary so we don't erroneously get a circular dependency
 // failure based on types.
 
 var unusedValueExportToPlacateAjd = 1;
@@ -67199,7 +67425,12 @@ function isRootView(target) {
 
 
 function assertTNodeForLView(tNode, lView) {
-  tNode.hasOwnProperty('tView_') && assertEqual(tNode.tView_, lView[TVIEW], 'This TNode does not belong to this LView.');
+  assertTNodeForTView(tNode, lView[TVIEW]);
+}
+
+function assertTNodeForTView(tNode, tView) {
+  assertDefined(tNode, 'TNode must be defined');
+  tNode.hasOwnProperty('tView_') && assertEqual(tNode.tView_, tView, 'This TNode does not belong to this TView.');
 }
 
 function assertComponentType(actual) {
@@ -67218,13 +67449,13 @@ function assertNgModuleType(actual) {
   }
 }
 
-function assertPreviousIsParent(isParent) {
-  assertEqual(isParent, true, 'previousOrParentTNode should be a parent');
+function assertCurrentTNodeIsParent(isParent) {
+  assertEqual(isParent, true, 'currentTNode should be a parent');
 }
 
 function assertHasParent(tNode) {
-  assertDefined(tNode, 'previousOrParentTNode should exist!');
-  assertDefined(tNode.parent, 'previousOrParentTNode should have a parent');
+  assertDefined(tNode, 'currentTNode should exist!');
+  assertDefined(tNode.parent, 'currentTNode should have a parent');
 }
 
 function assertDataNext(lView, index, arr) {
@@ -67263,6 +67494,297 @@ function assertDirectiveDef(obj) {
   if (obj.type === undefined || obj.selectors == undefined || obj.inputs === undefined) {
     throwError("Expected a DirectiveDef/ComponentDef and this object does not seem to have the expected shape.");
   }
+}
+
+function assertIndexInDeclRange(lView, index) {
+  var tView = lView[1];
+  assertBetween(HEADER_OFFSET, tView.bindingStartIndex, index);
+}
+
+function assertIndexInVarsRange(lView, index) {
+  var tView = lView[1];
+  assertBetween(tView.bindingStartIndex, tView.i18nStartIndex, index);
+}
+
+function assertIndexInI18nRange(lView, index) {
+  var tView = lView[1];
+  assertBetween(tView.i18nStartIndex, tView.expandoStartIndex, index);
+}
+
+function assertIndexInExpandoRange(lView, index) {
+  var tView = lView[1];
+  assertBetween(tView.expandoStartIndex, lView.length, index);
+}
+
+function assertBetween(lower, upper, index) {
+  if (!(lower <= index && index < upper)) {
+    throwError("Index out of range (expecting ".concat(lower, " <= ").concat(index, " < ").concat(upper, ")"));
+  }
+}
+/**
+ * This is a basic sanity check that the `injectorIndex` seems to point to what looks like a
+ * NodeInjector data structure.
+ *
+ * @param lView `LView` which should be checked.
+ * @param injectorIndex index into the `LView` where the `NodeInjector` is expected.
+ */
+
+
+function assertNodeInjector(lView, injectorIndex) {
+  assertIndexInExpandoRange(lView, injectorIndex);
+  assertIndexInExpandoRange(lView, injectorIndex + 8
+  /* PARENT */
+  );
+  assertNumber(lView[injectorIndex + 0], 'injectorIndex should point to a bloom filter');
+  assertNumber(lView[injectorIndex + 1], 'injectorIndex should point to a bloom filter');
+  assertNumber(lView[injectorIndex + 2], 'injectorIndex should point to a bloom filter');
+  assertNumber(lView[injectorIndex + 3], 'injectorIndex should point to a bloom filter');
+  assertNumber(lView[injectorIndex + 4], 'injectorIndex should point to a bloom filter');
+  assertNumber(lView[injectorIndex + 5], 'injectorIndex should point to a bloom filter');
+  assertNumber(lView[injectorIndex + 6], 'injectorIndex should point to a bloom filter');
+  assertNumber(lView[injectorIndex + 7], 'injectorIndex should point to a bloom filter');
+  assertNumber(lView[injectorIndex + 8
+  /* PARENT */
+  ], 'injectorIndex should point to parent injector');
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
+/**
+ * Used for stringify render output in Ivy.
+ * Important! This function is very performance-sensitive and we should
+ * be extra careful not to introduce megamorphic reads in it.
+ */
+
+
+function renderStringify(value) {
+  if (typeof value === 'string') return value;
+  if (value == null) return '';
+  return '' + value;
+}
+/**
+ * Used to stringify a value so that it can be displayed in an error message.
+ * Important! This function contains a megamorphic read and should only be
+ * used for error messages.
+ */
+
+
+function stringifyForError(value) {
+  if (typeof value === 'function') return value.name || value.toString();
+
+  if (typeof value === 'object' && value != null && typeof value.type === 'function') {
+    return value.type.name || value.type.toString();
+  }
+
+  return renderStringify(value);
+}
+
+var ɵ0$2 = function ɵ0$2() {
+  return (typeof requestAnimationFrame !== 'undefined' && requestAnimationFrame || // browser only
+  setTimeout // everything else
+  ).bind(_global);
+};
+
+var defaultScheduler = ɵ0$2();
+/**
+ *
+ * @codeGenApi
+ */
+
+function ɵɵresolveWindow(element) {
+  return {
+    name: 'window',
+    target: element.ownerDocument.defaultView
+  };
+}
+/**
+ *
+ * @codeGenApi
+ */
+
+
+function ɵɵresolveDocument(element) {
+  return {
+    name: 'document',
+    target: element.ownerDocument
+  };
+}
+/**
+ *
+ * @codeGenApi
+ */
+
+
+function ɵɵresolveBody(element) {
+  return {
+    name: 'body',
+    target: element.ownerDocument.body
+  };
+}
+/**
+ * The special delimiter we use to separate property names, prefixes, and suffixes
+ * in property binding metadata. See storeBindingMetadata().
+ *
+ * We intentionally use the Unicode "REPLACEMENT CHARACTER" (U+FFFD) as a delimiter
+ * because it is a very uncommon character that is unlikely to be part of a user's
+ * property names or interpolation strings. If it is in fact used in a property
+ * binding, DebugElement.properties will not return the correct value for that
+ * binding. However, there should be no runtime effect for real applications.
+ *
+ * This character is typically rendered as a question mark inside of a diamond.
+ * See https://en.wikipedia.org/wiki/Specials_(Unicode_block)
+ *
+ */
+
+
+var INTERPOLATION_DELIMITER = "\uFFFD";
+/**
+ * Unwrap a value which might be behind a closure (for forward declaration reasons).
+ */
+
+function maybeUnwrapFn(value) {
+  if (value instanceof Function) {
+    return value();
+  } else {
+    return value;
+  }
+}
+/** Called when directives inject each other (creating a circular dependency) */
+
+
+function throwCyclicDependencyError(token, path) {
+  var depPath = path ? ". Dependency path: ".concat(path.join(' > '), " > ").concat(token) : '';
+  throw new Error("Circular dependency in DI detected for ".concat(token).concat(depPath));
+}
+/** Called when there are multiple component selectors that match a given node */
+
+
+function throwMultipleComponentError(tNode) {
+  throw new Error("Multiple components match node with tagname ".concat(tNode.tagName));
+}
+
+function throwMixedMultiProviderError() {
+  throw new Error("Cannot mix multi providers and regular providers");
+}
+
+function throwInvalidProviderError(ngModuleType, providers, provider) {
+  var ngModuleDetail = '';
+
+  if (ngModuleType && providers) {
+    var providerDetail = providers.map(function (v) {
+      return v == provider ? '?' + provider + '?' : '...';
+    });
+    ngModuleDetail = " - only instances of Provider and Type are allowed, got: [".concat(providerDetail.join(', '), "]");
+  }
+
+  throw new Error("Invalid provider for the NgModule '".concat(stringify(ngModuleType), "'") + ngModuleDetail);
+}
+/** Throws an ExpressionChangedAfterChecked error if checkNoChanges mode is on. */
+
+
+function throwErrorIfNoChangesMode(creationMode, oldValue, currValue, propName) {
+  var field = propName ? " for '".concat(propName, "'") : '';
+  var msg = "ExpressionChangedAfterItHasBeenCheckedError: Expression has changed after it was checked. Previous value".concat(field, ": '").concat(oldValue, "'. Current value: '").concat(currValue, "'.");
+
+  if (creationMode) {
+    msg += " It seems like the view has been created after its parent and its children have been dirty checked." + " Has it been created in a change detection hook?";
+  } // TODO: include debug context, see `viewDebugError` function in
+  // `packages/core/src/view/errors.ts` for reference.
+
+
+  throw new Error(msg);
+}
+
+function constructDetailsForInterpolation(lView, rootIndex, expressionIndex, meta, changedValue) {
+  var _meta$split = meta.split(INTERPOLATION_DELIMITER),
+      _meta$split2 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toArray__WEBPACK_IMPORTED_MODULE_9__["default"])(_meta$split),
+      propName = _meta$split2[0],
+      prefix = _meta$split2[1],
+      chunks = _meta$split2.slice(2);
+
+  var oldValue = prefix,
+      newValue = prefix;
+
+  for (var i = 0; i < chunks.length; i++) {
+    var slotIdx = rootIndex + i;
+    oldValue += "".concat(lView[slotIdx]).concat(chunks[i]);
+    newValue += "".concat(slotIdx === expressionIndex ? changedValue : lView[slotIdx]).concat(chunks[i]);
+  }
+
+  return {
+    propName: propName,
+    oldValue: oldValue,
+    newValue: newValue
+  };
+}
+/**
+ * Constructs an object that contains details for the ExpressionChangedAfterItHasBeenCheckedError:
+ * - property name (for property bindings or interpolations)
+ * - old and new values, enriched using information from metadata
+ *
+ * More information on the metadata storage format can be found in `storePropertyBindingMetadata`
+ * function description.
+ */
+
+
+function getExpressionChangedErrorDetails(lView, bindingIndex, oldValue, newValue) {
+  var tData = lView[TVIEW].data;
+  var metadata = tData[bindingIndex];
+
+  if (typeof metadata === 'string') {
+    // metadata for property interpolation
+    if (metadata.indexOf(INTERPOLATION_DELIMITER) > -1) {
+      return constructDetailsForInterpolation(lView, bindingIndex, bindingIndex, metadata, newValue);
+    } // metadata for property binding
+
+
+    return {
+      propName: metadata,
+      oldValue: oldValue,
+      newValue: newValue
+    };
+  } // metadata is not available for this expression, check if this expression is a part of the
+  // property interpolation by going from the current binding index left and look for a string that
+  // contains INTERPOLATION_DELIMITER, the layout in tView.data for this case will look like this:
+  // [..., 'id�Prefix � and � suffix', null, null, null, ...]
+
+
+  if (metadata === null) {
+    var idx = bindingIndex - 1;
+
+    while (typeof tData[idx] !== 'string' && tData[idx + 1] === null) {
+      idx--;
+    }
+
+    var meta = tData[idx];
+
+    if (typeof meta === 'string') {
+      var matches = meta.match(new RegExp(INTERPOLATION_DELIMITER, 'g')); // first interpolation delimiter separates property name from interpolation parts (in case of
+      // property interpolations), so we subtract one from total number of found delimiters
+
+      if (matches && matches.length - 1 > bindingIndex - idx) {
+        return constructDetailsForInterpolation(lView, idx, bindingIndex, meta, newValue);
+      }
+    }
+  }
+
+  return {
+    propName: undefined,
+    oldValue: oldValue,
+    newValue: newValue
+  };
+}
+/** Throws an error when a token is not found in DI. */
+
+
+function throwProviderNotFoundError(token, injectorName) {
+  var injectorDetails = injectorName ? " in ".concat(injectorName) : '';
+  throw new Error("No provider for ".concat(stringifyForError(token), " found").concat(injectorDetails));
 }
 /**
  * @license
@@ -67516,12 +68038,12 @@ function isProceduralRenderer(renderer) {
   return !!renderer.listen;
 }
 
-var ɵ0$2 = function ɵ0$2(hostElement, rendererType) {
+var ɵ0$3 = function ɵ0$3(hostElement, rendererType) {
   return getDocument();
 };
 
 var domRendererFactory3 = {
-  createRenderer: ɵ0$2
+  createRenderer: ɵ0$3
 }; // Note: This hack is necessary so we don't erroneously get a circular dependency
 // failure based on types.
 
@@ -67632,7 +68154,7 @@ function getNativeByTNode(tNode, lView) {
 
 
 function getNativeByTNodeOrNull(tNode, lView) {
-  var index = tNode.index;
+  var index = tNode === null ? -1 : tNode.index;
 
   if (index !== -1) {
     ngDevMode && assertTNodeForLView(tNode, lView);
@@ -67762,7 +68284,7 @@ function updateTransplantedViewCount(lContainer, amount) {
 var instructionState = {
   lFrame: createLFrame(null),
   bindingsEnabled: true,
-  checkNoChangesMode: false
+  isInCheckNoChangesMode: false
 };
 
 function getElementDepthCount() {
@@ -67861,24 +68383,25 @@ function ɵɵrestoreView(viewToRestore) {
   instructionState.lFrame.contextLView = viewToRestore;
 }
 
-function getPreviousOrParentTNode() {
-  return instructionState.lFrame.previousOrParentTNode;
+function getCurrentTNode() {
+  return instructionState.lFrame.currentTNode;
 }
 
-function setPreviousOrParentTNode(tNode, isParent) {
-  instructionState.lFrame.previousOrParentTNode = tNode;
+function setCurrentTNode(tNode, isParent) {
+  ngDevMode && assertTNodeForTView(tNode, instructionState.lFrame.tView);
+  instructionState.lFrame.currentTNode = tNode;
   instructionState.lFrame.isParent = isParent;
 }
 
-function getIsParent() {
+function isCurrentTNodeParent() {
   return instructionState.lFrame.isParent;
 }
 
-function setIsNotParent() {
+function setCurrentTNodeAsNotParent() {
   instructionState.lFrame.isParent = false;
 }
 
-function setIsParent() {
+function setCurrentTNodeAsParent() {
   instructionState.lFrame.isParent = true;
 }
 
@@ -67886,13 +68409,13 @@ function getContextLView() {
   return instructionState.lFrame.contextLView;
 }
 
-function getCheckNoChangesMode() {
+function isInCheckNoChangesMode() {
   // TODO(misko): remove this from the LView since it is ngDevMode=true mode only.
-  return instructionState.checkNoChangesMode;
+  return instructionState.isInCheckNoChangesMode;
 }
 
-function setCheckNoChangesMode(mode) {
-  instructionState.checkNoChangesMode = mode;
+function setIsInCheckNoChangesMode(mode) {
+  instructionState.isInCheckNoChangesMode = mode;
 } // top level variables should not be exported for performance reasons (PERF_NOTES.md)
 
 
@@ -67994,7 +68517,7 @@ function enterDI(newView, tNode) {
   ngDevMode && assertLViewOrUndefined(newView);
   var newLFrame = allocLFrame();
   instructionState.lFrame = newLFrame;
-  newLFrame.previousOrParentTNode = tNode;
+  newLFrame.currentTNode = tNode;
   newLFrame.lView = newView;
 }
 /**
@@ -68006,12 +68529,11 @@ function enterDI(newView, tNode) {
  * exited the state has to be restored
  *
  * @param newView New lView to become active
- * @param tNode Element to which the View is a child of
  * @returns the previously active lView;
  */
 
 
-function enterView(newView, tNode) {
+function enterView(newView) {
   ngDevMode && assertLViewOrUndefined(newView);
   var newLFrame = allocLFrame();
 
@@ -68029,7 +68551,8 @@ function enterView(newView, tNode) {
 
   var tView = newView[TVIEW];
   instructionState.lFrame = newLFrame;
-  newLFrame.previousOrParentTNode = tNode;
+  ngDevMode && tView.firstChild && assertTNodeForTView(tView.firstChild, tView);
+  newLFrame.currentTNode = tView.firstChild;
   newLFrame.lView = newView;
   newLFrame.tView = tView;
   newLFrame.contextLView = newView;
@@ -68049,7 +68572,7 @@ function allocLFrame() {
 
 function createLFrame(parent) {
   var lFrame = {
-    previousOrParentTNode: null,
+    currentTNode: null,
     isParent: true,
     lView: null,
     tView: null,
@@ -68071,7 +68594,7 @@ function createLFrame(parent) {
 /**
  * A lightweight version of leave which is used with DI.
  *
- * This function only resets `previousOrParentTNode` and `LView` as those are the only properties
+ * This function only resets `currentTNode` and `LView` as those are the only properties
  * used with DI (`enterDI()`).
  *
  * NOTE: This function is reexported as `leaveDI`. However `leaveDI` has return type of `void` where
@@ -68082,7 +68605,7 @@ function createLFrame(parent) {
 function leaveViewLight() {
   var oldLFrame = instructionState.lFrame;
   instructionState.lFrame = oldLFrame.parent;
-  oldLFrame.previousOrParentTNode = null;
+  oldLFrame.currentTNode = null;
   oldLFrame.lView = null;
   return oldLFrame;
 }
@@ -68413,7 +68936,7 @@ function incrementInitPhaseFlags(lView, initPhase) {
 
 
 function callHooks(currentView, arr, initPhase, currentNodeIndex) {
-  ngDevMode && assertEqual(getCheckNoChangesMode(), false, 'Hooks should never be run in the check no changes mode.');
+  ngDevMode && assertEqual(isInCheckNoChangesMode(), false, 'Hooks should never be run when in check no changes mode.');
   var startIndex = currentNodeIndex !== undefined ? currentView[PREORDER_HOOK_FLAGS] & 65535
   /* IndexOfTheNextPreOrderHookMaskMask */
   : 0;
@@ -68491,9 +69014,6 @@ function callHook(currentView, initPhase, arr, i) {
  */
 
 
-var TNODE = 8;
-var PARENT_INJECTOR = 8;
-var INJECTOR_BLOOM_PARENT_SIZE = 9;
 var NO_PARENT_INJECTOR = -1;
 /**
  * Each injector is saved in 9 contiguous slots in `LView` and 9 contiguous slots in
@@ -68609,6 +69129,8 @@ isViewProvider, injectImplementation) {
    */
 
   this.resolving = false;
+  ngDevMode && assertDefined(factory, 'Factory not specified');
+  ngDevMode && assertEqual(typeof factory, 'function', 'Expected factory function.');
   this.canSeeViewProviders = isViewProvider;
   this.injectImpl = injectImplementation;
 };
@@ -68621,12 +69143,78 @@ function isFactory(obj) {
 
 var unusedValueExportToPlacateAjd$3 = 1;
 /**
+ * Converts `TNodeType` into human readable text.
+ * Make sure this matches with `TNodeType`
+ */
+
+var TNodeTypeAsString = ['Container', 'Projection', 'Element', 'ElementContainer', 'IcuContainer' // 4
+]; // Note: This hack is necessary so we don't erroneously get a circular dependency
+// failure based on types.
+
+var unusedValueExportToPlacateAjd$4 = 1;
+/**
+ * Returns `true` if the `TNode` has a directive which has `@Input()` for `class` binding.
+ *
+ * ```
+ * <div my-dir [class]="exp"></div>
+ * ```
+ * and
+ * ```
+ * @Directive({
+ * })
+ * class MyDirective {
+ *   @Input()
+ *   class: string;
+ * }
+ * ```
+ *
+ * In the above case it is necessary to write the reconciled styling information into the
+ * directive's input.
+ *
+ * @param tNode
+ */
+
+function hasClassInput(tNode) {
+  return (tNode.flags & 16
+  /* hasClassInput */
+  ) !== 0;
+}
+/**
+ * Returns `true` if the `TNode` has a directive which has `@Input()` for `style` binding.
+ *
+ * ```
+ * <div my-dir [style]="exp"></div>
+ * ```
+ * and
+ * ```
+ * @Directive({
+ * })
+ * class MyDirective {
+ *   @Input()
+ *   class: string;
+ * }
+ * ```
+ *
+ * In the above case it is necessary to write the reconciled styling information into the
+ * directive's input.
+ *
+ * @param tNode
+ */
+
+
+function hasStyleInput(tNode) {
+  return (tNode.flags & 32
+  /* hasStyleInput */
+  ) !== 0;
+}
+/**
  * @license
  * Copyright Google LLC All Rights Reserved.
  *
  * Use of this source code is governed by an MIT-style license that can be
  * found in the LICENSE file at https://angular.io/license
  */
+
 
 function assertNodeType(tNode, type) {
   assertDefined(tNode, 'should be called with a TNode');
@@ -68650,25 +69238,7 @@ function assertNodeNotOfTypes(tNode, types, message) {
 }
 
 function typeName(type) {
-  if (type == 1
-  /* Projection */
-  ) return 'Projection';
-  if (type == 0
-  /* Container */
-  ) return 'Container';
-  if (type == 5
-  /* IcuContainer */
-  ) return 'IcuContainer';
-  if (type == 2
-  /* View */
-  ) return 'View';
-  if (type == 3
-  /* Element */
-  ) return 'Element';
-  if (type == 4
-  /* ElementContainer */
-  ) return 'ElementContainer';
-  return '<unknown>';
+  return TNodeTypeAsString[type] || '<unknown>';
 }
 /**
  * Assigns all attribute values to the provided element via the inferred renderer.
@@ -68917,6 +69487,12 @@ function hasParentInjector(parentLocation) {
 }
 
 function getParentInjectorIndex(parentLocation) {
+  ngDevMode && assertNumber(parentLocation, 'Number expected');
+  ngDevMode && assertNotEqual(parentLocation, -1, 'Not a valid state.');
+  var parentInjectorIndex = parentLocation & 32767
+  /* InjectorIndexMask */
+  ;
+  ngDevMode && assertGreaterThan(parentInjectorIndex, HEADER_OFFSET, 'Parent injector must be pointing past HEADER_OFFSET.');
   return parentLocation & 32767
   /* InjectorIndexMask */
   ;
@@ -68951,113 +69527,6 @@ function getParentInjectorView(location, startView) {
   }
 
   return parentView;
-}
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-/**
- * Used for stringify render output in Ivy.
- * Important! This function is very performance-sensitive and we should
- * be extra careful not to introduce megamorphic reads in it.
- */
-
-
-function renderStringify(value) {
-  if (typeof value === 'string') return value;
-  if (value == null) return '';
-  return '' + value;
-}
-/**
- * Used to stringify a value so that it can be displayed in an error message.
- * Important! This function contains a megamorphic read and should only be
- * used for error messages.
- */
-
-
-function stringifyForError(value) {
-  if (typeof value === 'function') return value.name || value.toString();
-
-  if (typeof value === 'object' && value != null && typeof value.type === 'function') {
-    return value.type.name || value.type.toString();
-  }
-
-  return renderStringify(value);
-}
-
-var ɵ0$3 = function ɵ0$3() {
-  return (typeof requestAnimationFrame !== 'undefined' && requestAnimationFrame || // browser only
-  setTimeout // everything else
-  ).bind(_global);
-};
-
-var defaultScheduler = ɵ0$3();
-/**
- *
- * @codeGenApi
- */
-
-function ɵɵresolveWindow(element) {
-  return {
-    name: 'window',
-    target: element.ownerDocument.defaultView
-  };
-}
-/**
- *
- * @codeGenApi
- */
-
-
-function ɵɵresolveDocument(element) {
-  return {
-    name: 'document',
-    target: element.ownerDocument
-  };
-}
-/**
- *
- * @codeGenApi
- */
-
-
-function ɵɵresolveBody(element) {
-  return {
-    name: 'body',
-    target: element.ownerDocument.body
-  };
-}
-/**
- * The special delimiter we use to separate property names, prefixes, and suffixes
- * in property binding metadata. See storeBindingMetadata().
- *
- * We intentionally use the Unicode "REPLACEMENT CHARACTER" (U+FFFD) as a delimiter
- * because it is a very uncommon character that is unlikely to be part of a user's
- * property names or interpolation strings. If it is in fact used in a property
- * binding, DebugElement.properties will not return the correct value for that
- * binding. However, there should be no runtime effect for real applications.
- *
- * This character is typically rendered as a question mark inside of a diamond.
- * See https://en.wikipedia.org/wiki/Specials_(Unicode_block)
- *
- */
-
-
-var INTERPOLATION_DELIMITER = "\uFFFD";
-/**
- * Unwrap a value which might be behind a closure (for forward declaration reasons).
- */
-
-function maybeUnwrapFn(value) {
-  if (value instanceof Function) {
-    return value();
-  } else {
-    return value;
-  }
 }
 /**
  * @license
@@ -69173,45 +69642,49 @@ function bloomAdd(injectorIndex, tView, type) {
  * Creates (or gets an existing) injector for a given element or container.
  *
  * @param tNode for which an injector should be retrieved / created.
- * @param hostView View where the node is stored
+ * @param lView View where the node is stored
  * @returns Node injector
  */
 
 
-function getOrCreateNodeInjectorForNode(tNode, hostView) {
-  var existingInjectorIndex = getInjectorIndex(tNode, hostView);
+function getOrCreateNodeInjectorForNode(tNode, lView) {
+  var existingInjectorIndex = getInjectorIndex(tNode, lView);
 
   if (existingInjectorIndex !== -1) {
     return existingInjectorIndex;
   }
 
-  var tView = hostView[TVIEW];
+  var tView = lView[TVIEW];
 
   if (tView.firstCreatePass) {
-    tNode.injectorIndex = hostView.length;
+    tNode.injectorIndex = lView.length;
     insertBloom(tView.data, tNode); // foundation for node bloom
 
-    insertBloom(hostView, null); // foundation for cumulative bloom
+    insertBloom(lView, null); // foundation for cumulative bloom
 
     insertBloom(tView.blueprint, null);
   }
 
-  var parentLoc = getParentInjectorLocation(tNode, hostView);
+  var parentLoc = getParentInjectorLocation(tNode, lView);
   var injectorIndex = tNode.injectorIndex; // If a parent injector can't be found, its location is set to -1.
   // In that case, we don't need to set up a cumulative bloom
 
   if (hasParentInjector(parentLoc)) {
     var parentIndex = getParentInjectorIndex(parentLoc);
-    var parentLView = getParentInjectorView(parentLoc, hostView);
+    var parentLView = getParentInjectorView(parentLoc, lView);
     var parentData = parentLView[TVIEW].data; // Creates a cumulative bloom filter that merges the parent's bloom filter
     // and its own cumulative bloom (which contains tokens for all ancestors)
 
-    for (var i = 0; i < 8; i++) {
-      hostView[injectorIndex + i] = parentLView[parentIndex + i] | parentData[parentIndex + i];
+    for (var i = 0; i < 8
+    /* BLOOM_SIZE */
+    ; i++) {
+      lView[injectorIndex + i] = parentLView[parentIndex + i] | parentData[parentIndex + i];
     }
   }
 
-  hostView[injectorIndex + PARENT_INJECTOR] = parentLoc;
+  lView[injectorIndex + 8
+  /* PARENT */
+  ] = parentLoc;
   return injectorIndex;
 }
 
@@ -69219,14 +69692,17 @@ function insertBloom(arr, footer) {
   arr.push(0, 0, 0, 0, 0, 0, 0, 0, footer);
 }
 
-function getInjectorIndex(tNode, hostView) {
+function getInjectorIndex(tNode, lView) {
   if (tNode.injectorIndex === -1 || // If the injector index is the same as its parent's injector index, then the index has been
   // copied down from the parent node. No injector has been created yet on this node.
   tNode.parent && tNode.parent.injectorIndex === tNode.injectorIndex || // After the first template pass, the injector index might exist but the parent values
   // might not have been calculated yet for this instance
-  hostView[tNode.injectorIndex + PARENT_INJECTOR] == null) {
+  lView[tNode.injectorIndex + 8
+  /* PARENT */
+  ] === null) {
     return -1;
   } else {
+    ngDevMode && assertIndexInRange(lView, tNode.injectorIndex);
     return tNode.injectorIndex;
   }
 }
@@ -69234,30 +69710,69 @@ function getInjectorIndex(tNode, hostView) {
  * Finds the index of the parent injector, with a view offset if applicable. Used to set the
  * parent injector initially.
  *
- * Returns a combination of number of `ViewData` we have to go up and index in that `Viewdata`
+ * @returns Returns a number that is the combination of the number of LViews that we have to go up
+ * to find the LView containing the parent inject AND the index of the injector within that LView.
  */
 
 
-function getParentInjectorLocation(tNode, view) {
+function getParentInjectorLocation(tNode, lView) {
   if (tNode.parent && tNode.parent.injectorIndex !== -1) {
+    // If we have a parent `TNode` and there is an injector associated with it we are done, because
+    // the parent injector is within the current `LView`.
     return tNode.parent.injectorIndex; // ViewOffset is 0
-  } // For most cases, the parent injector index can be found on the host node (e.g. for component
-  // or container), so this loop will be skipped, but we must keep the loop here to support
-  // the rarer case of deeply nested <ng-template> tags or inline views.
+  } // When parent injector location is computed it may be outside of the current view. (ie it could
+  // be pointing to a declared parent location). This variable stores number of declaration parents
+  // we need to walk up in order to find the parent injector location.
 
 
-  var hostTNode = view[T_HOST];
-  var viewOffset = 1;
+  var declarationViewOffset = 0;
+  var parentTNode = null;
+  var lViewCursor = lView; // The parent injector is not in the current `LView`. We will have to walk the declared parent
+  // `LView` hierarchy and look for it. If we walk of the top, that means that there is no parent
+  // `NodeInjector`.
 
-  while (hostTNode && hostTNode.injectorIndex === -1) {
-    view = view[DECLARATION_VIEW];
-    hostTNode = view ? view[T_HOST] : null;
-    viewOffset++;
+  while (lViewCursor !== null) {
+    // First determine the `parentTNode` location. The parent pointer differs based on `TView.type`.
+    var tView = lViewCursor[TVIEW];
+    var tViewType = tView.type;
+
+    if (tViewType === 2
+    /* Embedded */
+    ) {
+        ngDevMode && assertDefined(tView.declTNode, 'Embedded TNodes should have declaration parents.');
+        parentTNode = tView.declTNode;
+      } else if (tViewType === 1
+    /* Component */
+    ) {
+        // Components don't have `TView.declTNode` because each instance of component could be
+        // inserted in different location, hence `TView.declTNode` is meaningless.
+        parentTNode = lViewCursor[T_HOST];
+      } else {
+      ngDevMode && assertEqual(tView.type, 0
+      /* Root */
+      , 'Root type expected');
+      parentTNode = null;
+    }
+
+    if (parentTNode === null) {
+      // If we have no parent, than we are done.
+      return NO_PARENT_INJECTOR;
+    }
+
+    ngDevMode && parentTNode && assertTNodeForLView(parentTNode, lViewCursor[DECLARATION_VIEW]); // Every iteration of the loop requires that we go to the declared parent.
+
+    declarationViewOffset++;
+    lViewCursor = lViewCursor[DECLARATION_VIEW];
+
+    if (parentTNode.injectorIndex !== -1) {
+      // We found a NodeInjector which points to something.
+      return parentTNode.injectorIndex | declarationViewOffset << 16
+      /* ViewOffsetShift */
+      ;
+    }
   }
 
-  return hostTNode ? hostTNode.injectorIndex | viewOffset << 16
-  /* ViewOffsetShift */
-  : -1;
+  return NO_PARENT_INJECTOR;
 }
 /**
  * Makes a type or an injection token public to the DI system by adding it to an
@@ -69307,9 +69822,9 @@ function diPublicInInjector(injectorIndex, tView, token) {
 function injectAttributeImpl(tNode, attrNameToInject) {
   ngDevMode && assertNodeOfPossibleTypes(tNode, [0
   /* Container */
-  , 3
+  , 2
   /* Element */
-  , 4
+  , 3
   /* ElementContainer */
   ]);
   ngDevMode && assertDefined(tNode, 'expecting tNode');
@@ -69392,7 +69907,7 @@ function getOrCreateInjectable(tNode, lView, token) {
         var value = bloomHash();
 
         if (value == null && !(flags & InjectFlags.Optional)) {
-          throw new Error("No provider for ".concat(stringifyForError(token), "!"));
+          throwProviderNotFoundError(token);
         } else {
           return value;
         }
@@ -69413,13 +69928,14 @@ function getOrCreateInjectable(tNode, lView, token) {
       var injectorIndex = getInjectorIndex(tNode, lView);
       var parentLocation = NO_PARENT_INJECTOR;
       var hostTElementNode = flags & InjectFlags.Host ? lView[DECLARATION_COMPONENT_VIEW][T_HOST] : null; // If we should skip this injector, or if there is no injector on this node, start by
-      // searching
-      // the parent injector.
+      // searching the parent injector.
 
       if (injectorIndex === -1 || flags & InjectFlags.SkipSelf) {
-        parentLocation = injectorIndex === -1 ? getParentInjectorLocation(tNode, lView) : lView[injectorIndex + PARENT_INJECTOR];
+        parentLocation = injectorIndex === -1 ? getParentInjectorLocation(tNode, lView) : lView[injectorIndex + 8
+        /* PARENT */
+        ];
 
-        if (!shouldSearchParent(flags, false)) {
+        if (parentLocation === NO_PARENT_INJECTOR || !shouldSearchParent(flags, false)) {
           injectorIndex = -1;
         } else {
           previousTView = lView[TVIEW];
@@ -69431,9 +69947,12 @@ function getOrCreateInjectable(tNode, lView, token) {
 
 
       while (injectorIndex !== -1) {
-        parentLocation = lView[injectorIndex + PARENT_INJECTOR]; // Check the current injector. If it matches, see if it contains token.
+        ngDevMode && assertNodeInjector(lView, injectorIndex); // Check the current injector. If it matches, see if it contains token.
 
         var tView = lView[TVIEW];
+        ngDevMode && assertTNodeForLView(tView.data[injectorIndex + 8
+        /* TNODE */
+        ], lView);
 
         if (bloomHasToken(bloomHash, injectorIndex, tView.data)) {
           // At this point, we have an injector which *may* contain the token, so we step through
@@ -69446,7 +69965,13 @@ function getOrCreateInjectable(tNode, lView, token) {
           }
         }
 
-        if (shouldSearchParent(flags, lView[TVIEW].data[injectorIndex + TNODE] === hostTElementNode) && bloomHasToken(bloomHash, injectorIndex, lView)) {
+        parentLocation = lView[injectorIndex + 8
+        /* PARENT */
+        ];
+
+        if (parentLocation !== NO_PARENT_INJECTOR && shouldSearchParent(flags, lView[TVIEW].data[injectorIndex + 8
+        /* TNODE */
+        ] === hostTElementNode) && bloomHasToken(bloomHash, injectorIndex, lView)) {
           // The def wasn't found anywhere on this node, so it was a false positive.
           // Traverse up the tree and continue searching.
           previousTView = tView;
@@ -69488,7 +70013,7 @@ function getOrCreateInjectable(tNode, lView, token) {
   if (flags & InjectFlags.Optional) {
     return notFoundValue;
   } else {
-    throw new Error("NodeInjector: NOT_FOUND [".concat(stringifyForError(token), "]"));
+    throwProviderNotFoundError(token, 'NodeInjector');
   }
 }
 
@@ -69496,8 +70021,10 @@ var NOT_FOUND = {};
 
 function searchTokensOnInjector(injectorIndex, lView, token, previousTView, flags, hostTElementNode) {
   var currentTView = lView[TVIEW];
-  var tNode = currentTView.data[injectorIndex + TNODE]; // First, we need to determine if view providers can be accessed by the starting element.
-  // There are two possibities
+  var tNode = currentTView.data[injectorIndex + 8
+  /* TNODE */
+  ]; // First, we need to determine if view providers can be accessed by the starting element.
+  // There are two possibilities
 
   var canAccessViewProviders = previousTView == null ? // 1) This is the first invocation `previousTView == null` which means that we are at the
   // `TNode` of where injector is starting to look. In such a case the only time we are allowed
@@ -69512,7 +70039,7 @@ function searchTokensOnInjector(injectorIndex, lView, token, previousTView, flag
   // - AND the parent TNode is an Element.
   // This means that we just came from the Component's View and therefore are allowed to see
   // into the ViewProviders.
-  previousTView != currentTView && tNode.type === 3
+  previousTView != currentTView && tNode.type === 2
   /* Element */
   ; // This special case happens when there is a @host on the inject and when we are searching
   // on the host element node.
@@ -69588,17 +70115,12 @@ function getNodeInjectable(lView, tView, index, tNode) {
     var factory = value;
 
     if (factory.resolving) {
-      throw new Error("Circular dep for ".concat(stringifyForError(tData[index])));
+      throwCyclicDependencyError(stringifyForError(tData[index]));
     }
 
     var previousIncludeViewProviders = setIncludeViewProviders(factory.canSeeViewProviders);
     factory.resolving = true;
-    var previousInjectImplementation;
-
-    if (factory.injectImpl) {
-      previousInjectImplementation = setInjectImplementation(factory.injectImpl);
-    }
-
+    var previousInjectImplementation = factory.injectImpl ? setInjectImplementation(factory.injectImpl) : null;
     enterDI(lView, tNode);
 
     try {
@@ -69614,7 +70136,7 @@ function getNodeInjectable(lView, tView, index, tNode) {
         registerPreOrderHooks(index, tData[index], tView);
       }
     } finally {
-      if (factory.injectImpl) setInjectImplementation(previousInjectImplementation);
+      previousInjectImplementation !== null && setInjectImplementation(previousInjectImplementation);
       setIncludeViewProviders(previousIncludeViewProviders);
       factory.resolving = false;
       leaveDI();
@@ -69957,9 +70479,9 @@ var SafeValueImpl = /*#__PURE__*/function () {
 }();
 
 var SafeHtmlImpl = /*#__PURE__*/function (_SafeValueImpl) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(SafeHtmlImpl, _SafeValueImpl);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(SafeHtmlImpl, _SafeValueImpl);
 
-  var _super = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(SafeHtmlImpl);
+  var _super = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(SafeHtmlImpl);
 
   function SafeHtmlImpl() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__["default"])(this, SafeHtmlImpl);
@@ -69980,9 +70502,9 @@ var SafeHtmlImpl = /*#__PURE__*/function (_SafeValueImpl) {
 }(SafeValueImpl);
 
 var SafeStyleImpl = /*#__PURE__*/function (_SafeValueImpl2) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(SafeStyleImpl, _SafeValueImpl2);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(SafeStyleImpl, _SafeValueImpl2);
 
-  var _super2 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(SafeStyleImpl);
+  var _super2 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(SafeStyleImpl);
 
   function SafeStyleImpl() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__["default"])(this, SafeStyleImpl);
@@ -70003,9 +70525,9 @@ var SafeStyleImpl = /*#__PURE__*/function (_SafeValueImpl2) {
 }(SafeValueImpl);
 
 var SafeScriptImpl = /*#__PURE__*/function (_SafeValueImpl3) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(SafeScriptImpl, _SafeValueImpl3);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(SafeScriptImpl, _SafeValueImpl3);
 
-  var _super3 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(SafeScriptImpl);
+  var _super3 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(SafeScriptImpl);
 
   function SafeScriptImpl() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__["default"])(this, SafeScriptImpl);
@@ -70026,9 +70548,9 @@ var SafeScriptImpl = /*#__PURE__*/function (_SafeValueImpl3) {
 }(SafeValueImpl);
 
 var SafeUrlImpl = /*#__PURE__*/function (_SafeValueImpl4) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(SafeUrlImpl, _SafeValueImpl4);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(SafeUrlImpl, _SafeValueImpl4);
 
-  var _super4 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(SafeUrlImpl);
+  var _super4 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(SafeUrlImpl);
 
   function SafeUrlImpl() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__["default"])(this, SafeUrlImpl);
@@ -70049,9 +70571,9 @@ var SafeUrlImpl = /*#__PURE__*/function (_SafeValueImpl4) {
 }(SafeValueImpl);
 
 var SafeResourceUrlImpl = /*#__PURE__*/function (_SafeValueImpl5) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(SafeResourceUrlImpl, _SafeValueImpl5);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(SafeResourceUrlImpl, _SafeValueImpl5);
 
-  var _super5 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(SafeResourceUrlImpl);
+  var _super5 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(SafeResourceUrlImpl);
 
   function SafeResourceUrlImpl() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__["default"])(this, SafeResourceUrlImpl);
@@ -70441,7 +70963,7 @@ function sanitizeSrcset(srcset) {
 function tagSet(tags) {
   var res = {};
 
-  var _iterator = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_7__["default"])(tags.split(',')),
+  var _iterator = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(tags.split(',')),
       _step;
 
   try {
@@ -71235,16 +71757,12 @@ function isDirectiveInstance(instance) {
 
 
 function findViaNativeElement(lView, target) {
-  var tNode = lView[TVIEW].firstChild;
+  var tView = lView[TVIEW];
 
-  while (tNode) {
-    var native = getNativeByTNodeOrNull(tNode, lView);
-
-    if (native === target) {
-      return tNode.index;
+  for (var i = HEADER_OFFSET; i < tView.bindingStartIndex; i++) {
+    if (unwrapRNode(lView[i]) === target) {
+      return i;
     }
-
-    tNode = traverseNextElement(tNode);
   }
 
   return -1;
@@ -71255,7 +71773,11 @@ function findViaNativeElement(lView, target) {
 
 
 function traverseNextElement(tNode) {
-  if (tNode.child) {
+  if (tNode.child && tNode.child.parent === tNode) {
+    // FIXME(misko): checking if `tNode.child.parent === tNode` should not be necessary
+    // We have added it here because i18n creates TNode's which are not valid, so this is a work
+    // around. The i18n code will be refactored in #39003 and once it lands this extra check can be
+    // deleted.
     return tNode.child;
   } else if (tNode.next) {
     return tNode.next;
@@ -71378,196 +71900,6 @@ function discoverLocalRefs(lView, nodeIndex) {
   }
 
   return null;
-}
-/** Called when directives inject each other (creating a circular dependency) */
-
-
-function throwCyclicDependencyError(token) {
-  throw new Error("Cannot instantiate cyclic dependency! ".concat(token));
-}
-/** Called when there are multiple component selectors that match a given node */
-
-
-function throwMultipleComponentError(tNode) {
-  throw new Error("Multiple components match node with tagname ".concat(tNode.tagName));
-}
-
-function throwMixedMultiProviderError() {
-  throw new Error("Cannot mix multi providers and regular providers");
-}
-
-function throwInvalidProviderError(ngModuleType, providers, provider) {
-  var ngModuleDetail = '';
-
-  if (ngModuleType && providers) {
-    var providerDetail = providers.map(function (v) {
-      return v == provider ? '?' + provider + '?' : '...';
-    });
-    ngModuleDetail = " - only instances of Provider and Type are allowed, got: [".concat(providerDetail.join(', '), "]");
-  }
-
-  throw new Error("Invalid provider for the NgModule '".concat(stringify(ngModuleType), "'") + ngModuleDetail);
-}
-/** Throws an ExpressionChangedAfterChecked error if checkNoChanges mode is on. */
-
-
-function throwErrorIfNoChangesMode(creationMode, oldValue, currValue, propName) {
-  var field = propName ? " for '".concat(propName, "'") : '';
-  var msg = "ExpressionChangedAfterItHasBeenCheckedError: Expression has changed after it was checked. Previous value".concat(field, ": '").concat(oldValue, "'. Current value: '").concat(currValue, "'.");
-
-  if (creationMode) {
-    msg += " It seems like the view has been created after its parent and its children have been dirty checked." + " Has it been created in a change detection hook?";
-  } // TODO: include debug context, see `viewDebugError` function in
-  // `packages/core/src/view/errors.ts` for reference.
-
-
-  throw new Error(msg);
-}
-
-function constructDetailsForInterpolation(lView, rootIndex, expressionIndex, meta, changedValue) {
-  var _meta$split = meta.split(INTERPOLATION_DELIMITER),
-      _meta$split2 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toArray__WEBPACK_IMPORTED_MODULE_6__["default"])(_meta$split),
-      propName = _meta$split2[0],
-      prefix = _meta$split2[1],
-      chunks = _meta$split2.slice(2);
-
-  var oldValue = prefix,
-      newValue = prefix;
-
-  for (var i = 0; i < chunks.length; i++) {
-    var slotIdx = rootIndex + i;
-    oldValue += "".concat(lView[slotIdx]).concat(chunks[i]);
-    newValue += "".concat(slotIdx === expressionIndex ? changedValue : lView[slotIdx]).concat(chunks[i]);
-  }
-
-  return {
-    propName: propName,
-    oldValue: oldValue,
-    newValue: newValue
-  };
-}
-/**
- * Constructs an object that contains details for the ExpressionChangedAfterItHasBeenCheckedError:
- * - property name (for property bindings or interpolations)
- * - old and new values, enriched using information from metadata
- *
- * More information on the metadata storage format can be found in `storePropertyBindingMetadata`
- * function description.
- */
-
-
-function getExpressionChangedErrorDetails(lView, bindingIndex, oldValue, newValue) {
-  var tData = lView[TVIEW].data;
-  var metadata = tData[bindingIndex];
-
-  if (typeof metadata === 'string') {
-    // metadata for property interpolation
-    if (metadata.indexOf(INTERPOLATION_DELIMITER) > -1) {
-      return constructDetailsForInterpolation(lView, bindingIndex, bindingIndex, metadata, newValue);
-    } // metadata for property binding
-
-
-    return {
-      propName: metadata,
-      oldValue: oldValue,
-      newValue: newValue
-    };
-  } // metadata is not available for this expression, check if this expression is a part of the
-  // property interpolation by going from the current binding index left and look for a string that
-  // contains INTERPOLATION_DELIMITER, the layout in tView.data for this case will look like this:
-  // [..., 'id�Prefix � and � suffix', null, null, null, ...]
-
-
-  if (metadata === null) {
-    var idx = bindingIndex - 1;
-
-    while (typeof tData[idx] !== 'string' && tData[idx + 1] === null) {
-      idx--;
-    }
-
-    var meta = tData[idx];
-
-    if (typeof meta === 'string') {
-      var matches = meta.match(new RegExp(INTERPOLATION_DELIMITER, 'g')); // first interpolation delimiter separates property name from interpolation parts (in case of
-      // property interpolations), so we subtract one from total number of found delimiters
-
-      if (matches && matches.length - 1 > bindingIndex - idx) {
-        return constructDetailsForInterpolation(lView, idx, bindingIndex, meta, newValue);
-      }
-    }
-  }
-
-  return {
-    propName: undefined,
-    oldValue: oldValue,
-    newValue: newValue
-  };
-}
-/**
- * Converts `TNodeType` into human readable text.
- * Make sure this matches with `TNodeType`
- */
-
-
-var TNodeTypeAsString = ['Container', 'Projection', 'View', 'Element', 'ElementContainer', 'IcuContainer' // 5
-]; // Note: This hack is necessary so we don't erroneously get a circular dependency
-// failure based on types.
-
-var unusedValueExportToPlacateAjd$4 = 1;
-/**
- * Returns `true` if the `TNode` has a directive which has `@Input()` for `class` binding.
- *
- * ```
- * <div my-dir [class]="exp"></div>
- * ```
- * and
- * ```
- * @Directive({
- * })
- * class MyDirective {
- *   @Input()
- *   class: string;
- * }
- * ```
- *
- * In the above case it is necessary to write the reconciled styling information into the
- * directive's input.
- *
- * @param tNode
- */
-
-function hasClassInput(tNode) {
-  return (tNode.flags & 16
-  /* hasClassInput */
-  ) !== 0;
-}
-/**
- * Returns `true` if the `TNode` has a directive which has `@Input()` for `style` binding.
- *
- * ```
- * <div my-dir [style]="exp"></div>
- * ```
- * and
- * ```
- * @Directive({
- * })
- * class MyDirective {
- *   @Input()
- *   class: string;
- * }
- * ```
- *
- * In the above case it is necessary to write the reconciled styling information into the
- * directive's input.
- *
- * @param tNode
- */
-
-
-function hasStyleInput(tNode) {
-  return (tNode.flags & 32
-  /* hasStyleInput */
-  ) !== 0;
 }
 /**
  * @license
@@ -72269,18 +72601,7 @@ function getNearestLContainer(viewOrContainer) {
 
 function ɵɵadvance(delta) {
   ngDevMode && assertGreaterThan(delta, 0, 'Can only advance forward');
-  selectIndexInternal(getTView(), getLView(), getSelectedIndex() + delta, getCheckNoChangesMode());
-}
-/**
- * Selects an element for later binding instructions.
- * @deprecated No longer being generated, but still used in unit tests.
- * @codeGenApi
- */
-
-
-function ɵɵselect(index) {
-  // TODO(misko): Remove this function as it is no longer being used.
-  selectIndexInternal(getTView(), getLView(), index, getCheckNoChangesMode());
+  selectIndexInternal(getTView(), getLView(), getSelectedIndex() + delta, isInCheckNoChangesMode());
 }
 
 function selectIndexInternal(tView, lView, index, checkNoChangesMode) {
@@ -72575,12 +72896,11 @@ function nameSuffix(text) {
 
 var TViewConstructor = /*#__PURE__*/function () {
   function TView(type, //
-  id, //
   blueprint, //
   template, //
   queries, //
   viewQuery, //
-  node, //
+  declTNode, //
   data, //
   bindingStartIndex, //
   expandoStartIndex, //
@@ -72610,12 +72930,11 @@ var TViewConstructor = /*#__PURE__*/function () {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__["default"])(this, TView);
 
     this.type = type;
-    this.id = id;
     this.blueprint = blueprint;
     this.template = template;
     this.queries = queries;
     this.viewQuery = viewQuery;
-    this.node = node;
+    this.declTNode = declTNode;
     this.data = data;
     this.bindingStartIndex = bindingStartIndex;
     this.expandoStartIndex = expandoStartIndex;
@@ -72650,6 +72969,16 @@ var TViewConstructor = /*#__PURE__*/function () {
       var buf = [];
       processTNodeChildren(this.firstChild, buf);
       return buf.join('');
+    }
+  }, {
+    key: "type_",
+    get: function get() {
+      return TViewTypeAsString[this.type] || "TViewType.?".concat(this.type, "?");
+    }
+  }, {
+    key: "i18nStartIndex",
+    get: function get() {
+      return HEADER_OFFSET + this._decls + this._vars;
     }
   }]);
 
@@ -72722,44 +73051,51 @@ var TNode = /*#__PURE__*/function () {
     this.classBindings = classBindings;
     this.styleBindings = styleBindings;
   }
+  /**
+   * Return a human debug version of the set of `NodeInjector`s which will be consulted when
+   * resolving tokens from this `TNode`.
+   *
+   * When debugging applications, it is often difficult to determine which `NodeInjector`s will be
+   * consulted. This method shows a list of `DebugNode`s representing the `TNode`s which will be
+   * consulted in order when resolving a token starting at this `TNode`.
+   *
+   * The original data is stored in `LView` and `TView` with a lot of offset indexes, and so it is
+   * difficult to reason about.
+   *
+   * @param lView The `LView` instance for this `TNode`.
+   */
+
 
   Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_11__["default"])(TNode, [{
+    key: "debugNodeInjectorPath",
+    value: function debugNodeInjectorPath(lView) {
+      var path = [];
+      var injectorIndex = getInjectorIndex(this, lView);
+      ngDevMode && assertNodeInjector(lView, injectorIndex);
+
+      while (injectorIndex !== -1) {
+        var tNode = lView[TVIEW].data[injectorIndex + 8
+        /* TNODE */
+        ];
+        path.push(buildDebugNode(tNode, lView));
+        var parentLocation = lView[injectorIndex + 8
+        /* PARENT */
+        ];
+
+        if (parentLocation === NO_PARENT_INJECTOR) {
+          injectorIndex = -1;
+        } else {
+          injectorIndex = getParentInjectorIndex(parentLocation);
+          lView = getParentInjectorView(parentLocation, lView);
+        }
+      }
+
+      return path;
+    }
+  }, {
     key: "type_",
     get: function get() {
-      switch (this.type) {
-        case 0
-        /* Container */
-        :
-          return 'TNodeType.Container';
-
-        case 3
-        /* Element */
-        :
-          return 'TNodeType.Element';
-
-        case 4
-        /* ElementContainer */
-        :
-          return 'TNodeType.ElementContainer';
-
-        case 5
-        /* IcuContainer */
-        :
-          return 'TNodeType.IcuContainer';
-
-        case 1
-        /* Projection */
-        :
-          return 'TNodeType.Projection';
-
-        case 2
-        /* View */
-        :
-          return 'TNodeType.View';
-
-        default:
-          return 'TNodeType.???';
-      }
+      return TNodeTypeAsString[this.type] || "TNodeType.?".concat(this.type, "?");
     }
   }, {
     key: "flags_",
@@ -72824,6 +73160,20 @@ var TNode = /*#__PURE__*/function () {
     key: "classBindings_",
     get: function get() {
       return toDebugStyleBinding(this, true);
+    }
+  }, {
+    key: "providerIndexStart_",
+    get: function get() {
+      return this.providerIndexes & 1048575
+      /* ProvidersStartIndexMask */
+      ;
+    }
+  }, {
+    key: "providerIndexEnd_",
+    get: function get() {
+      return this.providerIndexStart_ + (this.providerIndexes >>> 20
+      /* CptViewProvidersCountShift */
+      );
     }
   }]);
 
@@ -73093,23 +73443,19 @@ var LViewDebug = /*#__PURE__*/function () {
   }, {
     key: "decls",
     get: function get() {
-      var tView = this.tView;
-      var start = HEADER_OFFSET;
-      return toLViewRange(this.tView, this._raw_lView, start, start + tView._decls);
+      return toLViewRange(this.tView, this._raw_lView, HEADER_OFFSET, this.tView.bindingStartIndex);
     }
   }, {
     key: "vars",
     get: function get() {
       var tView = this.tView;
-      var start = HEADER_OFFSET + tView._decls;
-      return toLViewRange(this.tView, this._raw_lView, start, start + tView._vars);
+      return toLViewRange(tView, this._raw_lView, tView.bindingStartIndex, tView.i18nStartIndex);
     }
   }, {
     key: "i18n",
     get: function get() {
       var tView = this.tView;
-      var start = HEADER_OFFSET + tView._decls + tView._vars;
-      return toLViewRange(this.tView, this._raw_lView, start, this.tView.expandoStartIndex);
+      return toLViewRange(tView, this._raw_lView, tView.i18nStartIndex, tView.expandoStartIndex);
     }
   }, {
     key: "expando",
@@ -73171,7 +73517,7 @@ function toDebugNodes(tNode, lView) {
     var tNodeCursor = tNode;
 
     while (tNodeCursor) {
-      debugNodes.push(buildDebugNode(tNodeCursor, lView, tNodeCursor.index));
+      debugNodes.push(buildDebugNode(tNodeCursor, lView));
       tNodeCursor = tNodeCursor.next;
     }
 
@@ -73181,15 +73527,79 @@ function toDebugNodes(tNode, lView) {
   }
 }
 
-function buildDebugNode(tNode, lView, nodeIndex) {
-  var rawValue = lView[nodeIndex];
+function buildDebugNode(tNode, lView) {
+  var rawValue = lView[tNode.index];
   var native = unwrapRNode(rawValue);
+  var factories = [];
+  var instances = [];
+  var tView = lView[TVIEW];
+
+  for (var i = tNode.directiveStart; i < tNode.directiveEnd; i++) {
+    var def = tView.data[i];
+    factories.push(def.type);
+    instances.push(lView[i]);
+  }
+
   return {
     html: toHtml(native),
     type: TNodeTypeAsString[tNode.type],
     native: native,
-    children: toDebugNodes(tNode.child, lView)
+    children: toDebugNodes(tNode.child, lView),
+    factories: factories,
+    instances: instances,
+    injector: buildNodeInjectorDebug(tNode, tView, lView)
   };
+}
+
+function buildNodeInjectorDebug(tNode, tView, lView) {
+  var viewProviders = [];
+
+  for (var i = tNode.providerIndexStart_; i < tNode.providerIndexEnd_; i++) {
+    viewProviders.push(tView.data[i]);
+  }
+
+  var providers = [];
+
+  for (var _i2 = tNode.providerIndexEnd_; _i2 < tNode.directiveEnd; _i2++) {
+    providers.push(tView.data[_i2]);
+  }
+
+  var nodeInjectorDebug = {
+    bloom: toBloom(lView, tNode.injectorIndex),
+    cumulativeBloom: toBloom(tView.data, tNode.injectorIndex),
+    providers: providers,
+    viewProviders: viewProviders,
+    parentInjectorIndex: lView[tNode.providerIndexStart_ - 1]
+  };
+  return nodeInjectorDebug;
+}
+/**
+ * Convert a number at `idx` location in `array` into binary representation.
+ *
+ * @param array
+ * @param idx
+ */
+
+
+function binary(array, idx) {
+  var value = array[idx]; // If not a number we print 8 `?` to retain alignment but let user know that it was called on
+  // wrong type.
+
+  if (typeof value !== 'number') return '????????'; // We prefix 0s so that we have constant length number
+
+  var text = '00000000' + value.toString(2);
+  return text.substring(text.length - 8);
+}
+/**
+ * Convert a bloom filter at location `idx` in `array` into binary representation.
+ *
+ * @param array
+ * @param idx
+ */
+
+
+function toBloom(array, idx) {
+  return "".concat(binary(array, idx + 7), "_").concat(binary(array, idx + 6), "_").concat(binary(array, idx + 5), "_").concat(binary(array, idx + 4), "_").concat(binary(array, idx + 3), "_").concat(binary(array, idx + 2), "_").concat(binary(array, idx + 1), "_").concat(binary(array, idx + 0));
 }
 
 var LContainerDebug = /*#__PURE__*/function () {
@@ -73307,7 +73717,9 @@ function setHostBindingsByExecutingExpandoInstructions(tView, lView) {
             setSelectedIndex(currentElementIndex); // Injector block and providers are taken into account.
 
             var providerCount = expandoInstructions[++i];
-            bindingRootIndex += INJECTOR_BLOOM_PARENT_SIZE + providerCount;
+            bindingRootIndex += 9
+            /* SIZE */
+            + providerCount;
             currentDirectiveIndex = bindingRootIndex;
           } else {
             // This is either the injector size (so the binding root can skip over directives
@@ -73408,6 +73820,7 @@ function createLView(parentLView, tView, context, flags, host, tHostNode, render
   /* FirstLViewPass */
   ;
   resetPreOrderHookFlags(lView);
+  ngDevMode && tView.declTNode && parentLView && assertTNodeForLView(tView.declTNode, parentLView);
   lView[PARENT] = lView[DECLARATION_VIEW] = parentLView;
   lView[CONTEXT] = context;
   lView[RENDERER_FACTORY] = rendererFactory || parentLView && parentLView[RENDERER_FACTORY];
@@ -73427,23 +73840,20 @@ function createLView(parentLView, tView, context, flags, host, tHostNode, render
   return lView;
 }
 
-function getOrCreateTNode(tView, tHostNode, index, type, name, attrs) {
+function getOrCreateTNode(tView, index, type, name, attrs) {
   // Keep this function short, so that the VM will inline it.
   var adjustedIndex = index + HEADER_OFFSET;
-  var tNode = tView.data[adjustedIndex] || createTNodeAtIndex(tView, tHostNode, adjustedIndex, type, name, attrs);
-  setPreviousOrParentTNode(tNode, true);
+  var tNode = tView.data[adjustedIndex] || createTNodeAtIndex(tView, adjustedIndex, type, name, attrs);
+  setCurrentTNode(tNode, true);
   return tNode;
 }
 
-function createTNodeAtIndex(tView, tHostNode, adjustedIndex, type, name, attrs) {
-  var previousOrParentTNode = getPreviousOrParentTNode();
-  var isParent = getIsParent();
-  var parent = isParent ? previousOrParentTNode : previousOrParentTNode && previousOrParentTNode.parent; // Parents cannot cross component boundaries because components will be used in multiple places,
-  // so it's only set if the view is the same.
+function createTNodeAtIndex(tView, adjustedIndex, type, name, attrs) {
+  var currentTNode = getCurrentTNode();
+  var isParent = isCurrentTNodeParent();
+  var parent = isParent ? currentTNode : currentTNode && currentTNode.parent; // Parents cannot cross component boundaries because components will be used in multiple places.
 
-  var parentInSameView = parent && parent !== tHostNode;
-  var tParentNode = parentInSameView ? parent : null;
-  var tNode = tView.data[adjustedIndex] = createTNode(tView, tParentNode, type, adjustedIndex, name, attrs); // Assign a pointer to the first child node of a given view. The first node is not always the one
+  var tNode = tView.data[adjustedIndex] = createTNode(tView, parent, type, adjustedIndex, name, attrs); // Assign a pointer to the first child node of a given view. The first node is not always the one
   // at index 0, in case of i18n, index 0 can be the instruction `i18nStart` and the first node has
   // the index 1 or more, so we can't just check node index.
 
@@ -73451,38 +73861,16 @@ function createTNodeAtIndex(tView, tHostNode, adjustedIndex, type, name, attrs) 
     tView.firstChild = tNode;
   }
 
-  if (previousOrParentTNode) {
-    if (isParent && previousOrParentTNode.child == null && (tNode.parent !== null || previousOrParentTNode.type === 2
-    /* View */
-    )) {
+  if (currentTNode !== null) {
+    if (isParent && currentTNode.child == null && tNode.parent !== null) {
       // We are in the same view, which means we are adding content node to the parent view.
-      previousOrParentTNode.child = tNode;
+      currentTNode.child = tNode;
     } else if (!isParent) {
-      previousOrParentTNode.next = tNode;
+      currentTNode.next = tNode;
     }
   }
 
   return tNode;
-}
-
-function assignTViewNodeToLView(tView, tParentNode, index, lView) {
-  // View nodes are not stored in data because they can be added / removed at runtime (which
-  // would cause indices to change). Their TNodes are instead stored in tView.node.
-  var tNode = tView.node;
-
-  if (tNode == null) {
-    ngDevMode && tParentNode && assertNodeOfPossibleTypes(tParentNode, [3
-    /* Element */
-    , 0
-    /* Container */
-    ]);
-    tView.node = tNode = createTNode(tView, tParentNode, //
-    2
-    /* View */
-    , index, null, null);
-  }
-
-  lView[T_HOST] = tNode;
 }
 /**
  * When elements are created dynamically after a view blueprint is created (e.g. through
@@ -73532,7 +73920,7 @@ function allocExpando(tView, lView, numSlotsToAlloc) {
 
 function renderView(tView, lView, context) {
   ngDevMode && assertEqual(isCreationMode(lView), true, 'Should be run in creation mode');
-  enterView(lView, lView[T_HOST]);
+  enterView(lView);
 
   try {
     var viewQuery = tView.viewQuery;
@@ -73617,8 +74005,10 @@ function refreshView(tView, lView, templateFn, context) {
   ) === 256
   /* Destroyed */
   ) return;
-  enterView(lView, lView[T_HOST]);
-  var checkNoChangesMode = getCheckNoChangesMode();
+  enterView(lView); // Check no changes mode is a dev only mode used to verify that bindings have not changed
+  // since they were assigned. We do not want to execute lifecycle hooks in that mode.
+
+  var isInCheckNoChangesPass = isInCheckNoChangesMode();
 
   try {
     resetPreOrderHookFlags(lView);
@@ -73637,7 +74027,7 @@ function refreshView(tView, lView, templateFn, context) {
     ; // execute pre-order hooks (OnInit, OnChanges, DoCheck)
     // PERF WARNING: do NOT extract this to a separate function without running benchmarks
 
-    if (!checkNoChangesMode) {
+    if (!isInCheckNoChangesPass) {
       if (hooksInitPhaseCompleted) {
         var preOrderCheckHooks = tView.preOrderCheckHooks;
 
@@ -73671,7 +74061,7 @@ function refreshView(tView, lView, templateFn, context) {
     // PERF WARNING: do NOT extract this to a separate function without running benchmarks
 
 
-    if (!checkNoChangesMode) {
+    if (!isInCheckNoChangesPass) {
       if (hooksInitPhaseCompleted) {
         var contentCheckHooks = tView.contentCheckHooks;
 
@@ -73714,7 +74104,7 @@ function refreshView(tView, lView, templateFn, context) {
     // PERF WARNING: do NOT extract this to a separate function without running benchmarks
 
 
-    if (!checkNoChangesMode) {
+    if (!isInCheckNoChangesPass) {
       if (hooksInitPhaseCompleted) {
         var viewCheckHooks = tView.viewCheckHooks;
 
@@ -73752,7 +74142,7 @@ function refreshView(tView, lView, templateFn, context) {
     // be different in production mode where the component dirty state is not reset.
 
 
-    if (!checkNoChangesMode) {
+    if (!isInCheckNoChangesPass) {
       lView[FLAGS] &= ~(64
       /* Dirty */
       | 8
@@ -73775,7 +74165,7 @@ function refreshView(tView, lView, templateFn, context) {
 
 function renderComponentOrTemplate(tView, lView, templateFn, context) {
   var rendererFactory = lView[RENDERER_FACTORY];
-  var normalExecutionPath = !getCheckNoChangesMode();
+  var normalExecutionPath = !isInCheckNoChangesMode();
   var creationModeIsActive = isCreationMode(lView);
 
   try {
@@ -73806,7 +74196,7 @@ function executeTemplate(tView, lView, templateFn, rf, context) {
     && lView.length > HEADER_OFFSET) {
       // When we're updating, inherently select 0 so we don't
       // have to generate that instruction for most update blocks.
-      selectIndexInternal(tView, lView, 0, getCheckNoChangesMode());
+      selectIndexInternal(tView, lView, 0, isInCheckNoChangesMode());
     }
 
     templateFn(rf, context);
@@ -73882,12 +74272,15 @@ function saveResolvedLocalsInData(viewData, tNode) {
 
 function getOrCreateTComponentView(def) {
   var tView = def.tView; // Create a TView if there isn't one, or recreate it if the first create pass didn't
-  // complete successfuly since we can't know for sure whether it's in a usable shape.
+  // complete successfully since we can't know for sure whether it's in a usable shape.
 
   if (tView === null || tView.incompleteFirstPass) {
+    // Declaration node here is null since this function is called when we dynamically create a
+    // component and hence there is no declaration.
+    var declTNode = null;
     return def.tView = createTView(1
     /* Component */
-    , -1, def.template, def.decls, def.vars, def.directiveDefs, def.pipeDefs, def.viewQuery, def.schemas, def.consts);
+    , declTNode, def.template, def.decls, def.vars, def.directiveDefs, def.pipeDefs, def.viewQuery, def.schemas, def.consts);
   }
 
   return tView;
@@ -73895,7 +74288,8 @@ function getOrCreateTComponentView(def) {
 /**
  * Creates a TView instance
  *
- * @param viewIndex The viewBlockId for inline views, or -1 if it's a component/dynamic
+ * @param type Type of `TView`.
+ * @param declTNode Declaration location of this `TView`.
  * @param templateFn Template function
  * @param decls The number of nodes, local refs, and pipes in this template
  * @param directives Registry of directives for this view
@@ -73906,7 +74300,7 @@ function getOrCreateTComponentView(def) {
  */
 
 
-function createTView(type, viewIndex, templateFn, decls, vars, directives, pipes, viewQuery, schemas, constsOrFactory) {
+function createTView(type, declTNode, templateFn, decls, vars, directives, pipes, viewQuery, schemas, constsOrFactory) {
   ngDevMode && ngDevMode.tView++;
   var bindingStartIndex = HEADER_OFFSET + decls; // This length does not yet contain host bindings from child directives because at this point,
   // we don't know which directives are active on this template. As soon as a directive is matched
@@ -73915,12 +74309,11 @@ function createTView(type, viewIndex, templateFn, decls, vars, directives, pipes
   var initialViewLength = bindingStartIndex + vars;
   var blueprint = createViewBlueprint(bindingStartIndex, initialViewLength);
   var consts = typeof constsOrFactory === 'function' ? constsOrFactory() : constsOrFactory;
-  var tView = blueprint[TVIEW] = ngDevMode ? new TViewConstructor(type, viewIndex, // id: number,
-  blueprint, // blueprint: LView,
+  var tView = blueprint[TVIEW] = ngDevMode ? new TViewConstructor(type, blueprint, // blueprint: LView,
   templateFn, // template: ComponentTemplate<{}>|null,
   null, // queries: TQueries|null
   viewQuery, // viewQuery: ViewQueriesFunction<{}>|null,
-  null, // node: TViewNode|TElementNode|null,
+  declTNode, // declTNode: TNode|null,
   cloneToTViewData(blueprint).fill(null, bindingStartIndex), // data: TData,
   bindingStartIndex, // bindingStartIndex: number,
   initialViewLength, // expandoStartIndex: number,
@@ -73948,12 +74341,11 @@ function createTView(type, viewIndex, templateFn, decls, vars, directives, pipes
   decls, // ngDevMode only: decls
   vars) : {
     type: type,
-    id: viewIndex,
     blueprint: blueprint,
     template: templateFn,
     queries: null,
     viewQuery: viewQuery,
-    node: null,
+    declTNode: declTNode,
     data: blueprint.slice().fill(null, bindingStartIndex),
     bindingStartIndex: bindingStartIndex,
     expandoStartIndex: initialViewLength,
@@ -74055,18 +74447,6 @@ function storeCleanupWithContext(tView, lView, context, cleanupFn) {
     getTViewCleanup(tView).push(cleanupFn, lCleanup.length - 1);
   }
 }
-/**
- * Constructs a TNode object from the arguments.
- *
- * @param tView `TView` to which this `TNode` belongs (used only in `ngDevMode`)
- * @param type The type of the node
- * @param adjustedIndex The index of the TNode in TView.data, adjusted for HEADER_OFFSET
- * @param tagName The tag name of the node
- * @param attrs The attributes defined on this node
- * @param tViews Any TViews attached to this node
- * @returns the TNode object
- */
-
 
 function createTNode(tView, tParent, type, adjustedIndex, tagName, attrs) {
   ngDevMode && ngDevMode.tNode++;
@@ -74161,7 +74541,7 @@ function generatePropertyAliases(inputAliasMap, directiveDefIdx, propStore) {
   return propStore;
 }
 /**
- * Initializes data structures required to work with directive outputs and outputs.
+ * Initializes data structures required to work with directive inputs and outputs.
  * Initialization is done for all directives matched on a given TNode.
  */
 
@@ -74242,7 +74622,7 @@ function elementPropertyInternal(tView, tNode, lView, propName, value, renderer,
     if (ngDevMode) {
       setNgReflectProperties(lView, element, tNode.type, dataValue, value);
     }
-  } else if (tNode.type === 3
+  } else if (tNode.type === 2
   /* Element */
   ) {
       propName = mapPropName(propName);
@@ -74270,7 +74650,7 @@ function elementPropertyInternal(tView, tNode, lView, propName, value, renderer,
       }
     } else if (tNode.type === 0
   /* Container */
-  || tNode.type === 4
+  || tNode.type === 3
   /* ElementContainer */
   ) {
       // If the node is a container and the property didn't
@@ -74301,7 +74681,7 @@ function setNgReflectProperty(lView, element, type, attrName, value) {
   attrName = normalizeDebugBindingName(attrName);
   var debugValue = normalizeDebugBindingValue(value);
 
-  if (type === 3
+  if (type === 2
   /* Element */
   ) {
       if (value == null) {
@@ -74321,7 +74701,7 @@ function setNgReflectProperty(lView, element, type, attrName, value) {
 }
 
 function setNgReflectProperties(lView, element, type, dataValue, value) {
-  if (type === 3
+  if (type === 2
   /* Element */
   || type === 0
   /* Container */
@@ -74388,7 +74768,7 @@ function logUnknownPropertyError(propName, tNode) {
 
 
 function instantiateRootComponent(tView, lView, def) {
-  var rootTNode = getPreviousOrParentTNode();
+  var rootTNode = getCurrentTNode();
 
   if (tView.firstCreatePass) {
     if (def.providersResolver) def.providersResolver(def);
@@ -74442,8 +74822,8 @@ function resolveDirectives(tView, lView, tNode, localRefs) {
       var preOrderHooksFound = false;
       var preOrderCheckHooksFound = false;
 
-      for (var _i2 = 0; _i2 < directiveDefs.length; _i2++) {
-        var _def2 = directiveDefs[_i2]; // Merge the attrs in the order of matches. This assumes that the first directive is the
+      for (var _i3 = 0; _i3 < directiveDefs.length; _i3++) {
+        var _def2 = directiveDefs[_i3]; // Merge the attrs in the order of matches. This assumes that the first directive is the
         // component itself, so that the component has the least priority.
 
         tNode.mergedAttrs = mergeHostAttrs(tNode.mergedAttrs, _def2.hostAttrs);
@@ -74556,7 +74936,7 @@ function instantiateAllDirectives(tView, lView, tNode, native) {
     var isComponent = isComponentDef(def);
 
     if (isComponent) {
-      ngDevMode && assertNodeOfPossibleTypes(tNode, [3
+      ngDevMode && assertNodeOfPossibleTypes(tNode, [2
       /* Element */
       ]);
       addComponentLogic(lView, tNode, def);
@@ -74646,9 +75026,9 @@ function generateExpandoInstructionBlock(tView, tNode, directiveCount) {
 
 function findDirectiveDefMatches(tView, viewData, tNode) {
   ngDevMode && assertFirstCreatePass(tView);
-  ngDevMode && assertNodeOfPossibleTypes(tNode, [3
+  ngDevMode && assertNodeOfPossibleTypes(tNode, [2
   /* Element */
-  , 4
+  , 3
   /* ElementContainer */
   , 0
   /* Container */
@@ -74667,12 +75047,15 @@ function findDirectiveDefMatches(tView, viewData, tNode) {
         diPublicInInjector(getOrCreateNodeInjectorForNode(tNode, viewData), tView, def.type);
 
         if (isComponentDef(def)) {
-          ngDevMode && assertNodeOfPossibleTypes(tNode, [3
-          /* Element */
-          ], "\"".concat(tNode.tagName, "\" tags cannot be used as component hosts. ") + "Please use a different tag to activate the ".concat(stringify(def.type), " component."));
-          if (tNode.flags & 2
-          /* isComponentHost */
-          ) throwMultipleComponentError(tNode);
+          if (ngDevMode) {
+            assertNodeOfPossibleTypes(tNode, [2
+            /* Element */
+            ], "\"".concat(tNode.tagName, "\" tags cannot be used as component hosts. ") + "Please use a different tag to activate the ".concat(stringify(def.type), " component."));
+            if (tNode.flags & 2
+            /* isComponentHost */
+            ) throwMultipleComponentError(tNode);
+          }
+
           markAsComponentHost(tView, tNode); // The component is always stored first with directives after.
 
           matches.unshift(def);
@@ -74768,7 +75151,7 @@ function addComponentLogic(lView, hostTNode, def) {
   /* Dirty */
   : 16
   /* CheckAlways */
-  , native, hostTNode, rendererFactory, rendererFactory.createRenderer(native, def))); // Component view will always be created before any injected LContainers,
+  , native, hostTNode, rendererFactory, rendererFactory.createRenderer(native, def), null, null)); // Component view will always be created before any injected LContainers,
   // so this is a regular element, wrap it with the component view
 
   lView[hostTNode.index] = componentView;
@@ -74780,7 +75163,7 @@ function elementAttributeInternal(tNode, lView, name, value, sanitizer, namespac
     validateAgainstEventAttributes(name);
     assertNodeNotOfTypes(tNode, [0
     /* Container */
-    , 4
+    , 3
     /* ElementContainer */
     ], "Attempted to set attribute `".concat(name, "` on a container node. ") + "Host bindings are not valid on ng-container or ng-template.");
   }
@@ -75033,8 +75416,8 @@ function refreshContainsDirtyView(lView) {
   var components = tView.components;
 
   if (components !== null) {
-    for (var _i3 = 0; _i3 < components.length; _i3++) {
-      var componentView = getComponentLViewByIndex(components[_i3], lView); // Only attached components that are CheckAlways or OnPush and dirty should be refreshed
+    for (var _i4 = 0; _i4 < components.length; _i4++) {
+      var componentView = getComponentLViewByIndex(components[_i4], lView); // Only attached components that are CheckAlways or OnPush and dirty should be refreshed
 
       if (viewAttachedToChangeDetector(componentView) && componentView[TRANSPLANTED_VIEWS_TO_REFRESH] > 0) {
         refreshContainsDirtyView(componentView);
@@ -75161,9 +75544,11 @@ function scheduleTick(rootContext, flags) {
   var nothingScheduled = rootContext.flags === 0
   /* Empty */
   ;
-  rootContext.flags |= flags;
 
   if (nothingScheduled && rootContext.clean == _CLEAN_PROMISE) {
+    // https://github.com/angular/angular/issues/39296
+    // should only attach the flags when really scheduling a tick
+    rootContext.flags |= flags;
     var res;
     rootContext.clean = new Promise(function (r) {
       return res = r;
@@ -75231,12 +75616,12 @@ function detectChangesInRootView(lView) {
 }
 
 function checkNoChangesInternal(tView, view, context) {
-  setCheckNoChangesMode(true);
+  setIsInCheckNoChangesMode(true);
 
   try {
     detectChangesInternal(tView, view, context);
   } finally {
-    setCheckNoChangesMode(false);
+    setIsInCheckNoChangesMode(false);
   }
 }
 /**
@@ -75251,12 +75636,12 @@ function checkNoChangesInternal(tView, view, context) {
 
 
 function checkNoChangesInRootView(lView) {
-  setCheckNoChangesMode(true);
+  setIsInCheckNoChangesMode(true);
 
   try {
     detectChangesInRootView(lView);
   } finally {
-    setCheckNoChangesMode(false);
+    setIsInCheckNoChangesMode(false);
   }
 }
 
@@ -75401,36 +75786,10 @@ function textBindingInternal(lView, index, value) {
 
 
 var unusedValueToPlacateAjd$1 = unusedValueExportToPlacateAjd$1 + unusedValueExportToPlacateAjd$4 + unusedValueExportToPlacateAjd$5 + unusedValueExportToPlacateAjd$2 + unusedValueExportToPlacateAjd;
-
-function getLContainer(tNode, embeddedView) {
-  ngDevMode && assertLView(embeddedView);
-  var container = embeddedView[PARENT];
-
-  if (tNode.index === -1) {
-    // This is a dynamically created view inside a dynamic container.
-    // The parent isn't an LContainer if the embedded view hasn't been attached yet.
-    return isLContainer(container) ? container : null;
-  } else {
-    ngDevMode && assertLContainer(container); // This is a inline view node (e.g. embeddedViewStart)
-
-    return container;
-  }
-}
-/**
- * Retrieves render parent for a given view.
- * Might be null if a view is not yet attached to any container.
- */
-
-
-function getContainerRenderParent(tViewNode, view) {
-  var container = getLContainer(tViewNode, view);
-  return container ? nativeParentNode(view[RENDERER], container[NATIVE]) : null;
-}
 /**
  * NOTE: for performance reasons, the possible actions are inlined within the function instead of
  * being passed as an argument.
  */
-
 
 function applyToElementOrContainer(action, renderer, parent, lNodeToHandle, beforeNode) {
   // If this slot was allocated for a text node dynamically created by i18n, the text node itself
@@ -75488,22 +75847,48 @@ function createTextNode(value, renderer) {
   ngDevMode && ngDevMode.rendererSetText++;
   return isProceduralRenderer(renderer) ? renderer.createText(value) : renderer.createTextNode(value);
 }
+/**
+ * Removes all DOM elements associated with a view.
+ *
+ * Because some root nodes of the view may be containers, we sometimes need
+ * to propagate deeply into the nested containers to remove all elements in the
+ * views beneath it.
+ *
+ * @param tView The `TView' of the `LView` from which elements should be added or removed
+ * @param lView The view from which elements should be added or removed
+ */
 
-function addRemoveViewFromContainer(tView, lView, insertMode, beforeNode) {
-  var renderParent = getContainerRenderParent(tView.node, lView);
-  ngDevMode && assertNodeType(tView.node, 2
-  /* View */
-  );
 
-  if (renderParent) {
-    var renderer = lView[RENDERER];
-    var action = insertMode ? 1
-    /* Insert */
-    : 2
-    /* Detach */
-    ;
-    applyView(tView, lView, renderer, action, renderParent, beforeNode);
-  }
+function removeViewFromContainer(tView, lView) {
+  var renderer = lView[RENDERER];
+  applyView(tView, lView, renderer, 2
+  /* Detach */
+  , null, null);
+  lView[HOST] = null;
+  lView[T_HOST] = null;
+}
+/**
+ * Adds all DOM elements associated with a view.
+ *
+ * Because some root nodes of the view may be containers, we sometimes need
+ * to propagate deeply into the nested containers to add all elements in the
+ * views beneath it.
+ *
+ * @param tView The `TView' of the `LView` from which elements should be added or removed
+ * @param parentTNode The `TNode` where the `LView` should be attached to.
+ * @param renderer Current renderer to use for DOM manipulations.
+ * @param lView The view from which elements should be added or removed
+ * @param parentNativeNode The parent `RElement` where it should be inserted into.
+ * @param beforeNode The node before which elements should be added, if insert mode
+ */
+
+
+function addViewToContainer(tView, parentTNode, renderer, lView, parentNativeNode, beforeNode) {
+  lView[HOST] = parentNativeNode;
+  lView[T_HOST] = parentTNode;
+  applyView(tView, lView, renderer, 1
+  /* Insert */
+  , parentNativeNode, beforeNode);
 }
 /**
  * Detach a `LView` from the DOM by detaching its nodes.
@@ -75558,12 +75943,19 @@ function destroyViewTree(rootView) {
       // Only clean up view when moving to the side or up, as destroy hooks
       // should be called in order from the bottom up.
       while (lViewOrLContainer && !lViewOrLContainer[NEXT] && lViewOrLContainer !== rootView) {
-        isLView(lViewOrLContainer) && cleanUpView(lViewOrLContainer[TVIEW], lViewOrLContainer);
-        lViewOrLContainer = getParentState(lViewOrLContainer, rootView);
+        if (isLView(lViewOrLContainer)) {
+          cleanUpView(lViewOrLContainer[TVIEW], lViewOrLContainer);
+        }
+
+        lViewOrLContainer = lViewOrLContainer[PARENT];
       }
 
       if (lViewOrLContainer === null) lViewOrLContainer = rootView;
-      isLView(lViewOrLContainer) && cleanUpView(lViewOrLContainer[TVIEW], lViewOrLContainer);
+
+      if (isLView(lViewOrLContainer)) {
+        cleanUpView(lViewOrLContainer[TVIEW], lViewOrLContainer);
+      }
+
       next = lViewOrLContainer && lViewOrLContainer[NEXT];
     }
 
@@ -75668,6 +76060,9 @@ function detachMovedView(declarationContainer, lView) {
   if (lView[FLAGS] & 1024
   /* RefreshTransplantedView */
   ) {
+      lView[FLAGS] &= ~1024
+      /* RefreshTransplantedView */
+      ;
       updateTransplantedViewCount(insertionLContainer, -1);
     }
 
@@ -75702,7 +76097,7 @@ function detachView(lContainer, removeIndex) {
     }
 
     var removedLView = removeFromArray(lContainer, CONTAINER_HEADER_OFFSET + removeIndex);
-    addRemoveViewFromContainer(viewToDetach[TVIEW], viewToDetach, false, null); // notify query that a view has been removed
+    removeViewFromContainer(viewToDetach[TVIEW], viewToDetach); // notify query that a view has been removed
 
     var lQueries = removedLView[QUERIES];
 
@@ -75745,34 +76140,6 @@ function destroyLView(tView, lView) {
   }
 }
 /**
- * Determines which LViewOrLContainer to jump to when traversing back up the
- * tree in destroyViewTree.
- *
- * Normally, the view's parent LView should be checked, but in the case of
- * embedded views, the container (which is the view node's parent, but not the
- * LView's parent) needs to be checked for a possible next property.
- *
- * @param lViewOrLContainer The LViewOrLContainer for which we need a parent state
- * @param rootView The rootView, so we don't propagate too far up the view tree
- * @returns The correct parent LViewOrLContainer
- */
-
-
-function getParentState(lViewOrLContainer, rootView) {
-  var tNode;
-
-  if (isLView(lViewOrLContainer) && (tNode = lViewOrLContainer[T_HOST]) && tNode.type === 2
-  /* View */
-  ) {
-      // if it's an embedded view, the state needs to go up to the container, in case the
-      // container has a next
-      return getLContainer(tNode, lViewOrLContainer);
-    } else {
-    // otherwise, use parent view for containers or component views
-    return lViewOrLContainer[PARENT] === rootView ? null : lViewOrLContainer[PARENT];
-  }
-}
-/**
  * Calls onDestroys hooks for all directives and pipes in a given view and then removes all
  * listeners. Listeners are removed as the last step so events delivered in the onDestroys hooks
  * can be propagated to @Output listeners.
@@ -75800,11 +76167,10 @@ function cleanUpView(tView, lView) {
     /* Destroyed */
     ;
     executeOnDestroys(tView, lView);
-    removeListeners(tView, lView);
-    var hostTNode = lView[T_HOST]; // For component views only, the local renderer is destroyed as clean up time.
+    removeListeners(tView, lView); // For component views only, the local renderer is destroyed at clean up time.
 
-    if (hostTNode && hostTNode.type === 3
-    /* Element */
+    if (lView[TVIEW].type === 1
+    /* Component */
     && isProceduralRenderer(lView[RENDERER])) {
       ngDevMode && ngDevMode.rendererDestroy++;
       lView[RENDERER].destroy();
@@ -75911,9 +76277,9 @@ function getRenderParent(tView, tNode, currentView) {
   // can't be used as a render parent.
   var parentTNode = tNode.parent;
 
-  while (parentTNode != null && (parentTNode.type === 4
+  while (parentTNode != null && (parentTNode.type === 3
   /* ElementContainer */
-  || parentTNode.type === 5
+  || parentTNode.type === 4
   /* IcuContainer */
   )) {
     tNode = parentTNode;
@@ -75922,30 +76288,12 @@ function getRenderParent(tView, tNode, currentView) {
   // or a component view.
 
 
-  if (parentTNode == null) {
-    var hostTNode = currentView[T_HOST];
-
-    if (hostTNode.type === 2
-    /* View */
-    ) {
-        // We are inserting a root element of an embedded view We might delay insertion of children
-        // for a given view if it is disconnected. This might happen for 2 main reasons:
-        // - view is not inserted into any container(view was created but not inserted yet)
-        // - view is inserted into a container but the container itself is not inserted into the DOM
-        // (container might be part of projection or child of a view that is not inserted yet).
-        // In other words we can insert children of a given view if this view was inserted into a
-        // container and the container itself has its render parent determined.
-        return getContainerRenderParent(hostTNode, currentView);
-      } else {
-      // We are inserting a root element of the component view into the component host element and
-      // it should always be eager.
-      ngDevMode && assertNodeOfPossibleTypes(hostTNode, [3
-      /* Element */
-      ]);
-      return currentView[HOST];
-    }
+  if (parentTNode === null) {
+    // We are inserting a root element of the component view into the component host element and
+    // it should always be eager.
+    return currentView[HOST];
   } else {
-    var isIcuCase = tNode && tNode.type === 5
+    var isIcuCase = tNode && tNode.type === 4
     /* IcuContainer */
     ; // If the parent of this node is an ICU container, then it is represented by comment node and we
     // need to use it as an anchor. If it is projected then it's direct parent node is the renderer.
@@ -75956,7 +76304,7 @@ function getRenderParent(tView, tNode, currentView) {
         return getNativeByTNode(tNode, currentView).parentNode;
       }
 
-    ngDevMode && assertNodeType(parentTNode, 3
+    ngDevMode && assertNodeType(parentTNode, 2
     /* Element */
     );
 
@@ -76050,16 +76398,9 @@ function nativeNextSibling(renderer, node) {
 
 
 function getNativeAnchorNode(parentTNode, lView) {
-  if (parentTNode.type === 2
-  /* View */
-  ) {
-      var lContainer = getLContainer(parentTNode, lView);
-      if (lContainer === null) return null;
-      var index = lContainer.indexOf(lView, CONTAINER_HEADER_OFFSET) - CONTAINER_HEADER_OFFSET;
-      return getBeforeNodeForView(index, lContainer);
-    } else if (parentTNode.type === 4
+  if (parentTNode.type === 3
   /* ElementContainer */
-  || parentTNode.type === 5
+  || parentTNode.type === 4
   /* IcuContainer */
   ) {
       return getNativeByTNode(parentTNode, lView);
@@ -76106,20 +76447,20 @@ function appendChild(tView, lView, childEl, childTNode) {
 
 function getFirstNativeNode(lView, tNode) {
   if (tNode !== null) {
-    ngDevMode && assertNodeOfPossibleTypes(tNode, [3
+    ngDevMode && assertNodeOfPossibleTypes(tNode, [2
     /* Element */
     , 0
     /* Container */
-    , 4
+    , 3
     /* ElementContainer */
-    , 5
+    , 4
     /* IcuContainer */
     , 1
     /* Projection */
     ]);
     var tNodeType = tNode.type;
 
-    if (tNodeType === 3
+    if (tNodeType === 2
     /* Element */
     ) {
         return getNativeByTNode(tNode, lView);
@@ -76127,9 +76468,9 @@ function getFirstNativeNode(lView, tNode) {
     /* Container */
     ) {
         return getBeforeNodeForView(-1, lView[tNode.index]);
-      } else if (tNodeType === 4
+      } else if (tNodeType === 3
     /* ElementContainer */
-    || tNodeType === 5
+    || tNodeType === 4
     /* IcuContainer */
     ) {
         var elIcuContainerChild = tNode.child;
@@ -76205,13 +76546,13 @@ function applyNodes(renderer, action, tNode, lView, renderParent, beforeNode, is
     ngDevMode && assertTNodeForLView(tNode, lView);
     ngDevMode && assertNodeOfPossibleTypes(tNode, [0
     /* Container */
-    , 3
+    , 2
     /* Element */
-    , 4
+    , 3
     /* ElementContainer */
     , 1
     /* Projection */
-    , 5
+    , 4
     /* IcuContainer */
     ]);
     var rawSlotValue = lView[tNode.index];
@@ -76233,9 +76574,9 @@ function applyNodes(renderer, action, tNode, lView, renderParent, beforeNode, is
     ) !== 64
     /* isDetached */
     ) {
-        if (tNodeType === 4
+        if (tNodeType === 3
         /* ElementContainer */
-        || tNodeType === 5
+        || tNodeType === 4
         /* IcuContainer */
         ) {
             applyNodes(renderer, action, tNode.child, lView, renderParent, beforeNode, false);
@@ -76245,7 +76586,7 @@ function applyNodes(renderer, action, tNode, lView, renderParent, beforeNode, is
         ) {
             applyProjectionRecursive(renderer, action, lView, tNode, renderParent, beforeNode);
           } else {
-          ngDevMode && assertNodeOfPossibleTypes(tNode, [3
+          ngDevMode && assertNodeOfPossibleTypes(tNode, [2
           /* Element */
           , 0
           /* Container */
@@ -76257,37 +76598,9 @@ function applyNodes(renderer, action, tNode, lView, renderParent, beforeNode, is
     tNode = isProjection ? tNode.projectionNext : tNode.next;
   }
 }
-/**
- * `applyView` performs operation on the view as specified in `action` (insert, detach, destroy)
- *
- * Inserting a view without projection or containers at top level is simple. Just iterate over the
- * root nodes of the View, and for each node perform the `action`.
- *
- * Things get more complicated with containers and projections. That is because coming across:
- * - Container: implies that we have to insert/remove/destroy the views of that container as well
- *              which in turn can have their own Containers at the View roots.
- * - Projection: implies that we have to insert/remove/destroy the nodes of the projection. The
- *               complication is that the nodes we are projecting can themselves have Containers
- *               or other Projections.
- *
- * As you can see this is a very recursive problem. Yes recursion is not most efficient but the
- * code is complicated enough that trying to implemented with recursion becomes unmaintainable.
- *
- * @param tView The `TView' which needs to be inserted, detached, destroyed
- * @param lView The LView which needs to be inserted, detached, destroyed.
- * @param renderer Renderer to use
- * @param action action to perform (insert, detach, destroy)
- * @param renderParent parent DOM element for insertion/removal.
- * @param beforeNode Before which node the insertions should happen.
- */
-
 
 function applyView(tView, lView, renderer, action, renderParent, beforeNode) {
-  ngDevMode && assertNodeType(tView.node, 2
-  /* View */
-  );
-  var viewRootTNode = tView.node.child;
-  applyNodes(renderer, action, viewRootTNode, lView, renderParent, beforeNode, false);
+  applyNodes(renderer, action, tView.firstChild, lView, renderParent, beforeNode, false);
 }
 /**
  * `applyProjection` performs operation on the projection.
@@ -76501,55 +76814,6 @@ function writeDirectClass(renderer, element, newValue) {
   }
 
   ngDevMode && ngDevMode.rendererSetClassName++;
-}
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-/**
- * If `startTNode.parent` exists and has an injector, returns TNode for that injector.
- * Otherwise, unwraps a parent injector location number to find the view offset from the current
- * injector, then walks up the declaration view tree until the TNode of the parent injector is
- * found.
- *
- * @param location The location of the parent injector, which contains the view offset
- * @param startView The LView instance from which to start walking up the view tree
- * @param startTNode The TNode instance of the starting element
- * @returns The TNode of the parent injector
- */
-
-
-function getParentInjectorTNode(location, startView, startTNode) {
-  // If there is an injector on the parent TNode, retrieve the TNode for that injector.
-  if (startTNode.parent && startTNode.parent.injectorIndex !== -1) {
-    // view offset is 0
-    var injectorIndex = startTNode.parent.injectorIndex;
-    var tNode = startTNode.parent; // If tNode.injectorIndex === tNode.parent.injectorIndex, then the index belongs to a parent
-    // injector.
-
-    while (tNode.parent != null && injectorIndex == tNode.parent.injectorIndex) {
-      tNode = tNode.parent;
-    }
-
-    return tNode;
-  }
-
-  var viewOffset = getParentInjectorViewOffset(location); // view offset is 1
-
-  var parentView = startView;
-  var parentTNode = startView[T_HOST]; // view offset is superior to 1
-
-  while (viewOffset > 1) {
-    parentView = parentView[DECLARATION_VIEW];
-    parentTNode = parentView[T_HOST];
-    viewOffset--;
-  }
-
-  return parentTNode;
 }
 /**
  * @license
@@ -76843,13 +77107,8 @@ var ViewRef = /*#__PURE__*/function () {
     key: "rootNodes",
     get: function get() {
       var lView = this._lView;
-
-      if (lView[HOST] == null) {
-        var hostTView = lView[T_HOST];
-        return collectNativeNodes(lView[TVIEW], lView, hostTView.child, []);
-      }
-
-      return [];
+      var tView = lView[TVIEW];
+      return collectNativeNodes(tView, lView, tView.firstChild, []);
     }
   }, {
     key: "context",
@@ -76873,9 +77132,9 @@ var ViewRef = /*#__PURE__*/function () {
 
 
 var RootViewRef = /*#__PURE__*/function (_ViewRef) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(RootViewRef, _ViewRef);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(RootViewRef, _ViewRef);
 
-  var _super6 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(RootViewRef);
+  var _super6 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(RootViewRef);
 
   function RootViewRef(_view) {
     var _this;
@@ -76911,15 +77170,15 @@ function collectNativeNodes(tView, lView, tNode, result) {
   var isProjection = arguments.length > 4 && arguments[4] !== undefined ? arguments[4] : false;
 
   while (tNode !== null) {
-    ngDevMode && assertNodeOfPossibleTypes(tNode, [3
+    ngDevMode && assertNodeOfPossibleTypes(tNode, [2
     /* Element */
     , 0
     /* Container */
     , 1
     /* Projection */
-    , 4
+    , 3
     /* ElementContainer */
-    , 5
+    , 4
     /* IcuContainer */
     ]);
     var lNode = lView[tNode.index];
@@ -76944,9 +77203,9 @@ function collectNativeNodes(tView, lView, tNode, result) {
 
     var tNodeType = tNode.type;
 
-    if (tNodeType === 4
+    if (tNodeType === 3
     /* ElementContainer */
-    || tNodeType === 5
+    || tNodeType === 4
     /* IcuContainer */
     ) {
         collectNativeNodes(tView, lView, tNode.child, result);
@@ -76989,7 +77248,7 @@ function collectNativeNodes(tView, lView, tNode, result) {
 
 
 function injectElementRef(ElementRefToken) {
-  return createElementRef(ElementRefToken, getPreviousOrParentTNode(), getLView());
+  return createElementRef(ElementRefToken, getCurrentTNode(), getLView());
 }
 
 var R3ElementRef;
@@ -77005,9 +77264,9 @@ var R3ElementRef;
 function createElementRef(ElementRefToken, tNode, view) {
   if (!R3ElementRef) {
     R3ElementRef = /*#__PURE__*/function (_ElementRefToken) {
-      Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(ElementRef, _ElementRefToken);
+      Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(ElementRef, _ElementRefToken);
 
-      var _super7 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(ElementRef);
+      var _super7 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(ElementRef);
 
       function ElementRef() {
         Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__["default"])(this, ElementRef);
@@ -77030,7 +77289,7 @@ var R3TemplateRef;
  */
 
 function injectTemplateRef(TemplateRefToken, ElementRefToken) {
-  return createTemplateRef(TemplateRefToken, ElementRefToken, getPreviousOrParentTNode(), getLView());
+  return createTemplateRef(TemplateRefToken, ElementRefToken, getCurrentTNode(), getLView());
 }
 /**
  * Creates a TemplateRef and stores it on the injector.
@@ -77046,9 +77305,9 @@ function injectTemplateRef(TemplateRefToken, ElementRefToken) {
 function createTemplateRef(TemplateRefToken, ElementRefToken, hostTNode, hostView) {
   if (!R3TemplateRef) {
     R3TemplateRef = /*#__PURE__*/function (_TemplateRefToken) {
-      Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(TemplateRef, _TemplateRefToken);
+      Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(TemplateRef, _TemplateRefToken);
 
-      var _super8 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(TemplateRef);
+      var _super8 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(TemplateRef);
 
       function TemplateRef(_declarationView, _declarationTContainer, elementRef) {
         var _this2;
@@ -77068,7 +77327,7 @@ function createTemplateRef(TemplateRefToken, ElementRefToken, hostTNode, hostVie
           var embeddedTView = this._declarationTContainer.tViews;
           var embeddedLView = createLView(this._declarationView, embeddedTView, context, 16
           /* CheckAlways */
-          , null, embeddedTView.node);
+          , null, embeddedTView.declTNode, null, null, null, null);
           var declarationLContainer = this._declarationView[this._declarationTContainer.index];
           ngDevMode && assertLContainer(declarationLContainer);
           embeddedLView[DECLARATION_LCONTAINER] = declarationLContainer;
@@ -77106,7 +77365,7 @@ var R3ViewContainerRef;
  */
 
 function injectViewContainerRef(ViewContainerRefToken, ElementRefToken) {
-  var previousTNode = getPreviousOrParentTNode();
+  var previousTNode = getCurrentTNode();
   return createContainerRef(ViewContainerRefToken, ElementRefToken, previousTNode, getLView());
 }
 /**
@@ -77123,9 +77382,9 @@ function injectViewContainerRef(ViewContainerRefToken, ElementRefToken) {
 function createContainerRef(ViewContainerRefToken, ElementRefToken, hostTNode, hostView) {
   if (!R3ViewContainerRef) {
     R3ViewContainerRef = /*#__PURE__*/function (_ViewContainerRefToke) {
-      Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(ViewContainerRef, _ViewContainerRefToke);
+      Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(ViewContainerRef, _ViewContainerRefToke);
 
-      var _super9 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(ViewContainerRef);
+      var _super9 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(ViewContainerRef);
 
       function ViewContainerRef(_lContainer, _hostTNode, _hostView) {
         var _this3;
@@ -77207,15 +77466,24 @@ function createContainerRef(ViewContainerRefToken, ElementRefToken, hostTNode, h
               var prevVCRef = new R3ViewContainerRef(prevLContainer, prevLContainer[T_HOST], prevLContainer[PARENT]);
               prevVCRef.detach(prevVCRef.indexOf(viewRef));
             }
-          }
+          } // Logical operation of adding `LView` to `LContainer`
+
 
           var adjustedIdx = this._adjustIndex(index);
 
-          insertView(tView, lView, this._lContainer, adjustedIdx);
-          var beforeNode = getBeforeNodeForView(adjustedIdx, this._lContainer);
-          addRemoveViewFromContainer(tView, lView, true, beforeNode);
+          var lContainer = this._lContainer;
+          insertView(tView, lView, lContainer, adjustedIdx); // Physical operation of adding the DOM nodes.
+
+          var beforeNode = getBeforeNodeForView(adjustedIdx, lContainer);
+          var renderer = lView[RENDERER];
+          var renderParent = nativeParentNode(renderer, lContainer[NATIVE]);
+
+          if (renderParent !== null) {
+            addViewToContainer(tView, lContainer[T_HOST], renderer, lView, renderParent, beforeNode);
+          }
+
           viewRef.attachToViewContainerRef(this);
-          addToArray(this._lContainer[VIEW_REFS], adjustedIdx, viewRef);
+          addToArray(lContainer[VIEW_REFS], adjustedIdx, viewRef);
           return viewRef;
         }
       }, {
@@ -77304,9 +77572,18 @@ function createContainerRef(ViewContainerRefToken, ElementRefToken, hostTNode, h
         key: "parentInjector",
         get: function get() {
           var parentLocation = getParentInjectorLocation(this._hostTNode, this._hostView);
-          var parentView = getParentInjectorView(parentLocation, this._hostView);
-          var parentTNode = getParentInjectorTNode(parentLocation, this._hostView, this._hostTNode);
-          return !hasParentInjector(parentLocation) || parentTNode == null ? new NodeInjector(null, this._hostView) : new NodeInjector(parentTNode, parentView);
+
+          if (hasParentInjector(parentLocation)) {
+            var parentView = getParentInjectorView(parentLocation, this._hostView);
+            var injectorIndex = getParentInjectorIndex(parentLocation);
+            ngDevMode && assertNodeInjector(parentView, injectorIndex);
+            var parentTNode = parentView[TVIEW].data[injectorIndex + 8
+            /* TNODE */
+            ];
+            return new NodeInjector(parentTNode, parentView);
+          } else {
+            return new NodeInjector(null, this._hostView);
+          }
         }
       }, {
         key: "length",
@@ -77321,9 +77598,9 @@ function createContainerRef(ViewContainerRefToken, ElementRefToken, hostTNode, h
 
   ngDevMode && assertNodeOfPossibleTypes(hostTNode, [0
   /* Container */
-  , 3
+  , 2
   /* Element */
-  , 4
+  , 3
   /* ElementContainer */
   ]);
   var lContainer;
@@ -77338,7 +77615,7 @@ function createContainerRef(ViewContainerRefToken, ElementRefToken, hostTNode, h
     // The comment node in question is already part of the DOM structure so we don't need to append
     // it again.
 
-    if (hostTNode.type === 4
+    if (hostTNode.type === 3
     /* ElementContainer */
     ) {
         commentNode = unwrapRNode(slotValue);
@@ -77371,7 +77648,7 @@ function createContainerRef(ViewContainerRefToken, ElementRefToken, hostTNode, h
 
 function injectChangeDetectorRef() {
   var isPipe = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
-  return createViewRef(getPreviousOrParentTNode(), getLView(), isPipe);
+  return createViewRef(getCurrentTNode(), getLView(), isPipe);
 }
 /**
  * Creates a ViewRef and stores it on the injector as ChangeDetectorRef (public alias).
@@ -77394,13 +77671,13 @@ function createViewRef(tNode, lView, isPipe) {
     var componentView = getComponentLViewByIndex(tNode.index, lView); // look down
 
     return new ViewRef(componentView, componentView);
-  } else if (tNode.type === 3
+  } else if (tNode.type === 2
   /* Element */
   || tNode.type === 0
   /* Container */
-  || tNode.type === 4
+  || tNode.type === 3
   /* ElementContainer */
-  || tNode.type === 5
+  || tNode.type === 4
   /* IcuContainer */
   ) {
       // The LView represents the location where the injection is requested from.
@@ -77431,7 +77708,7 @@ function injectRenderer2() {
   // We need the Renderer to be based on the component that it's being injected into, however since
   // DI happens before we've entered its view, `getLView` will return the parent view instead.
   var lView = getLView();
-  var tNode = getPreviousOrParentTNode();
+  var tNode = getCurrentTNode();
   var nodeAtIndex = getComponentLViewByIndex(tNode.index, lView);
   return getOrCreateRenderer2(isLView(nodeAtIndex) ? nodeAtIndex : lView);
 }
@@ -78510,9 +78787,8 @@ var R3Injector = /*#__PURE__*/function () {
 
       if (ngDevMode && parents.indexOf(defType) !== -1) {
         var defName = stringify(defType);
-        throw new Error("Circular dependency in DI detected for type ".concat(defName, ". Dependency path: ").concat(parents.map(function (defType) {
-          return stringify(defType);
-        }).join(' > '), " > ").concat(defName, "."));
+        var path = parents.map(stringify);
+        throwCyclicDependencyError(defName, path);
       } // Check for multiple imports of the same module
 
 
@@ -78608,7 +78884,7 @@ var R3Injector = /*#__PURE__*/function () {
 
         if (multiRecord) {
           // It has. Throw a nice error if
-          if (multiRecord.multi === undefined) {
+          if (ngDevMode && multiRecord.multi === undefined) {
             throwMixedMultiProviderError();
           }
         } else {
@@ -78626,7 +78902,7 @@ var R3Injector = /*#__PURE__*/function () {
       } else {
         var existing = this.records.get(token);
 
-        if (existing && existing.multi !== undefined) {
+        if (ngDevMode && existing && existing.multi !== undefined) {
           throwMixedMultiProviderError();
         }
       }
@@ -78636,7 +78912,7 @@ var R3Injector = /*#__PURE__*/function () {
   }, {
     key: "hydrate",
     value: function hydrate(token, record) {
-      if (record.value === CIRCULAR) {
+      if (ngDevMode && record.value === CIRCULAR) {
         throwCyclicDependencyError(stringify(token));
       } else if (record.value === NOT_YET) {
         record.value = CIRCULAR;
@@ -78766,7 +79042,7 @@ function providerToFactory(provider, ngModuleType, providers) {
     } else {
       var classRef = resolveForwardRef(provider && (provider.useClass || provider.provide));
 
-      if (!classRef) {
+      if (ngDevMode && !classRef) {
         throwInvalidProviderError(ngModuleType, providers, provider);
       }
 
@@ -80668,6 +80944,1066 @@ function computeStaticStyling(tNode, attrs, writeToHost) {
  * found in the LICENSE file at https://angular.io/license
  */
 
+/**
+ * Synchronously perform change detection on a component (and possibly its sub-components).
+ *
+ * This function triggers change detection in a synchronous way on a component.
+ *
+ * @param component The component which the change detection should be performed on.
+ */
+
+
+function detectChanges(component) {
+  var view = getComponentViewByInstance(component);
+  detectChangesInternal(view[TVIEW], view, component);
+}
+/**
+ * Marks the component as dirty (needing change detection). Marking a component dirty will
+ * schedule a change detection on it at some point in the future.
+ *
+ * Marking an already dirty component as dirty won't do anything. Only one outstanding change
+ * detection can be scheduled per component tree.
+ *
+ * @param component Component to mark as dirty.
+ */
+
+
+function markDirty(component) {
+  ngDevMode && assertDefined(component, 'component');
+  var rootView = markViewDirty(getComponentViewByInstance(component));
+  ngDevMode && assertDefined(rootView[CONTEXT], 'rootContext should be defined');
+  scheduleTick(rootView[CONTEXT], 1
+  /* DetectChanges */
+  );
+}
+/**
+ * Used to perform change detection on the whole application.
+ *
+ * This is equivalent to `detectChanges`, but invoked on root component. Additionally, `tick`
+ * executes lifecycle hooks and conditionally checks components based on their
+ * `ChangeDetectionStrategy` and dirtiness.
+ *
+ * The preferred way to trigger change detection is to call `markDirty`. `markDirty` internally
+ * schedules `tick` using a scheduler in order to coalesce multiple `markDirty` calls into a
+ * single change detection run. By default, the scheduler is `requestAnimationFrame`, but can
+ * be changed when calling `renderComponent` and providing the `scheduler` option.
+ */
+
+
+function tick(component) {
+  var rootView = getRootView(component);
+  var rootContext = rootView[CONTEXT];
+  tickRootContext(rootContext);
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
+/**
+ * Retrieves the component instance associated with a given DOM element.
+ *
+ * @usageNotes
+ * Given the following DOM structure:
+ * ```html
+ * <my-app>
+ *   <div>
+ *     <child-comp></child-comp>
+ *   </div>
+ * </my-app>
+ * ```
+ * Calling `getComponent` on `<child-comp>` will return the instance of `ChildComponent`
+ * associated with this DOM element.
+ *
+ * Calling the function on `<my-app>` will return the `MyApp` instance.
+ *
+ *
+ * @param element DOM element from which the component should be retrieved.
+ * @returns Component instance associated with the element or `null` if there
+ *    is no component associated with it.
+ *
+ * @publicApi
+ * @globalApi ng
+ */
+
+
+function getComponent(element) {
+  assertDomElement(element);
+  var context = loadLContext(element, false);
+  if (context === null) return null;
+
+  if (context.component === undefined) {
+    context.component = getComponentAtNodeIndex(context.nodeIndex, context.lView);
+  }
+
+  return context.component;
+}
+/**
+ * If inside an embedded view (e.g. `*ngIf` or `*ngFor`), retrieves the context of the embedded
+ * view that the element is part of. Otherwise retrieves the instance of the component whose view
+ * owns the element (in this case, the result is the same as calling `getOwningComponent`).
+ *
+ * @param element Element for which to get the surrounding component instance.
+ * @returns Instance of the component that is around the element or null if the element isn't
+ *    inside any component.
+ *
+ * @publicApi
+ * @globalApi ng
+ */
+
+
+function getContext(element) {
+  assertDomElement(element);
+  var context = loadLContext(element, false);
+  return context === null ? null : context.lView[CONTEXT];
+}
+/**
+ * Retrieves the component instance whose view contains the DOM element.
+ *
+ * For example, if `<child-comp>` is used in the template of `<app-comp>`
+ * (i.e. a `ViewChild` of `<app-comp>`), calling `getOwningComponent` on `<child-comp>`
+ * would return `<app-comp>`.
+ *
+ * @param elementOrDir DOM element, component or directive instance
+ *    for which to retrieve the root components.
+ * @returns Component instance whose view owns the DOM element or null if the element is not
+ *    part of a component view.
+ *
+ * @publicApi
+ * @globalApi ng
+ */
+
+
+function getOwningComponent(elementOrDir) {
+  var context = loadLContext(elementOrDir, false);
+  if (context === null) return null;
+  var lView = context.lView;
+  var parent;
+  ngDevMode && assertLView(lView);
+
+  while (lView[TVIEW].type === 2
+  /* Embedded */
+  && (parent = getLViewParent(lView))) {
+    lView = parent;
+  }
+
+  return lView[FLAGS] & 512
+  /* IsRoot */
+  ? null : lView[CONTEXT];
+}
+/**
+ * Retrieves all root components associated with a DOM element, directive or component instance.
+ * Root components are those which have been bootstrapped by Angular.
+ *
+ * @param elementOrDir DOM element, component or directive instance
+ *    for which to retrieve the root components.
+ * @returns Root components associated with the target object.
+ *
+ * @publicApi
+ * @globalApi ng
+ */
+
+
+function getRootComponents(elementOrDir) {
+  return Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_4__["default"])(getRootContext(elementOrDir).components);
+}
+/**
+ * Retrieves an `Injector` associated with an element, component or directive instance.
+ *
+ * @param elementOrDir DOM element, component or directive instance for which to
+ *    retrieve the injector.
+ * @returns Injector associated with the element, component or directive instance.
+ *
+ * @publicApi
+ * @globalApi ng
+ */
+
+
+function getInjector(elementOrDir) {
+  var context = loadLContext(elementOrDir, false);
+  if (context === null) return Injector.NULL;
+  var tNode = context.lView[TVIEW].data[context.nodeIndex];
+  return new NodeInjector(tNode, context.lView);
+}
+/**
+ * Retrieve a set of injection tokens at a given DOM node.
+ *
+ * @param element Element for which the injection tokens should be retrieved.
+ */
+
+
+function getInjectionTokens(element) {
+  var context = loadLContext(element, false);
+  if (context === null) return [];
+  var lView = context.lView;
+  var tView = lView[TVIEW];
+  var tNode = tView.data[context.nodeIndex];
+  var providerTokens = [];
+  var startIndex = tNode.providerIndexes & 1048575
+  /* ProvidersStartIndexMask */
+  ;
+  var endIndex = tNode.directiveEnd;
+
+  for (var i = startIndex; i < endIndex; i++) {
+    var value = tView.data[i];
+
+    if (isDirectiveDefHack(value)) {
+      // The fact that we sometimes store Type and sometimes DirectiveDef in this location is a
+      // design flaw.  We should always store same type so that we can be monomorphic. The issue
+      // is that for Components/Directives we store the def instead the type. The correct behavior
+      // is that we should always be storing injectable type in this location.
+      value = value.type;
+    }
+
+    providerTokens.push(value);
+  }
+
+  return providerTokens;
+}
+/**
+ * Retrieves directive instances associated with a given DOM element. Does not include
+ * component instances.
+ *
+ * @usageNotes
+ * Given the following DOM structure:
+ * ```
+ * <my-app>
+ *   <button my-button></button>
+ *   <my-comp></my-comp>
+ * </my-app>
+ * ```
+ * Calling `getDirectives` on `<button>` will return an array with an instance of the `MyButton`
+ * directive that is associated with the DOM element.
+ *
+ * Calling `getDirectives` on `<my-comp>` will return an empty array.
+ *
+ * @param element DOM element for which to get the directives.
+ * @returns Array of directives associated with the element.
+ *
+ * @publicApi
+ * @globalApi ng
+ */
+
+
+function getDirectives(element) {
+  var context = loadLContext(element);
+
+  if (context.directives === undefined) {
+    context.directives = getDirectivesAtNodeIndex(context.nodeIndex, context.lView, false);
+  } // The `directives` in this case are a named array called `LComponentView`. Clone the
+  // result so we don't expose an internal data structure in the user's console.
+
+
+  return context.directives === null ? [] : Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_4__["default"])(context.directives);
+}
+
+function loadLContext(target) {
+  var throwOnNotFound = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
+  var context = getLContext(target);
+
+  if (!context && throwOnNotFound) {
+    throw new Error(ngDevMode ? "Unable to find context associated with ".concat(stringifyForError(target)) : 'Invalid ng target');
+  }
+
+  return context;
+}
+/**
+ * Retrieve map of local references.
+ *
+ * The references are retrieved as a map of local reference name to element or directive instance.
+ *
+ * @param target DOM element, component or directive instance for which to retrieve
+ *    the local references.
+ */
+
+
+function getLocalRefs(target) {
+  var context = loadLContext(target, false);
+  if (context === null) return {};
+
+  if (context.localRefs === undefined) {
+    context.localRefs = discoverLocalRefs(context.lView, context.nodeIndex);
+  }
+
+  return context.localRefs || {};
+}
+/**
+ * Retrieves the host element of a component or directive instance.
+ * The host element is the DOM element that matched the selector of the directive.
+ *
+ * @param componentOrDirective Component or directive instance for which the host
+ *     element should be retrieved.
+ * @returns Host element of the target.
+ *
+ * @publicApi
+ * @globalApi ng
+ */
+
+
+function getHostElement(componentOrDirective) {
+  return getLContext(componentOrDirective).native;
+}
+/**
+ * Retrieves the rendered text for a given component.
+ *
+ * This function retrieves the host element of a component and
+ * and then returns the `textContent` for that element. This implies
+ * that the text returned will include re-projected content of
+ * the component as well.
+ *
+ * @param component The component to return the content text for.
+ */
+
+
+function getRenderedText(component) {
+  var hostElement = getHostElement(component);
+  return hostElement.textContent || '';
+}
+
+function loadLContextFromNode(node) {
+  if (!(node instanceof Node)) throw new Error('Expecting instance of DOM Element');
+  return loadLContext(node);
+}
+/**
+ * Retrieves a list of event listeners associated with a DOM element. The list does include host
+ * listeners, but it does not include event listeners defined outside of the Angular context
+ * (e.g. through `addEventListener`).
+ *
+ * @usageNotes
+ * Given the following DOM structure:
+ * ```
+ * <my-app>
+ *   <div (click)="doSomething()"></div>
+ * </my-app>
+ *
+ * ```
+ * Calling `getListeners` on `<div>` will return an object that looks as follows:
+ * ```
+ * {
+ *   name: 'click',
+ *   element: <div>,
+ *   callback: () => doSomething(),
+ *   useCapture: false
+ * }
+ * ```
+ *
+ * @param element Element for which the DOM listeners should be retrieved.
+ * @returns Array of event listeners on the DOM element.
+ *
+ * @publicApi
+ * @globalApi ng
+ */
+
+
+function getListeners(element) {
+  assertDomElement(element);
+  var lContext = loadLContext(element, false);
+  if (lContext === null) return [];
+  var lView = lContext.lView;
+  var tView = lView[TVIEW];
+  var lCleanup = lView[CLEANUP];
+  var tCleanup = tView.cleanup;
+  var listeners = [];
+
+  if (tCleanup && lCleanup) {
+    for (var i = 0; i < tCleanup.length;) {
+      var firstParam = tCleanup[i++];
+      var secondParam = tCleanup[i++];
+
+      if (typeof firstParam === 'string') {
+        var name = firstParam;
+        var listenerElement = unwrapRNode(lView[secondParam]);
+        var callback = lCleanup[tCleanup[i++]];
+        var useCaptureOrIndx = tCleanup[i++]; // if useCaptureOrIndx is boolean then report it as is.
+        // if useCaptureOrIndx is positive number then it in unsubscribe method
+        // if useCaptureOrIndx is negative number then it is a Subscription
+
+        var type = typeof useCaptureOrIndx === 'boolean' || useCaptureOrIndx >= 0 ? 'dom' : 'output';
+        var useCapture = typeof useCaptureOrIndx === 'boolean' ? useCaptureOrIndx : false;
+
+        if (element == listenerElement) {
+          listeners.push({
+            element: element,
+            name: name,
+            callback: callback,
+            useCapture: useCapture,
+            type: type
+          });
+        }
+      }
+    }
+  }
+
+  listeners.sort(sortListeners);
+  return listeners;
+}
+
+function sortListeners(a, b) {
+  if (a.name == b.name) return 0;
+  return a.name < b.name ? -1 : 1;
+}
+/**
+ * This function should not exist because it is megamorphic and only mostly correct.
+ *
+ * See call site for more info.
+ */
+
+
+function isDirectiveDefHack(obj) {
+  return obj.type !== undefined && obj.template !== undefined && obj.declaredInputs !== undefined;
+}
+/**
+ * Returns the attached `DebugNode` instance for an element in the DOM.
+ *
+ * @param element DOM element which is owned by an existing component's view.
+ */
+
+
+function getDebugNode(element) {
+  var debugNode = null;
+  var lContext = loadLContextFromNode(element);
+  var lView = lContext.lView;
+  var nodeIndex = lContext.nodeIndex;
+
+  if (nodeIndex !== -1) {
+    var valueInLView = lView[nodeIndex]; // this means that value in the lView is a component with its own
+    // data. In this situation the TNode is not accessed at the same spot.
+
+    var tNode = isLView(valueInLView) ? valueInLView[T_HOST] : getTNode(lView[TVIEW], nodeIndex - HEADER_OFFSET);
+    ngDevMode && assertEqual(tNode.index, nodeIndex, 'Expecting that TNode at index is same as index');
+    debugNode = buildDebugNode(tNode, lView);
+  }
+
+  return debugNode;
+}
+/**
+ * Retrieve the component `LView` from component/element.
+ *
+ * NOTE: `LView` is a private and should not be leaked outside.
+ *       Don't export this method to `ng.*` on window.
+ *
+ * @param target DOM element or component instance for which to retrieve the LView.
+ */
+
+
+function getComponentLView(target) {
+  var lContext = loadLContext(target);
+  var nodeIndx = lContext.nodeIndex;
+  var lView = lContext.lView;
+  var componentLView = lView[nodeIndx];
+  ngDevMode && assertLView(componentLView);
+  return componentLView;
+}
+/** Asserts that a value is a DOM Element. */
+
+
+function assertDomElement(value) {
+  if (typeof Element !== 'undefined' && !(value instanceof Element)) {
+    throw new Error('Expecting instance of DOM Element');
+  }
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
+/**
+ * Marks a component for check (in case of OnPush components) and synchronously
+ * performs change detection on the application this component belongs to.
+ *
+ * @param component Component to {@link ChangeDetectorRef#markForCheck mark for check}.
+ *
+ * @publicApi
+ * @globalApi ng
+ */
+
+
+function applyChanges(component) {
+  markDirty(component);
+  getRootComponents(component).forEach(function (rootComponent) {
+    return detectChanges(rootComponent);
+  });
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
+/**
+ * This file introduces series of globally accessible debug tools
+ * to allow for the Angular debugging story to function.
+ *
+ * To see this in action run the following command:
+ *
+ *   bazel run --config=ivy
+ *   //packages/core/test/bundling/todo:devserver
+ *
+ *  Then load `localhost:5432` and start using the console tools.
+ */
+
+/**
+ * This value reflects the property on the window where the dev
+ * tools are patched (window.ng).
+ * */
+
+
+var GLOBAL_PUBLISH_EXPANDO_KEY = 'ng';
+var _published = false;
+/**
+ * Publishes a collection of default debug tools onto`window.ng`.
+ *
+ * These functions are available globally when Angular is in development
+ * mode and are automatically stripped away from prod mode is on.
+ */
+
+function publishDefaultGlobalUtils() {
+  if (!_published) {
+    _published = true;
+    publishGlobalUtil('getComponent', getComponent);
+    publishGlobalUtil('getContext', getContext);
+    publishGlobalUtil('getListeners', getListeners);
+    publishGlobalUtil('getOwningComponent', getOwningComponent);
+    publishGlobalUtil('getHostElement', getHostElement);
+    publishGlobalUtil('getInjector', getInjector);
+    publishGlobalUtil('getRootComponents', getRootComponents);
+    publishGlobalUtil('getDirectives', getDirectives);
+    publishGlobalUtil('applyChanges', applyChanges);
+  }
+}
+/**
+ * Publishes the given function to `window.ng` so that it can be
+ * used from the browser console when an application is not in production.
+ */
+
+
+function publishGlobalUtil(name, fn) {
+  if (typeof COMPILED === 'undefined' || !COMPILED) {
+    // Note: we can't export `ng` when using closure enhanced optimization as:
+    // - closure declares globals itself for minified names, which sometimes clobber our `ng` global
+    // - we can't declare a closure extern as the namespace `ng` is already used within Google
+    //   for typings for AngularJS (via `goog.provide('ng....')`).
+    var w = _global;
+    ngDevMode && assertDefined(fn, 'function not defined');
+
+    if (w) {
+      var container = w[GLOBAL_PUBLISH_EXPANDO_KEY];
+
+      if (!container) {
+        container = w[GLOBAL_PUBLISH_EXPANDO_KEY] = {};
+      }
+
+      container[name] = fn;
+    }
+  }
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
+
+var ɵ0$b = function ɵ0$b(token, notFoundValue) {
+  throwProviderNotFoundError(token, 'NullInjector');
+}; // TODO: A hack to not pull in the NullInjector from @angular/core.
+
+
+var NULL_INJECTOR$1 = {
+  get: ɵ0$b
+};
+/**
+ * Bootstraps a Component into an existing host element and returns an instance
+ * of the component.
+ *
+ * Use this function to bootstrap a component into the DOM tree. Each invocation
+ * of this function will create a separate tree of components, injectors and
+ * change detection cycles and lifetimes. To dynamically insert a new component
+ * into an existing tree such that it shares the same injection, change detection
+ * and object lifetime, use {@link ViewContainer#createComponent}.
+ *
+ * @param componentType Component to bootstrap
+ * @param options Optional parameters which control bootstrapping
+ */
+
+function renderComponent$1(componentType
+/* Type as workaround for: Microsoft/TypeScript/issues/4881 */
+) {
+  var opts = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+  ngDevMode && publishDefaultGlobalUtils();
+  ngDevMode && assertComponentType(componentType);
+  var rendererFactory = opts.rendererFactory || domRendererFactory3;
+  var sanitizer = opts.sanitizer || null;
+  var componentDef = getComponentDef(componentType);
+  if (componentDef.type != componentType) componentDef.type = componentType; // The first index of the first selector is the tag name.
+
+  var componentTag = componentDef.selectors[0][0];
+  var hostRenderer = rendererFactory.createRenderer(null, null);
+  var hostRNode = locateHostElement(hostRenderer, opts.host || componentTag, componentDef.encapsulation);
+  var rootFlags = componentDef.onPush ? 64
+  /* Dirty */
+  | 512
+  /* IsRoot */
+  : 16
+  /* CheckAlways */
+  | 512
+  /* IsRoot */
+  ;
+  var rootContext = createRootContext(opts.scheduler, opts.playerHandler);
+  var renderer = rendererFactory.createRenderer(hostRNode, componentDef);
+  var rootTView = createTView(0
+  /* Root */
+  , null, null, 1, 0, null, null, null, null, null);
+  var rootView = createLView(null, rootTView, rootContext, rootFlags, null, null, rendererFactory, renderer, null, opts.injector || null);
+  enterView(rootView);
+  var component;
+
+  try {
+    if (rendererFactory.begin) rendererFactory.begin();
+    var componentView = createRootComponentView(hostRNode, componentDef, rootView, rendererFactory, renderer, sanitizer);
+    component = createRootComponent(componentView, componentDef, rootView, rootContext, opts.hostFeatures || null); // create mode pass
+
+    renderView(rootTView, rootView, null); // update mode pass
+
+    refreshView(rootTView, rootView, null, null);
+  } finally {
+    leaveView();
+    if (rendererFactory.end) rendererFactory.end();
+  }
+
+  return component;
+}
+/**
+ * Creates the root component view and the root component node.
+ *
+ * @param rNode Render host element.
+ * @param def ComponentDef
+ * @param rootView The parent view where the host node is stored
+ * @param hostRenderer The current renderer
+ * @param sanitizer The sanitizer, if provided
+ *
+ * @returns Component view created
+ */
+
+
+function createRootComponentView(rNode, def, rootView, rendererFactory, hostRenderer, sanitizer) {
+  var tView = rootView[TVIEW];
+  ngDevMode && assertIndexInRange(rootView, 0 + HEADER_OFFSET);
+  rootView[0 + HEADER_OFFSET] = rNode;
+  var tNode = getOrCreateTNode(tView, 0, 2
+  /* Element */
+  , null, null);
+  var mergedAttrs = tNode.mergedAttrs = def.hostAttrs;
+
+  if (mergedAttrs !== null) {
+    computeStaticStyling(tNode, mergedAttrs, true);
+
+    if (rNode !== null) {
+      setUpAttributes(hostRenderer, rNode, mergedAttrs);
+
+      if (tNode.classes !== null) {
+        writeDirectClass(hostRenderer, rNode, tNode.classes);
+      }
+
+      if (tNode.styles !== null) {
+        writeDirectStyle(hostRenderer, rNode, tNode.styles);
+      }
+    }
+  }
+
+  var viewRenderer = rendererFactory.createRenderer(rNode, def);
+  var componentView = createLView(rootView, getOrCreateTComponentView(def), null, def.onPush ? 64
+  /* Dirty */
+  : 16
+  /* CheckAlways */
+  , rootView[HEADER_OFFSET], tNode, rendererFactory, viewRenderer, sanitizer || null, null);
+
+  if (tView.firstCreatePass) {
+    diPublicInInjector(getOrCreateNodeInjectorForNode(tNode, rootView), tView, def.type);
+    markAsComponentHost(tView, tNode);
+    initTNodeFlags(tNode, rootView.length, 1);
+  }
+
+  addToViewTree(rootView, componentView); // Store component view at node index, with node as the HOST
+
+  return rootView[HEADER_OFFSET] = componentView;
+}
+/**
+ * Creates a root component and sets it up with features and host bindings. Shared by
+ * renderComponent() and ViewContainerRef.createComponent().
+ */
+
+
+function createRootComponent(componentView, componentDef, rootLView, rootContext, hostFeatures) {
+  var tView = rootLView[TVIEW]; // Create directive instance with factory() and store at next index in viewData
+
+  var component = instantiateRootComponent(tView, rootLView, componentDef);
+  rootContext.components.push(component);
+  componentView[CONTEXT] = component;
+  hostFeatures && hostFeatures.forEach(function (feature) {
+    return feature(component, componentDef);
+  }); // We want to generate an empty QueryList for root content queries for backwards
+  // compatibility with ViewEngine.
+
+  if (componentDef.contentQueries) {
+    componentDef.contentQueries(1
+    /* Create */
+    , component, rootLView.length - 1);
+  }
+
+  var rootTNode = getCurrentTNode();
+  ngDevMode && assertDefined(rootTNode, 'tNode should have been already created');
+
+  if (tView.firstCreatePass && (componentDef.hostBindings !== null || componentDef.hostAttrs !== null)) {
+    var elementIndex = rootTNode.index - HEADER_OFFSET;
+    setSelectedIndex(elementIndex);
+    var rootTView = rootLView[TVIEW];
+    addHostBindingsToExpandoInstructions(rootTView, componentDef);
+    growHostVarsSpace(rootTView, rootLView, componentDef.hostVars);
+    invokeHostBindingsInCreationMode(componentDef, component);
+  }
+
+  return component;
+}
+
+function createRootContext(scheduler, playerHandler) {
+  return {
+    components: [],
+    scheduler: scheduler || defaultScheduler,
+    clean: CLEAN_PROMISE,
+    playerHandler: playerHandler || null,
+    flags: 0
+    /* Empty */
+
+  };
+}
+/**
+ * Used to enable lifecycle hooks on the root component.
+ *
+ * Include this feature when calling `renderComponent` if the root component
+ * you are rendering has lifecycle hooks defined. Otherwise, the hooks won't
+ * be called properly.
+ *
+ * Example:
+ *
+ * ```
+ * renderComponent(AppComponent, {hostFeatures: [LifecycleHooksFeature]});
+ * ```
+ */
+
+
+function LifecycleHooksFeature(component, def) {
+  var rootTView = readPatchedLView(component)[TVIEW];
+  var dirIndex = rootTView.data.length - 1; // TODO(misko): replace `as TNode` with createTNode call. (needs refactoring to lose dep on
+  // LNode).
+
+  registerPostOrderHooks(rootTView, {
+    directiveStart: dirIndex,
+    directiveEnd: dirIndex + 1
+  });
+}
+/**
+ * Wait on component until it is rendered.
+ *
+ * This function returns a `Promise` which is resolved when the component's
+ * change detection is executed. This is determined by finding the scheduler
+ * associated with the `component`'s render tree and waiting until the scheduler
+ * flushes. If nothing is scheduled, the function returns a resolved promise.
+ *
+ * Example:
+ * ```
+ * await whenRendered(myComponent);
+ * ```
+ *
+ * @param component Component to wait upon
+ * @returns Promise which resolves when the component is rendered.
+ */
+
+
+function whenRendered(component) {
+  return getRootContext(component).clean;
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
+
+function getSuperType(type) {
+  return Object.getPrototypeOf(type.prototype).constructor;
+}
+/**
+ * Merges the definition from a super class to a sub class.
+ * @param definition The definition that is a SubClass of another directive of component
+ *
+ * @codeGenApi
+ */
+
+
+function ɵɵInheritDefinitionFeature(definition) {
+  var superType = getSuperType(definition.type);
+  var shouldInheritFields = true;
+  var inheritanceChain = [definition];
+
+  while (superType) {
+    var superDef = undefined;
+
+    if (isComponentDef(definition)) {
+      // Don't use getComponentDef/getDirectiveDef. This logic relies on inheritance.
+      superDef = superType.ɵcmp || superType.ɵdir;
+    } else {
+      if (superType.ɵcmp) {
+        throw new Error('Directives cannot inherit Components');
+      } // Don't use getComponentDef/getDirectiveDef. This logic relies on inheritance.
+
+
+      superDef = superType.ɵdir;
+    }
+
+    if (superDef) {
+      if (shouldInheritFields) {
+        inheritanceChain.push(superDef); // Some fields in the definition may be empty, if there were no values to put in them that
+        // would've justified object creation. Unwrap them if necessary.
+
+        var writeableDef = definition;
+        writeableDef.inputs = maybeUnwrapEmpty(definition.inputs);
+        writeableDef.declaredInputs = maybeUnwrapEmpty(definition.declaredInputs);
+        writeableDef.outputs = maybeUnwrapEmpty(definition.outputs); // Merge hostBindings
+
+        var superHostBindings = superDef.hostBindings;
+        superHostBindings && inheritHostBindings(definition, superHostBindings); // Merge queries
+
+        var superViewQuery = superDef.viewQuery;
+        var superContentQueries = superDef.contentQueries;
+        superViewQuery && inheritViewQuery(definition, superViewQuery);
+        superContentQueries && inheritContentQueries(definition, superContentQueries); // Merge inputs and outputs
+
+        fillProperties(definition.inputs, superDef.inputs);
+        fillProperties(definition.declaredInputs, superDef.declaredInputs);
+        fillProperties(definition.outputs, superDef.outputs); // Merge animations metadata.
+        // If `superDef` is a Component, the `data` field is present (defaults to an empty object).
+
+        if (isComponentDef(superDef) && superDef.data.animation) {
+          // If super def is a Component, the `definition` is also a Component, since Directives can
+          // not inherit Components (we throw an error above and cannot reach this code).
+          var defData = definition.data;
+          defData.animation = (defData.animation || []).concat(superDef.data.animation);
+        }
+      } // Run parent features
+
+
+      var features = superDef.features;
+
+      if (features) {
+        for (var i = 0; i < features.length; i++) {
+          var feature = features[i];
+
+          if (feature && feature.ngInherit) {
+            feature(definition);
+          } // If `InheritDefinitionFeature` is a part of the current `superDef`, it means that this
+          // def already has all the necessary information inherited from its super class(es), so we
+          // can stop merging fields from super classes. However we need to iterate through the
+          // prototype chain to look for classes that might contain other "features" (like
+          // NgOnChanges), which we should invoke for the original `definition`. We set the
+          // `shouldInheritFields` flag to indicate that, essentially skipping fields inheritance
+          // logic and only invoking functions from the "features" list.
+
+
+          if (feature === ɵɵInheritDefinitionFeature) {
+            shouldInheritFields = false;
+          }
+        }
+      }
+    }
+
+    superType = Object.getPrototypeOf(superType);
+  }
+
+  mergeHostAttrsAcrossInheritance(inheritanceChain);
+}
+/**
+ * Merge the `hostAttrs` and `hostVars` from the inherited parent to the base class.
+ *
+ * @param inheritanceChain A list of `WritableDefs` starting at the top most type and listing
+ * sub-types in order. For each type take the `hostAttrs` and `hostVars` and merge it with the child
+ * type.
+ */
+
+
+function mergeHostAttrsAcrossInheritance(inheritanceChain) {
+  var hostVars = 0;
+  var hostAttrs = null; // We process the inheritance order from the base to the leaves here.
+
+  for (var i = inheritanceChain.length - 1; i >= 0; i--) {
+    var def = inheritanceChain[i]; // For each `hostVars`, we need to add the superclass amount.
+
+    def.hostVars = hostVars += def.hostVars; // for each `hostAttrs` we need to merge it with superclass.
+
+    def.hostAttrs = mergeHostAttrs(def.hostAttrs, hostAttrs = mergeHostAttrs(hostAttrs, def.hostAttrs));
+  }
+}
+
+function maybeUnwrapEmpty(value) {
+  if (value === EMPTY_OBJ) {
+    return {};
+  } else if (value === EMPTY_ARRAY) {
+    return [];
+  } else {
+    return value;
+  }
+}
+
+function inheritViewQuery(definition, superViewQuery) {
+  var prevViewQuery = definition.viewQuery;
+
+  if (prevViewQuery) {
+    definition.viewQuery = function (rf, ctx) {
+      superViewQuery(rf, ctx);
+      prevViewQuery(rf, ctx);
+    };
+  } else {
+    definition.viewQuery = superViewQuery;
+  }
+}
+
+function inheritContentQueries(definition, superContentQueries) {
+  var prevContentQueries = definition.contentQueries;
+
+  if (prevContentQueries) {
+    definition.contentQueries = function (rf, ctx, directiveIndex) {
+      superContentQueries(rf, ctx, directiveIndex);
+      prevContentQueries(rf, ctx, directiveIndex);
+    };
+  } else {
+    definition.contentQueries = superContentQueries;
+  }
+}
+
+function inheritHostBindings(definition, superHostBindings) {
+  var prevHostBindings = definition.hostBindings;
+
+  if (prevHostBindings) {
+    definition.hostBindings = function (rf, ctx) {
+      superHostBindings(rf, ctx);
+      prevHostBindings(rf, ctx);
+    };
+  } else {
+    definition.hostBindings = superHostBindings;
+  }
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
+/**
+ * Fields which exist on either directive or component definitions, and need to be copied from
+ * parent to child classes by the `ɵɵCopyDefinitionFeature`.
+ */
+
+
+var COPY_DIRECTIVE_FIELDS = [// The child class should use the providers of its parent.
+'providersResolver'];
+/**
+ * Fields which exist only on component definitions, and need to be copied from parent to child
+ * classes by the `ɵɵCopyDefinitionFeature`.
+ *
+ * The type here allows any field of `ComponentDef` which is not also a property of `DirectiveDef`,
+ * since those should go in `COPY_DIRECTIVE_FIELDS` above.
+ */
+
+var COPY_COMPONENT_FIELDS = [// The child class should use the template function of its parent, including all template
+// semantics.
+'template', 'decls', 'consts', 'vars', 'onPush', 'ngContentSelectors', // The child class should use the CSS styles of its parent, including all styling semantics.
+'styles', 'encapsulation', // The child class should be checked by the runtime in the same way as its parent.
+'schemas'];
+/**
+ * Copies the fields not handled by the `ɵɵInheritDefinitionFeature` from the supertype of a
+ * definition.
+ *
+ * This exists primarily to support ngcc migration of an existing View Engine pattern, where an
+ * entire decorator is inherited from a parent to a child class. When ngcc detects this case, it
+ * generates a skeleton definition on the child class, and applies this feature.
+ *
+ * The `ɵɵCopyDefinitionFeature` then copies any needed fields from the parent class' definition,
+ * including things like the component template function.
+ *
+ * @param definition The definition of a child class which inherits from a parent class with its
+ * own definition.
+ *
+ * @codeGenApi
+ */
+
+function ɵɵCopyDefinitionFeature(definition) {
+  var superType = getSuperType(definition.type);
+  var superDef = undefined;
+
+  if (isComponentDef(definition)) {
+    // Don't use getComponentDef/getDirectiveDef. This logic relies on inheritance.
+    superDef = superType.ɵcmp;
+  } else {
+    // Don't use getComponentDef/getDirectiveDef. This logic relies on inheritance.
+    superDef = superType.ɵdir;
+  } // Needed because `definition` fields are readonly.
+
+
+  var defAny = definition; // Copy over any fields that apply to either directives or components.
+
+  var _iterator2 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(COPY_DIRECTIVE_FIELDS),
+      _step2;
+
+  try {
+    for (_iterator2.s(); !(_step2 = _iterator2.n()).done;) {
+      var _field = _step2.value;
+      defAny[_field] = superDef[_field];
+    }
+  } catch (err) {
+    _iterator2.e(err);
+  } finally {
+    _iterator2.f();
+  }
+
+  if (isComponentDef(superDef)) {
+    // Copy over any component-specific fields.
+    var _iterator3 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(COPY_COMPONENT_FIELDS),
+        _step3;
+
+    try {
+      for (_iterator3.s(); !(_step3 = _iterator3.n()).done;) {
+        var field = _step3.value;
+        defAny[field] = superDef[field];
+      }
+    } catch (err) {
+      _iterator3.e(err);
+    } finally {
+      _iterator3.f();
+    }
+  }
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
 
 var _symbolIterator = null;
 
@@ -80861,7 +82197,7 @@ function bindingUpdated(lView, bindingIndex, value) {
   if (Object.is(oldValue, value)) {
     return false;
   } else {
-    if (ngDevMode && getCheckNoChangesMode()) {
+    if (ngDevMode && isInCheckNoChangesMode()) {
       // View engine didn't report undefined values as changed on the first checkNoChanges pass
       // (before the change detection was run).
       var oldValueToCompare = oldValue !== NO_CHANGE ? oldValue : undefined;
@@ -80981,8 +82317,8 @@ function interpolationV(lView, values) {
 
   var content = values[0];
 
-  for (var _i4 = 1; _i4 < values.length; _i4 += 2) {
-    content += renderStringify(values[_i4]) + values[_i4 + 1];
+  for (var _i5 = 1; _i5 < values.length; _i5 += 2) {
+    content += renderStringify(values[_i5]) + values[_i5 + 1];
   }
 
   return content;
@@ -81504,84 +82840,20 @@ function ɵɵattributeInterpolateV(attrName, values, sanitizer, namespace) {
  * found in the LICENSE file at https://angular.io/license
  */
 
-/**
- * Synchronously perform change detection on a component (and possibly its sub-components).
- *
- * This function triggers change detection in a synchronous way on a component.
- *
- * @param component The component which the change detection should be performed on.
- */
-
-
-function detectChanges(component) {
-  var view = getComponentViewByInstance(component);
-  detectChangesInternal(view[TVIEW], view, component);
-}
-/**
- * Marks the component as dirty (needing change detection). Marking a component dirty will
- * schedule a change detection on it at some point in the future.
- *
- * Marking an already dirty component as dirty won't do anything. Only one outstanding change
- * detection can be scheduled per component tree.
- *
- * @param component Component to mark as dirty.
- */
-
-
-function markDirty(component) {
-  ngDevMode && assertDefined(component, 'component');
-  var rootView = markViewDirty(getComponentViewByInstance(component));
-  ngDevMode && assertDefined(rootView[CONTEXT], 'rootContext should be defined');
-  scheduleTick(rootView[CONTEXT], 1
-  /* DetectChanges */
-  );
-}
-/**
- * Used to perform change detection on the whole application.
- *
- * This is equivalent to `detectChanges`, but invoked on root component. Additionally, `tick`
- * executes lifecycle hooks and conditionally checks components based on their
- * `ChangeDetectionStrategy` and dirtiness.
- *
- * The preferred way to trigger change detection is to call `markDirty`. `markDirty` internally
- * schedules `tick` using a scheduler in order to coalesce multiple `markDirty` calls into a
- * single change detection run. By default, the scheduler is `requestAnimationFrame`, but can
- * be changed when calling `renderComponent` and providing the `scheduler` option.
- */
-
-
-function tick(component) {
-  var rootView = getRootView(component);
-  var rootContext = rootView[CONTEXT];
-  tickRootContext(rootContext);
-}
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
 
 function templateFirstCreatePass(index, tView, lView, templateFn, decls, vars, tagName, attrsIndex, localRefsIndex) {
   ngDevMode && assertFirstCreatePass(tView);
   ngDevMode && ngDevMode.firstCreatePass++;
   var tViewConsts = tView.consts; // TODO(pk): refactor getOrCreateTNode to have the "create" only version
 
-  var tNode = getOrCreateTNode(tView, lView[T_HOST], index, 0
+  var tNode = getOrCreateTNode(tView, index, 0
   /* Container */
   , tagName || null, getConstant(tViewConsts, attrsIndex));
   resolveDirectives(tView, lView, tNode, getConstant(tViewConsts, localRefsIndex));
   registerPostOrderHooks(tView, tNode);
   var embeddedTView = tNode.tViews = createTView(2
   /* Embedded */
-  , -1, templateFn, decls, vars, tView.directiveRegistry, tView.pipeRegistry, null, tView.schemas, tViewConsts);
-  var embeddedTViewNode = createTNode(tView, null, 2
-  /* View */
-  , -1, null, null);
-  embeddedTViewNode.injectorIndex = tNode.injectorIndex;
-  embeddedTView.node = embeddedTViewNode;
+  , tNode, templateFn, decls, vars, tView.directiveRegistry, tView.pipeRegistry, null, tView.schemas, tViewConsts);
 
   if (tView.queries !== null) {
     tView.queries.template(tView, tNode);
@@ -81616,7 +82888,7 @@ function ɵɵtemplate(index, templateFn, decls, vars, tagName, attrsIndex, local
   var tView = getTView();
   var adjustedIndex = index + HEADER_OFFSET;
   var tNode = tView.firstCreatePass ? templateFirstCreatePass(index, tView, lView, templateFn, decls, vars, tagName, attrsIndex, localRefsIndex) : tView.data[adjustedIndex];
-  setPreviousOrParentTNode(tNode, false);
+  setCurrentTNode(tNode, false);
   var comment = lView[RENDERER].createComment(ngDevMode ? 'container' : '');
   appendChild(tView, lView, comment, tNode);
   attachPatchData(comment, lView);
@@ -81683,8 +82955,13 @@ function ɵɵdirectiveInject(token) {
   var lView = getLView(); // Fall back to inject() if view hasn't been created. This situation can happen in tests
   // if inject utilities are used before bootstrapping.
 
-  if (lView == null) return ɵɵinject(token, flags);
-  var tNode = getPreviousOrParentTNode();
+  if (lView === null) {
+    // Verify that we will not get into infinite loop.
+    ngDevMode && assertInjectImplementationNot(ɵɵdirectiveInject);
+    return ɵɵinject(token, flags);
+  }
+
+  var tNode = getCurrentTNode();
   return getOrCreateInjectable(tNode, lView, resolveForwardRef(token), flags);
 }
 /**
@@ -81695,7 +82972,7 @@ function ɵɵdirectiveInject(token) {
 
 
 function ɵɵinjectAttribute(attrNameToInject) {
-  return injectAttributeImpl(getPreviousOrParentTNode(), attrNameToInject);
+  return injectAttributeImpl(getCurrentTNode(), attrNameToInject);
 }
 /**
  * Throws an error indicating that a factory function could not be generated by the compiler for a
@@ -81782,7 +83059,7 @@ function elementStartFirstCreatePass(index, tView, lView, native, name, attrsInd
   ngDevMode && ngDevMode.firstCreatePass++;
   var tViewConsts = tView.consts;
   var attrs = getConstant(tViewConsts, attrsIndex);
-  var tNode = getOrCreateTNode(tView, lView[T_HOST], index, 3
+  var tNode = getOrCreateTNode(tView, index, 2
   /* Element */
   , name, attrs);
   var hasDirectives = resolveDirectives(tView, lView, tNode, getConstant(tViewConsts, localRefsIndex));
@@ -81828,7 +83105,7 @@ function ɵɵelementStart(index, name, attrsIndex, localRefsIndex) {
   var renderer = lView[RENDERER];
   var native = lView[adjustedIndex] = elementCreate(name, renderer, getNamespace());
   var tNode = tView.firstCreatePass ? elementStartFirstCreatePass(index, tView, lView, native, name, attrsIndex, localRefsIndex) : tView.data[adjustedIndex];
-  setPreviousOrParentTNode(tNode, true);
+  setCurrentTNode(tNode, true);
   var mergedAttrs = tNode.mergedAttrs;
 
   if (mergedAttrs !== null) {
@@ -81874,29 +83151,29 @@ function ɵɵelementStart(index, name, attrsIndex, localRefsIndex) {
 
 
 function ɵɵelementEnd() {
-  var previousOrParentTNode = getPreviousOrParentTNode();
-  ngDevMode && assertDefined(previousOrParentTNode, 'No parent node to close.');
+  var currentTNode = getCurrentTNode();
+  ngDevMode && assertDefined(currentTNode, 'No parent node to close.');
 
-  if (getIsParent()) {
-    setIsNotParent();
+  if (isCurrentTNodeParent()) {
+    setCurrentTNodeAsNotParent();
   } else {
-    ngDevMode && assertHasParent(getPreviousOrParentTNode());
-    previousOrParentTNode = previousOrParentTNode.parent;
-    setPreviousOrParentTNode(previousOrParentTNode, false);
+    ngDevMode && assertHasParent(getCurrentTNode());
+    currentTNode = currentTNode.parent;
+    setCurrentTNode(currentTNode, false);
   }
 
-  var tNode = previousOrParentTNode;
-  ngDevMode && assertNodeType(tNode, 3
+  var tNode = currentTNode;
+  ngDevMode && assertNodeType(tNode, 2
   /* Element */
   );
   decreaseElementDepthCount();
   var tView = getTView();
 
   if (tView.firstCreatePass) {
-    registerPostOrderHooks(tView, previousOrParentTNode);
+    registerPostOrderHooks(tView, currentTNode);
 
-    if (isContentQueryHost(previousOrParentTNode)) {
-      tView.queries.elementEnd(previousOrParentTNode);
+    if (isContentQueryHost(currentTNode)) {
+      tView.queries.elementEnd(currentTNode);
     }
   }
 
@@ -81969,7 +83246,7 @@ function elementContainerStartFirstCreatePass(index, tView, lView, attrsIndex, l
   ngDevMode && ngDevMode.firstCreatePass++;
   var tViewConsts = tView.consts;
   var attrs = getConstant(tViewConsts, attrsIndex);
-  var tNode = getOrCreateTNode(tView, lView[T_HOST], index, 4
+  var tNode = getOrCreateTNode(tView, index, 3
   /* ElementContainer */
   , 'ng-container', attrs); // While ng-container doesn't necessarily support styling, we use the style context to identify
   // and execute directives on the ng-container.
@@ -82010,7 +83287,7 @@ function ɵɵelementContainerStart(index, attrsIndex, localRefsIndex) {
   ngDevMode && assertIndexInRange(lView, adjustedIndex);
   ngDevMode && assertEqual(getBindingIndex(), tView.bindingStartIndex, 'element containers should be created before any bindings');
   var tNode = tView.firstCreatePass ? elementContainerStartFirstCreatePass(index, tView, lView, attrsIndex, localRefsIndex) : tView.data[adjustedIndex];
-  setPreviousOrParentTNode(tNode, true);
+  setCurrentTNode(tNode, true);
   ngDevMode && ngDevMode.rendererCreateComment++;
   var native = lView[adjustedIndex] = lView[RENDERER].createComment(ngDevMode ? 'ng-container' : '');
   appendChild(tView, lView, native, tNode);
@@ -82033,26 +83310,26 @@ function ɵɵelementContainerStart(index, attrsIndex, localRefsIndex) {
 
 
 function ɵɵelementContainerEnd() {
-  var previousOrParentTNode = getPreviousOrParentTNode();
+  var currentTNode = getCurrentTNode();
   var tView = getTView();
 
-  if (getIsParent()) {
-    setIsNotParent();
+  if (isCurrentTNodeParent()) {
+    setCurrentTNodeAsNotParent();
   } else {
-    ngDevMode && assertHasParent(previousOrParentTNode);
-    previousOrParentTNode = previousOrParentTNode.parent;
-    setPreviousOrParentTNode(previousOrParentTNode, false);
+    ngDevMode && assertHasParent(currentTNode);
+    currentTNode = currentTNode.parent;
+    setCurrentTNode(currentTNode, false);
   }
 
-  ngDevMode && assertNodeType(previousOrParentTNode, 4
+  ngDevMode && assertNodeType(currentTNode, 3
   /* ElementContainer */
   );
 
   if (tView.firstCreatePass) {
-    registerPostOrderHooks(tView, previousOrParentTNode);
+    registerPostOrderHooks(tView, currentTNode);
 
-    if (isContentQueryHost(previousOrParentTNode)) {
-      tView.queries.elementEnd(previousOrParentTNode);
+    if (isContentQueryHost(currentTNode)) {
+      tView.queries.elementEnd(currentTNode);
     }
   }
 }
@@ -82143,7 +83420,7 @@ function ɵɵlistener(eventName, listenerFn) {
   var eventTargetResolver = arguments.length > 3 ? arguments[3] : undefined;
   var lView = getLView();
   var tView = getTView();
-  var tNode = getPreviousOrParentTNode();
+  var tNode = getCurrentTNode();
   listenerInternal(tView, lView, lView[RENDERER], tNode, eventName, listenerFn, useCapture, eventTargetResolver);
   return ɵɵlistener;
 }
@@ -82173,7 +83450,7 @@ function ɵɵlistener(eventName, listenerFn) {
 function ɵɵsyntheticHostListener(eventName, listenerFn) {
   var useCapture = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
   var eventTargetResolver = arguments.length > 3 ? arguments[3] : undefined;
-  var tNode = getPreviousOrParentTNode();
+  var tNode = getCurrentTNode();
   var lView = getLView();
   var tView = getTView();
   var currentDef = getCurrentDirectiveDef(tView.data);
@@ -82228,16 +83505,16 @@ function listenerInternal(tView, lView, renderer, tNode, eventName, listenerFn) 
   // register a listener and store its cleanup function on LView.
 
   var lCleanup = getLCleanup(lView);
-  ngDevMode && assertNodeOfPossibleTypes(tNode, [3
+  ngDevMode && assertNodeOfPossibleTypes(tNode, [2
   /* Element */
   , 0
   /* Container */
-  , 4
+  , 3
   /* ElementContainer */
   ]);
   var processOutputs = true; // add native event listener - applicable to elements only
 
-  if (tNode.type === 3
+  if (tNode.type === 2
   /* Element */
   ) {
       var native = getNativeByTNode(tNode, lView);
@@ -82549,13 +83826,13 @@ function ɵɵprojection(nodeIndex) {
   var attrs = arguments.length > 2 ? arguments[2] : undefined;
   var lView = getLView();
   var tView = getTView();
-  var tProjectionNode = getOrCreateTNode(tView, lView[T_HOST], nodeIndex, 1
+  var tProjectionNode = getOrCreateTNode(tView, nodeIndex, 1
   /* Projection */
   , null, attrs || null); // We can't use viewData[HOST_NODE] because projection nodes can be nested in embedded views.
 
   if (tProjectionNode.projection === null) tProjectionNode.projection = selectorIndex; // `<ng-content>` has no content
 
-  setIsNotParent(); // We might need to delay the projection of nodes if they are in the middle of an i18n block
+  setCurrentTNodeAsNotParent(); // We might need to delay the projection of nodes if they are in the middle of an i18n block
 
   if (!delayProjection) {
     // re-distribution of projectable nodes is stored on a component's view level
@@ -83468,7 +84745,7 @@ function markDuplicates(tData, tStylingKey, index, isPrevDir, isClassBinding) {
 /**
  * Determines if two `TStylingKey`s are a match.
  *
- * When computing weather a binding contains a duplicate, we need to compare if the instruction
+ * When computing whether a binding contains a duplicate, we need to compare if the instruction
  * `TStylingKey` has a match.
  *
  * Here are examples of `TStylingKey`s which match given `tStylingKeyCursor` is:
@@ -84557,7 +85834,7 @@ function updateStylingMap(tView, tNode, lView, renderer, oldKeyValueArray, newKe
 
 
 function updateStyling(tView, tNode, lView, renderer, prop, value, isClassBased, bindingIndex) {
-  if (tNode.type !== 3
+  if (tNode.type !== 2
   /* Element */
   ) {
       // It is possible to have styling on non-elements (such as ng-container).
@@ -84752,13 +86029,13 @@ function ɵɵtext(index) {
   var adjustedIndex = index + HEADER_OFFSET;
   ngDevMode && assertEqual(getBindingIndex(), tView.bindingStartIndex, 'text nodes should be created before any bindings');
   ngDevMode && assertIndexInRange(lView, adjustedIndex);
-  var tNode = tView.firstCreatePass ? getOrCreateTNode(tView, lView[T_HOST], index, 3
+  var tNode = tView.firstCreatePass ? getOrCreateTNode(tView, index, 2
   /* Element */
   , null, null) : tView.data[adjustedIndex];
   var textNative = lView[adjustedIndex] = createTextNode(value, lView[RENDERER]);
   appendChild(tView, lView, textNative, tNode); // Text nodes are self closing.
 
-  setPreviousOrParentTNode(tNode, false);
+  setCurrentTNode(tNode, false);
 }
 /**
  * @license
@@ -86201,6 +87478,44 @@ function ɵɵsyntheticHostProperty(propName, value, sanitizer) {
  */
 
 /**
+ * NOTE: changes to the `ngI18nClosureMode` name must be synced with `compiler-cli/src/tooling.ts`.
+ */
+
+
+if (typeof ngI18nClosureMode === 'undefined') {
+  // These property accesses can be ignored because ngI18nClosureMode will be set to false
+  // when optimizing code and the whole if statement will be dropped.
+  // Make sure to refer to ngI18nClosureMode as ['ngI18nClosureMode'] for closure.
+  // NOTE: we need to have it in IIFE so that the tree-shaker is happy.
+  (function () {
+    // tslint:disable-next-line:no-toplevel-property-access
+    _global['ngI18nClosureMode'] = // TODO(FW-1250): validate that this actually, you know, works.
+    // tslint:disable-next-line:no-toplevel-property-access
+    typeof goog !== 'undefined' && typeof goog.getMsg === 'function';
+  })();
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+// THIS CODE IS GENERATED - DO NOT MODIFY
+// See angular/tools/gulp-tasks/cldr/extract.js
+
+
+var u = undefined;
+
+function plural(n) {
+  var i = Math.floor(Math.abs(n)),
+      v = n.toString().replace(/^[^.]*\.?/, '').length;
+  if (i === 1 && v === 0) return 1;
+  return 5;
+}
+
+var localeEn = ['en', [['a', 'p'], ['AM', 'PM'], u], [['AM', 'PM'], u, u], [['S', 'M', 'T', 'W', 'T', 'F', 'S'], ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa']], u, [['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'], ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']], u, [['B', 'A'], ['BC', 'AD'], ['Before Christ', 'Anno Domini']], 0, [6, 0], ['M/d/yy', 'MMM d, y', 'MMMM d, y', 'EEEE, MMMM d, y'], ['h:mm a', 'h:mm:ss a', 'h:mm:ss a z', 'h:mm:ss a zzzz'], ['{1}, {0}', u, '{1} \'at\' {0}', u], ['.', ',', ';', '%', '+', '-', 'E', '×', '‰', '∞', 'NaN', ':'], ['#,##0.###', '#,##0%', '¤#,##0.00', '#E0'], 'USD', '$', 'US Dollar', {}, 'ltr', plural];
+/**
  * @license
  * Copyright Google LLC All Rights Reserved.
  *
@@ -86209,731 +87524,269 @@ function ɵɵsyntheticHostProperty(propName, value, sanitizer) {
  */
 
 /**
- * Retrieves the component instance associated with a given DOM element.
- *
- * @usageNotes
- * Given the following DOM structure:
- * ```html
- * <my-app>
- *   <div>
- *     <child-comp></child-comp>
- *   </div>
- * </my-app>
- * ```
- * Calling `getComponent` on `<child-comp>` will return the instance of `ChildComponent`
- * associated with this DOM element.
- *
- * Calling the function on `<my-app>` will return the `MyApp` instance.
- *
- *
- * @param element DOM element from which the component should be retrieved.
- * @returns Component instance associated with the element or `null` if there
- *    is no component associated with it.
- *
- * @publicApi
- * @globalApi ng
+ * This const is used to store the locale data registered with `registerLocaleData`
  */
 
+var LOCALE_DATA = {};
+/**
+ * Register locale data to be used internally by Angular. See the
+ * ["I18n guide"](guide/i18n#i18n-pipes) to know how to import additional locale data.
+ *
+ * The signature `registerLocaleData(data: any, extraData?: any)` is deprecated since v5.1
+ */
 
-function getComponent(element) {
-  assertDomElement(element);
-  var context = loadLContext(element, false);
-  if (context === null) return null;
-
-  if (context.component === undefined) {
-    context.component = getComponentAtNodeIndex(context.nodeIndex, context.lView);
+function registerLocaleData(data, localeId, extraData) {
+  if (typeof localeId !== 'string') {
+    extraData = localeId;
+    localeId = data[LocaleDataIndex.LocaleId];
   }
 
-  return context.component;
+  localeId = localeId.toLowerCase().replace(/_/g, '-');
+  LOCALE_DATA[localeId] = data;
+
+  if (extraData) {
+    LOCALE_DATA[localeId][LocaleDataIndex.ExtraData] = extraData;
+  }
 }
 /**
- * If inside an embedded view (e.g. `*ngIf` or `*ngFor`), retrieves the context of the embedded
- * view that the element is part of. Otherwise retrieves the instance of the component whose view
- * owns the element (in this case, the result is the same as calling `getOwningComponent`).
+ * Finds the locale data for a given locale.
  *
- * @param element Element for which to get the surrounding component instance.
- * @returns Instance of the component that is around the element or null if the element isn't
- *    inside any component.
- *
- * @publicApi
- * @globalApi ng
+ * @param locale The locale code.
+ * @returns The locale data.
+ * @see [Internationalization (i18n) Guide](https://angular.io/guide/i18n)
  */
 
 
-function getContext(element) {
-  assertDomElement(element);
-  var context = loadLContext(element, false);
-  return context === null ? null : context.lView[CONTEXT];
-}
-/**
- * Retrieves the component instance whose view contains the DOM element.
- *
- * For example, if `<child-comp>` is used in the template of `<app-comp>`
- * (i.e. a `ViewChild` of `<app-comp>`), calling `getOwningComponent` on `<child-comp>`
- * would return `<app-comp>`.
- *
- * @param elementOrDir DOM element, component or directive instance
- *    for which to retrieve the root components.
- * @returns Component instance whose view owns the DOM element or null if the element is not
- *    part of a component view.
- *
- * @publicApi
- * @globalApi ng
- */
+function findLocaleData(locale) {
+  var normalizedLocale = normalizeLocale(locale);
+  var match = getLocaleData(normalizedLocale);
+
+  if (match) {
+    return match;
+  } // let's try to find a parent locale
 
 
-function getOwningComponent(elementOrDir) {
-  var context = loadLContext(elementOrDir, false);
-  if (context === null) return null;
-  var lView = context.lView;
-  var parent;
-  ngDevMode && assertLView(lView);
+  var parentLocale = normalizedLocale.split('-')[0];
+  match = getLocaleData(parentLocale);
 
-  while (lView[HOST] === null && (parent = getLViewParent(lView))) {
-    // As long as lView[HOST] is null we know we are part of sub-template such as `*ngIf`
-    lView = parent;
+  if (match) {
+    return match;
   }
 
-  return lView[FLAGS] & 512
-  /* IsRoot */
-  ? null : lView[CONTEXT];
+  if (parentLocale === 'en') {
+    return localeEn;
+  }
+
+  throw new Error("Missing locale data for the locale \"".concat(locale, "\"."));
 }
 /**
- * Retrieves all root components associated with a DOM element, directive or component instance.
- * Root components are those which have been bootstrapped by Angular.
+ * Retrieves the default currency code for the given locale.
  *
- * @param elementOrDir DOM element, component or directive instance
- *    for which to retrieve the root components.
- * @returns Root components associated with the target object.
+ * The default is defined as the first currency which is still in use.
  *
- * @publicApi
- * @globalApi ng
+ * @param locale The code of the locale whose currency code we want.
+ * @returns The code of the default currency for the given locale.
+ *
  */
 
 
-function getRootComponents(elementOrDir) {
-  return Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_4__["default"])(getRootContext(elementOrDir).components);
+function getLocaleCurrencyCode(locale) {
+  var data = findLocaleData(locale);
+  return data[LocaleDataIndex.CurrencyCode] || null;
 }
 /**
- * Retrieves an `Injector` associated with an element, component or directive instance.
- *
- * @param elementOrDir DOM element, component or directive instance for which to
- *    retrieve the injector.
- * @returns Injector associated with the element, component or directive instance.
- *
- * @publicApi
- * @globalApi ng
+ * Retrieves the plural function used by ICU expressions to determine the plural case to use
+ * for a given locale.
+ * @param locale A locale code for the locale format rules to use.
+ * @returns The plural function for the locale.
+ * @see `NgPlural`
+ * @see [Internationalization (i18n) Guide](https://angular.io/guide/i18n)
  */
 
 
-function getInjector(elementOrDir) {
-  var context = loadLContext(elementOrDir, false);
-  if (context === null) return Injector.NULL;
-  var tNode = context.lView[TVIEW].data[context.nodeIndex];
-  return new NodeInjector(tNode, context.lView);
+function getLocalePluralCase(locale) {
+  var data = findLocaleData(locale);
+  return data[LocaleDataIndex.PluralCase];
 }
 /**
- * Retrieve a set of injection tokens at a given DOM node.
- *
- * @param element Element for which the injection tokens should be retrieved.
+ * Helper function to get the given `normalizedLocale` from `LOCALE_DATA`
+ * or from the global `ng.common.locale`.
  */
 
 
-function getInjectionTokens(element) {
-  var context = loadLContext(element, false);
-  if (context === null) return [];
-  var lView = context.lView;
-  var tView = lView[TVIEW];
-  var tNode = tView.data[context.nodeIndex];
-  var providerTokens = [];
-  var startIndex = tNode.providerIndexes & 1048575
-  /* ProvidersStartIndexMask */
+function getLocaleData(normalizedLocale) {
+  if (!(normalizedLocale in LOCALE_DATA)) {
+    LOCALE_DATA[normalizedLocale] = _global.ng && _global.ng.common && _global.ng.common.locales && _global.ng.common.locales[normalizedLocale];
+  }
+
+  return LOCALE_DATA[normalizedLocale];
+}
+/**
+ * Helper function to remove all the locale data from `LOCALE_DATA`.
+ */
+
+
+function unregisterAllLocaleData() {
+  LOCALE_DATA = {};
+}
+/**
+ * Index of each type of locale data from the locale data array
+ */
+
+
+var LocaleDataIndex;
+
+(function (LocaleDataIndex) {
+  LocaleDataIndex[LocaleDataIndex["LocaleId"] = 0] = "LocaleId";
+  LocaleDataIndex[LocaleDataIndex["DayPeriodsFormat"] = 1] = "DayPeriodsFormat";
+  LocaleDataIndex[LocaleDataIndex["DayPeriodsStandalone"] = 2] = "DayPeriodsStandalone";
+  LocaleDataIndex[LocaleDataIndex["DaysFormat"] = 3] = "DaysFormat";
+  LocaleDataIndex[LocaleDataIndex["DaysStandalone"] = 4] = "DaysStandalone";
+  LocaleDataIndex[LocaleDataIndex["MonthsFormat"] = 5] = "MonthsFormat";
+  LocaleDataIndex[LocaleDataIndex["MonthsStandalone"] = 6] = "MonthsStandalone";
+  LocaleDataIndex[LocaleDataIndex["Eras"] = 7] = "Eras";
+  LocaleDataIndex[LocaleDataIndex["FirstDayOfWeek"] = 8] = "FirstDayOfWeek";
+  LocaleDataIndex[LocaleDataIndex["WeekendRange"] = 9] = "WeekendRange";
+  LocaleDataIndex[LocaleDataIndex["DateFormat"] = 10] = "DateFormat";
+  LocaleDataIndex[LocaleDataIndex["TimeFormat"] = 11] = "TimeFormat";
+  LocaleDataIndex[LocaleDataIndex["DateTimeFormat"] = 12] = "DateTimeFormat";
+  LocaleDataIndex[LocaleDataIndex["NumberSymbols"] = 13] = "NumberSymbols";
+  LocaleDataIndex[LocaleDataIndex["NumberFormats"] = 14] = "NumberFormats";
+  LocaleDataIndex[LocaleDataIndex["CurrencyCode"] = 15] = "CurrencyCode";
+  LocaleDataIndex[LocaleDataIndex["CurrencySymbol"] = 16] = "CurrencySymbol";
+  LocaleDataIndex[LocaleDataIndex["CurrencyName"] = 17] = "CurrencyName";
+  LocaleDataIndex[LocaleDataIndex["Currencies"] = 18] = "Currencies";
+  LocaleDataIndex[LocaleDataIndex["Directionality"] = 19] = "Directionality";
+  LocaleDataIndex[LocaleDataIndex["PluralCase"] = 20] = "PluralCase";
+  LocaleDataIndex[LocaleDataIndex["ExtraData"] = 21] = "ExtraData";
+})(LocaleDataIndex || (LocaleDataIndex = {}));
+/**
+ * Returns the canonical form of a locale name - lowercase with `_` replaced with `-`.
+ */
+
+
+function normalizeLocale(locale) {
+  return locale.toLowerCase().replace(/_/g, '-');
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
+
+var pluralMapping = ['zero', 'one', 'two', 'few', 'many'];
+/**
+ * Returns the plural case based on the locale
+ */
+
+function getPluralCase(value, locale) {
+  var plural = getLocalePluralCase(locale)(parseInt(value, 10));
+  var result = pluralMapping[plural];
+  return result !== undefined ? result : 'other';
+}
+/**
+ * The locale id that the application is using by default (for translations and ICU expressions).
+ */
+
+
+var DEFAULT_LOCALE_ID = 'en-US';
+/**
+ * USD currency code that the application uses by default for CurrencyPipe when no
+ * DEFAULT_CURRENCY_CODE is provided.
+ */
+
+var USD_CURRENCY_CODE = 'USD';
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
+function getParentFromI18nMutateOpCode(mergedCode) {
+  return mergedCode >>> 17
+  /* SHIFT_PARENT */
   ;
-  var endIndex = tNode.directiveEnd;
+}
 
-  for (var i = startIndex; i < endIndex; i++) {
-    var value = tView.data[i];
+function getRefFromI18nMutateOpCode(mergedCode) {
+  return (mergedCode & 131064
+  /* MASK_REF */
+  ) >>> 3
+  /* SHIFT_REF */
+  ;
+}
 
-    if (isDirectiveDefHack(value)) {
-      // The fact that we sometimes store Type and sometimes DirectiveDef in this location is a
-      // design flaw.  We should always store same type so that we can be monomorphic. The issue
-      // is that for Components/Directives we store the def instead the type. The correct behavior
-      // is that we should always be storing injectable type in this location.
-      value = value.type;
-    }
-
-    providerTokens.push(value);
-  }
-
-  return providerTokens;
+function getInstructionFromI18nMutateOpCode(mergedCode) {
+  return mergedCode & 7
+  /* MASK_INSTRUCTION */
+  ;
 }
 /**
- * Retrieves directive instances associated with a given DOM element. Does not include
- * component instances.
+ * Marks that the next string is an element name.
  *
- * @usageNotes
- * Given the following DOM structure:
- * ```
- * <my-app>
- *   <button my-button></button>
- *   <my-comp></my-comp>
- * </my-app>
- * ```
- * Calling `getDirectives` on `<button>` will return an array with an instance of the `MyButton`
- * directive that is associated with the DOM element.
- *
- * Calling `getDirectives` on `<my-comp>` will return an empty array.
- *
- * @param element DOM element for which to get the directives.
- * @returns Array of directives associated with the element.
- *
- * @publicApi
- * @globalApi ng
+ * See `I18nMutateOpCodes` documentation.
  */
 
 
-function getDirectives(element) {
-  var context = loadLContext(element);
-
-  if (context.directives === undefined) {
-    context.directives = getDirectivesAtNodeIndex(context.nodeIndex, context.lView, false);
-  } // The `directives` in this case are a named array called `LComponentView`. Clone the
-  // result so we don't expose an internal data structure in the user's console.
-
-
-  return context.directives === null ? [] : Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_4__["default"])(context.directives);
-}
-
-function loadLContext(target) {
-  var throwOnNotFound = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : true;
-  var context = getLContext(target);
-
-  if (!context && throwOnNotFound) {
-    throw new Error(ngDevMode ? "Unable to find context associated with ".concat(stringifyForError(target)) : 'Invalid ng target');
-  }
-
-  return context;
-}
-/**
- * Retrieve map of local references.
- *
- * The references are retrieved as a map of local reference name to element or directive instance.
- *
- * @param target DOM element, component or directive instance for which to retrieve
- *    the local references.
- */
-
-
-function getLocalRefs(target) {
-  var context = loadLContext(target, false);
-  if (context === null) return {};
-
-  if (context.localRefs === undefined) {
-    context.localRefs = discoverLocalRefs(context.lView, context.nodeIndex);
-  }
-
-  return context.localRefs || {};
-}
-/**
- * Retrieves the host element of a component or directive instance.
- * The host element is the DOM element that matched the selector of the directive.
- *
- * @param componentOrDirective Component or directive instance for which the host
- *     element should be retrieved.
- * @returns Host element of the target.
- *
- * @publicApi
- * @globalApi ng
- */
-
-
-function getHostElement(componentOrDirective) {
-  return getLContext(componentOrDirective).native;
-}
-/**
- * Retrieves the rendered text for a given component.
- *
- * This function retrieves the host element of a component and
- * and then returns the `textContent` for that element. This implies
- * that the text returned will include re-projected content of
- * the component as well.
- *
- * @param component The component to return the content text for.
- */
-
-
-function getRenderedText(component) {
-  var hostElement = getHostElement(component);
-  return hostElement.textContent || '';
-}
-
-function loadLContextFromNode(node) {
-  if (!(node instanceof Node)) throw new Error('Expecting instance of DOM Element');
-  return loadLContext(node);
-}
-/**
- * Retrieves a list of event listeners associated with a DOM element. The list does include host
- * listeners, but it does not include event listeners defined outside of the Angular context
- * (e.g. through `addEventListener`).
- *
- * @usageNotes
- * Given the following DOM structure:
- * ```
- * <my-app>
- *   <div (click)="doSomething()"></div>
- * </my-app>
- *
- * ```
- * Calling `getListeners` on `<div>` will return an object that looks as follows:
- * ```
- * {
- *   name: 'click',
- *   element: <div>,
- *   callback: () => doSomething(),
- *   useCapture: false
- * }
- * ```
- *
- * @param element Element for which the DOM listeners should be retrieved.
- * @returns Array of event listeners on the DOM element.
- *
- * @publicApi
- * @globalApi ng
- */
-
-
-function getListeners(element) {
-  assertDomElement(element);
-  var lContext = loadLContext(element, false);
-  if (lContext === null) return [];
-  var lView = lContext.lView;
-  var tView = lView[TVIEW];
-  var lCleanup = lView[CLEANUP];
-  var tCleanup = tView.cleanup;
-  var listeners = [];
-
-  if (tCleanup && lCleanup) {
-    for (var i = 0; i < tCleanup.length;) {
-      var firstParam = tCleanup[i++];
-      var secondParam = tCleanup[i++];
-
-      if (typeof firstParam === 'string') {
-        var name = firstParam;
-        var listenerElement = unwrapRNode(lView[secondParam]);
-        var callback = lCleanup[tCleanup[i++]];
-        var useCaptureOrIndx = tCleanup[i++]; // if useCaptureOrIndx is boolean then report it as is.
-        // if useCaptureOrIndx is positive number then it in unsubscribe method
-        // if useCaptureOrIndx is negative number then it is a Subscription
-
-        var type = typeof useCaptureOrIndx === 'boolean' || useCaptureOrIndx >= 0 ? 'dom' : 'output';
-        var useCapture = typeof useCaptureOrIndx === 'boolean' ? useCaptureOrIndx : false;
-
-        if (element == listenerElement) {
-          listeners.push({
-            element: element,
-            name: name,
-            callback: callback,
-            useCapture: useCapture,
-            type: type
-          });
-        }
-      }
-    }
-  }
-
-  listeners.sort(sortListeners);
-  return listeners;
-}
-
-function sortListeners(a, b) {
-  if (a.name == b.name) return 0;
-  return a.name < b.name ? -1 : 1;
-}
-/**
- * This function should not exist because it is megamorphic and only mostly correct.
- *
- * See call site for more info.
- */
-
-
-function isDirectiveDefHack(obj) {
-  return obj.type !== undefined && obj.template !== undefined && obj.declaredInputs !== undefined;
-}
-/**
- * Returns the attached `DebugNode` instance for an element in the DOM.
- *
- * @param element DOM element which is owned by an existing component's view.
- */
-
-
-function getDebugNode(element) {
-  var debugNode = null;
-  var lContext = loadLContextFromNode(element);
-  var lView = lContext.lView;
-  var nodeIndex = lContext.nodeIndex;
-
-  if (nodeIndex !== -1) {
-    var valueInLView = lView[nodeIndex]; // this means that value in the lView is a component with its own
-    // data. In this situation the TNode is not accessed at the same spot.
-
-    var tNode = isLView(valueInLView) ? valueInLView[T_HOST] : getTNode(lView[TVIEW], nodeIndex - HEADER_OFFSET);
-    debugNode = buildDebugNode(tNode, lView, nodeIndex);
-  }
-
-  return debugNode;
-}
-/**
- * Retrieve the component `LView` from component/element.
- *
- * NOTE: `LView` is a private and should not be leaked outside.
- *       Don't export this method to `ng.*` on window.
- *
- * @param target DOM element or component instance for which to retrieve the LView.
- */
-
-
-function getComponentLView(target) {
-  var lContext = loadLContext(target);
-  var nodeIndx = lContext.nodeIndex;
-  var lView = lContext.lView;
-  var componentLView = lView[nodeIndx];
-  ngDevMode && assertLView(componentLView);
-  return componentLView;
-}
-/** Asserts that a value is a DOM Element. */
-
-
-function assertDomElement(value) {
-  if (typeof Element !== 'undefined' && !(value instanceof Element)) {
-    throw new Error('Expecting instance of DOM Element');
-  }
-}
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-/**
- * Marks a component for check (in case of OnPush components) and synchronously
- * performs change detection on the application this component belongs to.
- *
- * @param component Component to {@link ChangeDetectorRef#markForCheck mark for check}.
- *
- * @publicApi
- * @globalApi ng
- */
-
-
-function applyChanges(component) {
-  markDirty(component);
-  getRootComponents(component).forEach(function (rootComponent) {
-    return detectChanges(rootComponent);
-  });
-}
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-/**
- * This file introduces series of globally accessible debug tools
- * to allow for the Angular debugging story to function.
- *
- * To see this in action run the following command:
- *
- *   bazel run --config=ivy
- *   //packages/core/test/bundling/todo:devserver
- *
- *  Then load `localhost:5432` and start using the console tools.
- */
-
-/**
- * This value reflects the property on the window where the dev
- * tools are patched (window.ng).
- * */
-
-
-var GLOBAL_PUBLISH_EXPANDO_KEY = 'ng';
-var _published = false;
-/**
- * Publishes a collection of default debug tools onto`window.ng`.
- *
- * These functions are available globally when Angular is in development
- * mode and are automatically stripped away from prod mode is on.
- */
-
-function publishDefaultGlobalUtils() {
-  if (!_published) {
-    _published = true;
-    publishGlobalUtil('getComponent', getComponent);
-    publishGlobalUtil('getContext', getContext);
-    publishGlobalUtil('getListeners', getListeners);
-    publishGlobalUtil('getOwningComponent', getOwningComponent);
-    publishGlobalUtil('getHostElement', getHostElement);
-    publishGlobalUtil('getInjector', getInjector);
-    publishGlobalUtil('getRootComponents', getRootComponents);
-    publishGlobalUtil('getDirectives', getDirectives);
-    publishGlobalUtil('applyChanges', applyChanges);
-  }
-}
-/**
- * Publishes the given function to `window.ng` so that it can be
- * used from the browser console when an application is not in production.
- */
-
-
-function publishGlobalUtil(name, fn) {
-  if (typeof COMPILED === 'undefined' || !COMPILED) {
-    // Note: we can't export `ng` when using closure enhanced optimization as:
-    // - closure declares globals itself for minified names, which sometimes clobber our `ng` global
-    // - we can't declare a closure extern as the namespace `ng` is already used within Google
-    //   for typings for AngularJS (via `goog.provide('ng....')`).
-    var w = _global;
-    ngDevMode && assertDefined(fn, 'function not defined');
-
-    if (w) {
-      var container = w[GLOBAL_PUBLISH_EXPANDO_KEY];
-
-      if (!container) {
-        container = w[GLOBAL_PUBLISH_EXPANDO_KEY] = {};
-      }
-
-      container[name] = fn;
-    }
-  }
-}
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-
-var ɵ0$b = function ɵ0$b(token, notFoundValue) {
-  throw new Error('NullInjector: Not found: ' + stringifyForError(token));
-}; // TODO: A hack to not pull in the NullInjector from @angular/core.
-
-
-var NULL_INJECTOR$1 = {
-  get: ɵ0$b
+var ELEMENT_MARKER = {
+  marker: 'element'
 };
 /**
- * Bootstraps a Component into an existing host element and returns an instance
- * of the component.
+ * Marks that the next string is comment text.
  *
- * Use this function to bootstrap a component into the DOM tree. Each invocation
- * of this function will create a separate tree of components, injectors and
- * change detection cycles and lifetimes. To dynamically insert a new component
- * into an existing tree such that it shares the same injection, change detection
- * and object lifetime, use {@link ViewContainer#createComponent}.
- *
- * @param componentType Component to bootstrap
- * @param options Optional parameters which control bootstrapping
+ * See `I18nMutateOpCodes` documentation.
  */
 
-function renderComponent$1(componentType
-/* Type as workaround for: Microsoft/TypeScript/issues/4881 */
-) {
-  var opts = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
-  ngDevMode && publishDefaultGlobalUtils();
-  ngDevMode && assertComponentType(componentType);
-  var rendererFactory = opts.rendererFactory || domRendererFactory3;
-  var sanitizer = opts.sanitizer || null;
-  var componentDef = getComponentDef(componentType);
-  if (componentDef.type != componentType) componentDef.type = componentType; // The first index of the first selector is the tag name.
+var COMMENT_MARKER = {
+  marker: 'comment'
+}; // Note: This hack is necessary so we don't erroneously get a circular dependency
+// failure based on types.
 
-  var componentTag = componentDef.selectors[0][0];
-  var hostRenderer = rendererFactory.createRenderer(null, null);
-  var hostRNode = locateHostElement(hostRenderer, opts.host || componentTag, componentDef.encapsulation);
-  var rootFlags = componentDef.onPush ? 64
-  /* Dirty */
-  | 512
-  /* IsRoot */
-  : 16
-  /* CheckAlways */
-  | 512
-  /* IsRoot */
-  ;
-  var rootContext = createRootContext(opts.scheduler, opts.playerHandler);
-  var renderer = rendererFactory.createRenderer(hostRNode, componentDef);
-  var rootTView = createTView(0
-  /* Root */
-  , -1, null, 1, 0, null, null, null, null, null);
-  var rootView = createLView(null, rootTView, rootContext, rootFlags, null, null, rendererFactory, renderer, undefined, opts.injector || null);
-  enterView(rootView, null);
-  var component;
+var unusedValueExportToPlacateAjd$6 = 1;
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
 
-  try {
-    if (rendererFactory.begin) rendererFactory.begin();
-    var componentView = createRootComponentView(hostRNode, componentDef, rootView, rendererFactory, renderer, sanitizer);
-    component = createRootComponent(componentView, componentDef, rootView, rootContext, opts.hostFeatures || null); // create mode pass
+/**
+ * The locale id that the application is currently using (for translations and ICU expressions).
+ * This is the ivy version of `LOCALE_ID` that was defined as an injection token for the view engine
+ * but is now defined as a global value.
+ */
 
-    renderView(rootTView, rootView, null); // update mode pass
+var LOCALE_ID = DEFAULT_LOCALE_ID;
+/**
+ * Sets the locale id that will be used for translations and ICU expressions.
+ * This is the ivy version of `LOCALE_ID` that was defined as an injection token for the view engine
+ * but is now defined as a global value.
+ *
+ * @param localeId
+ */
 
-    refreshView(rootTView, rootView, null, null);
-  } finally {
-    leaveView();
-    if (rendererFactory.end) rendererFactory.end();
+function setLocaleId(localeId) {
+  assertDefined(localeId, "Expected localeId to be defined");
+
+  if (typeof localeId === 'string') {
+    LOCALE_ID = localeId.toLowerCase().replace(/_/g, '-');
   }
-
-  return component;
 }
 /**
- * Creates the root component view and the root component node.
- *
- * @param rNode Render host element.
- * @param def ComponentDef
- * @param rootView The parent view where the host node is stored
- * @param hostRenderer The current renderer
- * @param sanitizer The sanitizer, if provided
- *
- * @returns Component view created
+ * Gets the locale id that will be used for translations and ICU expressions.
+ * This is the ivy version of `LOCALE_ID` that was defined as an injection token for the view engine
+ * but is now defined as a global value.
  */
 
 
-function createRootComponentView(rNode, def, rootView, rendererFactory, hostRenderer, sanitizer) {
-  var tView = rootView[TVIEW];
-  ngDevMode && assertIndexInRange(rootView, 0 + HEADER_OFFSET);
-  rootView[0 + HEADER_OFFSET] = rNode;
-  var tNode = getOrCreateTNode(tView, null, 0, 3
-  /* Element */
-  , null, null);
-  var mergedAttrs = tNode.mergedAttrs = def.hostAttrs;
-
-  if (mergedAttrs !== null) {
-    computeStaticStyling(tNode, mergedAttrs, true);
-
-    if (rNode !== null) {
-      setUpAttributes(hostRenderer, rNode, mergedAttrs);
-
-      if (tNode.classes !== null) {
-        writeDirectClass(hostRenderer, rNode, tNode.classes);
-      }
-
-      if (tNode.styles !== null) {
-        writeDirectStyle(hostRenderer, rNode, tNode.styles);
-      }
-    }
-  }
-
-  var viewRenderer = rendererFactory.createRenderer(rNode, def);
-  var componentView = createLView(rootView, getOrCreateTComponentView(def), null, def.onPush ? 64
-  /* Dirty */
-  : 16
-  /* CheckAlways */
-  , rootView[HEADER_OFFSET], tNode, rendererFactory, viewRenderer, sanitizer);
-
-  if (tView.firstCreatePass) {
-    diPublicInInjector(getOrCreateNodeInjectorForNode(tNode, rootView), tView, def.type);
-    markAsComponentHost(tView, tNode);
-    initTNodeFlags(tNode, rootView.length, 1);
-  }
-
-  addToViewTree(rootView, componentView); // Store component view at node index, with node as the HOST
-
-  return rootView[HEADER_OFFSET] = componentView;
-}
-/**
- * Creates a root component and sets it up with features and host bindings. Shared by
- * renderComponent() and ViewContainerRef.createComponent().
- */
-
-
-function createRootComponent(componentView, componentDef, rootLView, rootContext, hostFeatures) {
-  var tView = rootLView[TVIEW]; // Create directive instance with factory() and store at next index in viewData
-
-  var component = instantiateRootComponent(tView, rootLView, componentDef);
-  rootContext.components.push(component);
-  componentView[CONTEXT] = component;
-  hostFeatures && hostFeatures.forEach(function (feature) {
-    return feature(component, componentDef);
-  }); // We want to generate an empty QueryList for root content queries for backwards
-  // compatibility with ViewEngine.
-
-  if (componentDef.contentQueries) {
-    componentDef.contentQueries(1
-    /* Create */
-    , component, rootLView.length - 1);
-  }
-
-  var rootTNode = getPreviousOrParentTNode();
-
-  if (tView.firstCreatePass && (componentDef.hostBindings !== null || componentDef.hostAttrs !== null)) {
-    var elementIndex = rootTNode.index - HEADER_OFFSET;
-    setSelectedIndex(elementIndex);
-    var rootTView = rootLView[TVIEW];
-    addHostBindingsToExpandoInstructions(rootTView, componentDef);
-    growHostVarsSpace(rootTView, rootLView, componentDef.hostVars);
-    invokeHostBindingsInCreationMode(componentDef, component);
-  }
-
-  return component;
-}
-
-function createRootContext(scheduler, playerHandler) {
-  return {
-    components: [],
-    scheduler: scheduler || defaultScheduler,
-    clean: CLEAN_PROMISE,
-    playerHandler: playerHandler || null,
-    flags: 0
-    /* Empty */
-
-  };
-}
-/**
- * Used to enable lifecycle hooks on the root component.
- *
- * Include this feature when calling `renderComponent` if the root component
- * you are rendering has lifecycle hooks defined. Otherwise, the hooks won't
- * be called properly.
- *
- * Example:
- *
- * ```
- * renderComponent(AppComponent, {hostFeatures: [LifecycleHooksFeature]});
- * ```
- */
-
-
-function LifecycleHooksFeature(component, def) {
-  var rootTView = readPatchedLView(component)[TVIEW];
-  var dirIndex = rootTView.data.length - 1; // TODO(misko): replace `as TNode` with createTNode call. (needs refactoring to lose dep on
-  // LNode).
-
-  registerPostOrderHooks(rootTView, {
-    directiveStart: dirIndex,
-    directiveEnd: dirIndex + 1
-  });
-}
-/**
- * Wait on component until it is rendered.
- *
- * This function returns a `Promise` which is resolved when the component's
- * change detection is executed. This is determined by finding the scheduler
- * associated with the `component`'s render tree and waiting until the scheduler
- * flushes. If nothing is scheduled, the function returns a resolved promise.
- *
- * Example:
- * ```
- * await whenRendered(myComponent);
- * ```
- *
- * @param component Component to wait upon
- * @returns Promise which resolves when the component is rendered.
- */
-
-
-function whenRendered(component) {
-  return getRootContext(component).clean;
+function getLocaleId() {
+  return LOCALE_ID;
 }
 /**
  * @license
@@ -86944,167 +87797,565 @@ function whenRendered(component) {
  */
 
 
-function getSuperType(type) {
-  return Object.getPrototypeOf(type.prototype).constructor;
+var i18nIndexStack = [];
+var i18nIndexStackPointer = -1;
+
+function popI18nIndex() {
+  return i18nIndexStack[i18nIndexStackPointer--];
+}
+
+function pushI18nIndex(index) {
+  i18nIndexStack[++i18nIndexStackPointer] = index;
+}
+
+var changeMask = 0;
+var shiftsCounter = 0;
+
+function setMaskBit(bit) {
+  if (bit) {
+    changeMask = changeMask | 1 << shiftsCounter;
+  }
+
+  shiftsCounter++;
+}
+
+function applyI18n(tView, lView, index) {
+  if (shiftsCounter > 0) {
+    ngDevMode && assertDefined(tView, "tView should be defined");
+    var tI18n = tView.data[index + HEADER_OFFSET];
+    var updateOpCodes;
+    var tIcus = null;
+
+    if (Array.isArray(tI18n)) {
+      updateOpCodes = tI18n;
+    } else {
+      updateOpCodes = tI18n.update;
+      tIcus = tI18n.icus;
+    }
+
+    var bindingsStartIndex = getBindingIndex() - shiftsCounter - 1;
+    applyUpdateOpCodes(tView, tIcus, lView, updateOpCodes, bindingsStartIndex, changeMask); // Reset changeMask & maskBit to default for the next update cycle
+
+    changeMask = 0;
+    shiftsCounter = 0;
+  }
 }
 /**
- * Merges the definition from a super class to a sub class.
- * @param definition The definition that is a SubClass of another directive of component
+ * Apply `I18nMutateOpCodes` OpCodes.
  *
- * @codeGenApi
+ * @param tView Current `TView`
+ * @param rootIndex Pointer to the root (parent) tNode for the i18n.
+ * @param createOpCodes OpCodes to process
+ * @param lView Current `LView`
  */
 
 
-function ɵɵInheritDefinitionFeature(definition) {
-  var superType = getSuperType(definition.type);
-  var shouldInheritFields = true;
-  var inheritanceChain = [definition];
+function applyCreateOpCodes(tView, rootindex, createOpCodes, lView) {
+  var renderer = lView[RENDERER];
+  var currentTNode = null;
+  var previousTNode = null;
+  var visitedNodes = [];
 
-  while (superType) {
-    var superDef = undefined;
+  for (var i = 0; i < createOpCodes.length; i++) {
+    var opCode = createOpCodes[i];
 
-    if (isComponentDef(definition)) {
-      // Don't use getComponentDef/getDirectiveDef. This logic relies on inheritance.
-      superDef = superType.ɵcmp || superType.ɵdir;
+    if (typeof opCode == 'string') {
+      var textRNode = createTextNode(opCode, renderer);
+      var textNodeIndex = createOpCodes[++i];
+      ngDevMode && ngDevMode.rendererCreateTextNode++;
+      previousTNode = currentTNode;
+      currentTNode = createDynamicNodeAtIndex(tView, lView, textNodeIndex, 2
+      /* Element */
+      , textRNode, null);
+      visitedNodes.push(textNodeIndex);
+      setCurrentTNodeAsNotParent();
+    } else if (typeof opCode == 'number') {
+      switch (opCode & 7
+      /* MASK_INSTRUCTION */
+      ) {
+        case 1
+        /* AppendChild */
+        :
+          var destinationNodeIndex = opCode >>> 17
+          /* SHIFT_PARENT */
+          ;
+          var destinationTNode = void 0;
+
+          if (destinationNodeIndex === rootindex) {
+            // If the destination node is `i18nStart`, we don't have a
+            // top-level node and we should use the host node instead
+            destinationTNode = lView[T_HOST];
+          } else {
+            destinationTNode = getTNode(tView, destinationNodeIndex);
+          }
+
+          ngDevMode && assertDefined(currentTNode, "You need to create or select a node before you can insert it into the DOM");
+          previousTNode = appendI18nNode(tView, currentTNode, destinationTNode, previousTNode, lView);
+          break;
+
+        case 0
+        /* Select */
+        :
+          // Negative indices indicate that a given TNode is a sibling node, not a parent node
+          // (see `i18nStartFirstPass` for additional information).
+          var isParent = opCode >= 0; // FIXME(misko): This SHIFT_REF looks suspect as it does not have mask.
+
+          var nodeIndex = (isParent ? opCode : ~opCode) >>> 3
+          /* SHIFT_REF */
+          ;
+          visitedNodes.push(nodeIndex);
+          previousTNode = currentTNode;
+          currentTNode = getTNode(tView, nodeIndex);
+
+          if (currentTNode) {
+            setCurrentTNode(currentTNode, isParent);
+          }
+
+          break;
+
+        case 5
+        /* ElementEnd */
+        :
+          var elementIndex = opCode >>> 3
+          /* SHIFT_REF */
+          ;
+          previousTNode = currentTNode = getTNode(tView, elementIndex);
+          setCurrentTNode(currentTNode, false);
+          break;
+
+        case 4
+        /* Attr */
+        :
+          var elementNodeIndex = opCode >>> 3
+          /* SHIFT_REF */
+          ;
+          var attrName = createOpCodes[++i];
+          var attrValue = createOpCodes[++i]; // This code is used for ICU expressions only, since we don't support
+          // directives/components in ICUs, we don't need to worry about inputs here
+
+          elementAttributeInternal(getTNode(tView, elementNodeIndex), lView, attrName, attrValue, null, null);
+          break;
+
+        default:
+          throw new Error("Unable to determine the type of mutate operation for \"".concat(opCode, "\""));
+      }
     } else {
-      if (superType.ɵcmp) {
-        throw new Error('Directives cannot inherit Components');
-      } // Don't use getComponentDef/getDirectiveDef. This logic relies on inheritance.
+      switch (opCode) {
+        case COMMENT_MARKER:
+          var commentValue = createOpCodes[++i];
+          var commentNodeIndex = createOpCodes[++i];
+          ngDevMode && assertEqual(typeof commentValue, 'string', "Expected \"".concat(commentValue, "\" to be a comment node value"));
+          var commentRNode = renderer.createComment(commentValue);
+          ngDevMode && ngDevMode.rendererCreateComment++;
+          previousTNode = currentTNode;
+          currentTNode = createDynamicNodeAtIndex(tView, lView, commentNodeIndex, 4
+          /* IcuContainer */
+          , commentRNode, null);
+          visitedNodes.push(commentNodeIndex);
+          attachPatchData(commentRNode, lView); // We will add the case nodes later, during the update phase
 
+          setCurrentTNodeAsNotParent();
+          break;
 
-      superDef = superType.ɵdir;
+        case ELEMENT_MARKER:
+          var tagNameValue = createOpCodes[++i];
+          var _elementNodeIndex = createOpCodes[++i];
+          ngDevMode && assertEqual(typeof tagNameValue, 'string', "Expected \"".concat(tagNameValue, "\" to be an element node tag name"));
+          var elementRNode = renderer.createElement(tagNameValue);
+          ngDevMode && ngDevMode.rendererCreateElement++;
+          previousTNode = currentTNode;
+          currentTNode = createDynamicNodeAtIndex(tView, lView, _elementNodeIndex, 2
+          /* Element */
+          , elementRNode, tagNameValue);
+          visitedNodes.push(_elementNodeIndex);
+          break;
+
+        default:
+          throw new Error("Unable to determine the type of mutate operation for \"".concat(opCode, "\""));
+      }
     }
+  }
 
-    if (superDef) {
-      if (shouldInheritFields) {
-        inheritanceChain.push(superDef); // Some fields in the definition may be empty, if there were no values to put in them that
-        // would've justified object creation. Unwrap them if necessary.
-
-        var writeableDef = definition;
-        writeableDef.inputs = maybeUnwrapEmpty(definition.inputs);
-        writeableDef.declaredInputs = maybeUnwrapEmpty(definition.declaredInputs);
-        writeableDef.outputs = maybeUnwrapEmpty(definition.outputs); // Merge hostBindings
-
-        var superHostBindings = superDef.hostBindings;
-        superHostBindings && inheritHostBindings(definition, superHostBindings); // Merge queries
-
-        var superViewQuery = superDef.viewQuery;
-        var superContentQueries = superDef.contentQueries;
-        superViewQuery && inheritViewQuery(definition, superViewQuery);
-        superContentQueries && inheritContentQueries(definition, superContentQueries); // Merge inputs and outputs
-
-        fillProperties(definition.inputs, superDef.inputs);
-        fillProperties(definition.declaredInputs, superDef.declaredInputs);
-        fillProperties(definition.outputs, superDef.outputs); // Merge animations metadata.
-        // If `superDef` is a Component, the `data` field is present (defaults to an empty object).
-
-        if (isComponentDef(superDef) && superDef.data.animation) {
-          // If super def is a Component, the `definition` is also a Component, since Directives can
-          // not inherit Components (we throw an error above and cannot reach this code).
-          var defData = definition.data;
-          defData.animation = (defData.animation || []).concat(superDef.data.animation);
-        }
-      } // Run parent features
+  setCurrentTNodeAsNotParent();
+  return visitedNodes;
+}
+/**
+ * Apply `I18nUpdateOpCodes` OpCodes
+ *
+ * @param tView Current `TView`
+ * @param tIcus If ICUs present than this contains them.
+ * @param lView Current `LView`
+ * @param updateOpCodes OpCodes to process
+ * @param bindingsStartIndex Location of the first `ɵɵi18nApply`
+ * @param changeMask Each bit corresponds to a `ɵɵi18nExp` (Counting backwards from
+ *     `bindingsStartIndex`)
+ */
 
 
-      var features = superDef.features;
+function applyUpdateOpCodes(tView, tIcus, lView, updateOpCodes, bindingsStartIndex, changeMask) {
+  var caseCreated = false;
 
-      if (features) {
-        for (var i = 0; i < features.length; i++) {
-          var feature = features[i];
+  for (var i = 0; i < updateOpCodes.length; i++) {
+    // bit code to check if we should apply the next update
+    var checkBit = updateOpCodes[i]; // Number of opCodes to skip until next set of update codes
 
-          if (feature && feature.ngInherit) {
-            feature(definition);
-          } // If `InheritDefinitionFeature` is a part of the current `superDef`, it means that this
-          // def already has all the necessary information inherited from its super class(es), so we
-          // can stop merging fields from super classes. However we need to iterate through the
-          // prototype chain to look for classes that might contain other "features" (like
-          // NgOnChanges), which we should invoke for the original `definition`. We set the
-          // `shouldInheritFields` flag to indicate that, essentially skipping fields inheritance
-          // logic and only invoking functions from the "features" list.
+    var skipCodes = updateOpCodes[++i];
 
+    if (checkBit & changeMask) {
+      // The value has been updated since last checked
+      var value = '';
 
-          if (feature === ɵɵInheritDefinitionFeature) {
-            shouldInheritFields = false;
+      for (var j = i + 1; j <= i + skipCodes; j++) {
+        var opCode = updateOpCodes[j];
+
+        if (typeof opCode == 'string') {
+          value += opCode;
+        } else if (typeof opCode == 'number') {
+          if (opCode < 0) {
+            // Negative opCode represent `i18nExp` values offset.
+            value += renderStringify(lView[bindingsStartIndex - opCode]);
+          } else {
+            var nodeIndex = opCode >>> 2
+            /* SHIFT_REF */
+            ;
+
+            switch (opCode & 3
+            /* MASK_OPCODE */
+            ) {
+              case 1
+              /* Attr */
+              :
+                var propName = updateOpCodes[++j];
+                var sanitizeFn = updateOpCodes[++j];
+                elementPropertyInternal(tView, getTNode(tView, nodeIndex), lView, propName, value, lView[RENDERER], sanitizeFn, false);
+                break;
+
+              case 0
+              /* Text */
+              :
+                textBindingInternal(lView, nodeIndex, value);
+                break;
+
+              case 2
+              /* IcuSwitch */
+              :
+                caseCreated = applyIcuSwitchCase(tView, tIcus, updateOpCodes[++j], lView, value);
+                break;
+
+              case 3
+              /* IcuUpdate */
+              :
+                applyIcuUpdateCase(tView, tIcus, updateOpCodes[++j], bindingsStartIndex, lView, caseCreated);
+                break;
+            }
           }
         }
       }
     }
 
-    superType = Object.getPrototypeOf(superType);
+    i += skipCodes;
   }
-
-  mergeHostAttrsAcrossInheritance(inheritanceChain);
 }
 /**
- * Merge the `hostAttrs` and `hostVars` from the inherited parent to the base class.
+ * Apply OpCodes associated with updating an existing ICU.
  *
- * @param inheritanceChain A list of `WritableDefs` starting at the top most type and listing
- * sub-types in order. For each type take the `hostAttrs` and `hostVars` and merge it with the child
- * type.
+ * @param tView Current `TView`
+ * @param tIcus ICUs active at this location.
+ * @param tIcuIndex Index into `tIcus` to process.
+ * @param bindingsStartIndex Location of the first `ɵɵi18nApply`
+ * @param lView Current `LView`
+ * @param changeMask Each bit corresponds to a `ɵɵi18nExp` (Counting backwards from
+ *     `bindingsStartIndex`)
  */
 
 
-function mergeHostAttrsAcrossInheritance(inheritanceChain) {
-  var hostVars = 0;
-  var hostAttrs = null; // We process the inheritance order from the base to the leaves here.
+function applyIcuUpdateCase(tView, tIcus, tIcuIndex, bindingsStartIndex, lView, caseCreated) {
+  ngDevMode && assertIndexInRange(tIcus, tIcuIndex);
+  var tIcu = tIcus[tIcuIndex];
+  ngDevMode && assertIndexInRange(lView, tIcu.currentCaseLViewIndex);
+  var activeCaseIndex = lView[tIcu.currentCaseLViewIndex];
 
-  for (var i = inheritanceChain.length - 1; i >= 0; i--) {
-    var def = inheritanceChain[i]; // For each `hostVars`, we need to add the superclass amount.
+  if (activeCaseIndex !== null) {
+    var mask = caseCreated ? -1 : // -1 is same as all bits on, which simulates creation since it marks all bits dirty
+    changeMask;
+    applyUpdateOpCodes(tView, tIcus, lView, tIcu.update[activeCaseIndex], bindingsStartIndex, mask);
+  }
+}
+/**
+ * Apply OpCodes associated with switching a case on ICU.
+ *
+ * This involves tearing down existing case and than building up a new case.
+ *
+ * @param tView Current `TView`
+ * @param tIcus ICUs active at this location.
+ * @param tICuIndex Index into `tIcus` to process.
+ * @param lView Current `LView`
+ * @param value Value of the case to update to.
+ * @returns true if a new case was created (needed so that the update executes regardless of the
+ *     bitmask)
+ */
 
-    def.hostVars = hostVars += def.hostVars; // for each `hostAttrs` we need to merge it with superclass.
 
-    def.hostAttrs = mergeHostAttrs(def.hostAttrs, hostAttrs = mergeHostAttrs(hostAttrs, def.hostAttrs));
+function applyIcuSwitchCase(tView, tIcus, tICuIndex, lView, value) {
+  applyIcuSwitchCaseRemove(tView, tIcus, tICuIndex, lView); // Rebuild a new case for this ICU
+
+  var caseCreated = false;
+  var tIcu = tIcus[tICuIndex];
+  var caseIndex = getCaseIndex(tIcu, value);
+  lView[tIcu.currentCaseLViewIndex] = caseIndex !== -1 ? caseIndex : null;
+
+  if (caseIndex > -1) {
+    // Add the nodes for the new case
+    applyCreateOpCodes(tView, -1, // -1 means we don't have parent node
+    tIcu.create[caseIndex], lView);
+    caseCreated = true;
+  }
+
+  return caseCreated;
+}
+/**
+ * Apply OpCodes associated with tearing down of DOM.
+ *
+ * This involves tearing down existing case and than building up a new case.
+ *
+ * @param tView Current `TView`
+ * @param tIcus ICUs active at this location.
+ * @param tIcuIndex Index into `tIcus` to process.
+ * @param lView Current `LView`
+ * @returns true if a new case was created (needed so that the update executes regardless of the
+ *     bitmask)
+ */
+
+
+function applyIcuSwitchCaseRemove(tView, tIcus, tIcuIndex, lView) {
+  ngDevMode && assertIndexInRange(tIcus, tIcuIndex);
+  var tIcu = tIcus[tIcuIndex];
+  var activeCaseIndex = lView[tIcu.currentCaseLViewIndex];
+
+  if (activeCaseIndex !== null) {
+    var removeCodes = tIcu.remove[activeCaseIndex];
+
+    for (var k = 0; k < removeCodes.length; k++) {
+      var removeOpCode = removeCodes[k];
+      var nodeOrIcuIndex = removeOpCode >>> 3
+      /* SHIFT_REF */
+      ;
+
+      switch (removeOpCode & 7
+      /* MASK_INSTRUCTION */
+      ) {
+        case 3
+        /* Remove */
+        :
+          // FIXME(misko): this comment is wrong!
+          // Remove DOM element, but do *not* mark TNode as detached, since we are
+          // just switching ICU cases (while keeping the same TNode), so a DOM element
+          // representing a new ICU case will be re-created.
+          removeNode(tView, lView, nodeOrIcuIndex,
+          /* markAsDetached */
+          false);
+          break;
+
+        case 6
+        /* RemoveNestedIcu */
+        :
+          applyIcuSwitchCaseRemove(tView, tIcus, nodeOrIcuIndex, lView);
+          break;
+      }
+    }
   }
 }
 
-function maybeUnwrapEmpty(value) {
-  if (value === EMPTY_OBJ) {
-    return {};
-  } else if (value === EMPTY_ARRAY) {
-    return [];
+function appendI18nNode(tView, tNode, parentTNode, previousTNode, lView) {
+  ngDevMode && ngDevMode.rendererMoveNode++;
+  var nextNode = tNode.next;
+
+  if (!previousTNode) {
+    previousTNode = parentTNode;
+  } // Re-organize node tree to put this node in the correct position.
+
+
+  if (previousTNode === parentTNode && tNode !== parentTNode.child) {
+    tNode.next = parentTNode.child; // FIXME(misko): Checking `tNode.parent` is a temporary workaround until we properly
+    // refactor the i18n code in #38707 and this code will be deleted.
+
+    if (tNode.parent === null) {
+      tView.firstChild = tNode;
+    } else {
+      parentTNode.child = tNode;
+    }
+  } else if (previousTNode !== parentTNode && tNode !== previousTNode.next) {
+    tNode.next = previousTNode.next;
+    previousTNode.next = tNode;
   } else {
-    return value;
+    tNode.next = null;
+  }
+
+  if (parentTNode !== lView[T_HOST]) {
+    tNode.parent = parentTNode;
+  } // If tNode was moved around, we might need to fix a broken link.
+
+
+  var cursor = tNode.next;
+
+  while (cursor) {
+    if (cursor.next === tNode) {
+      cursor.next = nextNode;
+    }
+
+    cursor = cursor.next;
+  } // If the placeholder to append is a projection, we need to move the projected nodes instead
+
+
+  if (tNode.type === 1
+  /* Projection */
+  ) {
+      applyProjection(tView, lView, tNode);
+      return tNode;
+    }
+
+  appendChild(tView, lView, getNativeByTNode(tNode, lView), tNode);
+  var slotValue = lView[tNode.index];
+
+  if (tNode.type !== 0
+  /* Container */
+  && isLContainer(slotValue)) {
+    // Nodes that inject ViewContainerRef also have a comment node that should be moved
+    appendChild(tView, lView, slotValue[NATIVE], tNode);
+  }
+
+  return tNode;
+}
+/**
+ * See `i18nEnd` above.
+ */
+
+
+function i18nEndFirstPass(tView, lView) {
+  ngDevMode && assertEqual(getBindingIndex(), tView.bindingStartIndex, 'i18nEnd should be called before any binding');
+  var rootIndex = popI18nIndex();
+  var tI18n = tView.data[rootIndex + HEADER_OFFSET];
+  ngDevMode && assertDefined(tI18n, "You should call i18nStart before i18nEnd"); // Find the last node that was added before `i18nEnd`
+
+  var lastCreatedNode = getCurrentTNode(); // Read the instructions to insert/move/remove DOM elements
+
+  var visitedNodes = applyCreateOpCodes(tView, rootIndex, tI18n.create, lView); // Remove deleted nodes
+
+  var index = rootIndex + 1;
+
+  while (lastCreatedNode !== null && index <= lastCreatedNode.index - HEADER_OFFSET) {
+    if (visitedNodes.indexOf(index) === -1) {
+      removeNode(tView, lView, index,
+      /* markAsDetached */
+      true);
+    } // Check if an element has any local refs and skip them
+
+
+    var tNode = getTNode(tView, index);
+
+    if (tNode && (tNode.type === 0
+    /* Container */
+    || tNode.type === 2
+    /* Element */
+    || tNode.type === 3
+    /* ElementContainer */
+    ) && tNode.localNames !== null) {
+      // Divide by 2 to get the number of local refs,
+      // since they are stored as an array that also includes directive indexes,
+      // i.e. ["localRef", directiveIndex, ...]
+      index += tNode.localNames.length >> 1;
+    }
+
+    index++;
   }
 }
 
-function inheritViewQuery(definition, superViewQuery) {
-  var prevViewQuery = definition.viewQuery;
+function removeNode(tView, lView, index, markAsDetached) {
+  var removedPhTNode = getTNode(tView, index);
+  var removedPhRNode = getNativeByIndex(index, lView);
 
-  if (prevViewQuery) {
-    definition.viewQuery = function (rf, ctx) {
-      superViewQuery(rf, ctx);
-      prevViewQuery(rf, ctx);
-    };
-  } else {
-    definition.viewQuery = superViewQuery;
+  if (removedPhRNode) {
+    nativeRemoveNode(lView[RENDERER], removedPhRNode);
   }
+
+  var slotValue = load(lView, index);
+
+  if (isLContainer(slotValue)) {
+    var lContainer = slotValue;
+
+    if (removedPhTNode.type !== 0
+    /* Container */
+    ) {
+        nativeRemoveNode(lView[RENDERER], lContainer[NATIVE]);
+      }
+  }
+
+  if (markAsDetached && removedPhTNode) {
+    // Define this node as detached to avoid projecting it later
+    removedPhTNode.flags |= 64
+    /* isDetached */
+    ;
+  }
+
+  ngDevMode && ngDevMode.rendererRemoveNode++;
 }
+/**
+ * Creates and stores the dynamic TNode, and unhooks it from the tree for now.
+ */
 
-function inheritContentQueries(definition, superContentQueries) {
-  var prevContentQueries = definition.contentQueries;
 
-  if (prevContentQueries) {
-    definition.contentQueries = function (rf, ctx, directiveIndex) {
-      superContentQueries(rf, ctx, directiveIndex);
-      prevContentQueries(rf, ctx, directiveIndex);
-    };
-  } else {
-    definition.contentQueries = superContentQueries;
+function createDynamicNodeAtIndex(tView, lView, index, type, native, name) {
+  var currentTNode = getCurrentTNode();
+  ngDevMode && assertIndexInRange(lView, index + HEADER_OFFSET);
+  lView[index + HEADER_OFFSET] = native; // FIXME(misko): Why does this create A TNode??? I would not expect this to be here.
+
+  var tNode = getOrCreateTNode(tView, index, type, name, null); // We are creating a dynamic node, the previous tNode might not be pointing at this node.
+  // We will link ourselves into the tree later with `appendI18nNode`.
+
+  if (currentTNode && currentTNode.next === tNode) {
+    currentTNode.next = null;
   }
+
+  return tNode;
 }
+/**
+ * Returns the index of the current case of an ICU expression depending on the main binding value
+ *
+ * @param icuExpression
+ * @param bindingValue The value of the main binding used by this ICU expression
+ */
 
-function inheritHostBindings(definition, superHostBindings) {
-  var prevHostBindings = definition.hostBindings;
 
-  if (prevHostBindings) {
-    definition.hostBindings = function (rf, ctx) {
-      superHostBindings(rf, ctx);
-      prevHostBindings(rf, ctx);
-    };
-  } else {
-    definition.hostBindings = superHostBindings;
+function getCaseIndex(icuExpression, bindingValue) {
+  var index = icuExpression.cases.indexOf(bindingValue);
+
+  if (index === -1) {
+    switch (icuExpression.type) {
+      case 1
+      /* plural */
+      :
+        {
+          var resolvedCase = getPluralCase(bindingValue, getLocaleId());
+          index = icuExpression.cases.indexOf(resolvedCase);
+
+          if (index === -1 && resolvedCase !== 'other') {
+            index = icuExpression.cases.indexOf('other');
+          }
+
+          break;
+        }
+
+      case 0
+      /* select */
+      :
+        {
+          index = icuExpression.cases.indexOf('other');
+          break;
+        }
+    }
   }
+
+  return index;
 }
 /**
  * @license
@@ -87115,89 +88366,1362 @@ function inheritHostBindings(definition, superHostBindings) {
  */
 
 /**
- * Fields which exist on either directive or component definitions, and need to be copied from
- * parent to child classes by the `ɵɵCopyDefinitionFeature`.
+ * Converts `I18nUpdateOpCodes` array into a human readable format.
+ *
+ * This function is attached to the `I18nUpdateOpCodes.debug` property if `ngDevMode` is enabled.
+ * This function provides a human readable view of the opcodes. This is useful when debugging the
+ * application as well as writing more readable tests.
+ *
+ * @param this `I18nUpdateOpCodes` if attached as a method.
+ * @param opcodes `I18nUpdateOpCodes` if invoked as a function.
  */
 
 
-var COPY_DIRECTIVE_FIELDS = [// The child class should use the providers of its parent.
-'providersResolver'];
+function i18nUpdateOpCodesToString(opcodes) {
+  var parser = new OpCodeParser(opcodes || (Array.isArray(this) ? this : []));
+  var lines = [];
+
+  function consumeOpCode(value) {
+    var ref = value >>> 2
+    /* SHIFT_REF */
+    ;
+    var opCode = value & 3
+    /* MASK_OPCODE */
+    ;
+
+    switch (opCode) {
+      case 0
+      /* Text */
+      :
+        return "(lView[".concat(ref, "] as Text).textContent = $$$");
+
+      case 1
+      /* Attr */
+      :
+        var attrName = parser.consumeString();
+        var sanitizationFn = parser.consumeFunction();
+
+        var _value = sanitizationFn ? "(".concat(sanitizationFn, ")($$$)") : '$$$';
+
+        return "(lView[".concat(ref, "] as Element).setAttribute('").concat(attrName, "', ").concat(_value, ")");
+
+      case 2
+      /* IcuSwitch */
+      :
+        return "icuSwitchCase(lView[".concat(ref, "] as Comment, ").concat(parser.consumeNumber(), ", $$$)");
+
+      case 3
+      /* IcuUpdate */
+      :
+        return "icuUpdateCase(lView[".concat(ref, "] as Comment, ").concat(parser.consumeNumber(), ")");
+    }
+
+    throw new Error('unexpected OpCode');
+  }
+
+  while (parser.hasMore()) {
+    var mask = parser.consumeNumber();
+    var size = parser.consumeNumber();
+    var end = parser.i + size;
+    var statements = [];
+    var statement = '';
+
+    while (parser.i < end) {
+      var value = parser.consumeNumberOrString();
+
+      if (typeof value === 'string') {
+        statement += value;
+      } else if (value < 0) {
+        // Negative numbers are ref indexes
+        statement += '${lView[' + (0 - value) + ']}';
+      } else {
+        // Positive numbers are operations.
+        var opCodeText = consumeOpCode(value);
+        statements.push(opCodeText.replace('$$$', '`' + statement + '`') + ';');
+        statement = '';
+      }
+    }
+
+    lines.push("if (mask & 0b".concat(mask.toString(2), ") { ").concat(statements.join(' '), " }"));
+  }
+
+  return lines;
+}
 /**
- * Fields which exist only on component definitions, and need to be copied from parent to child
- * classes by the `ɵɵCopyDefinitionFeature`.
+ * Converts `I18nMutableOpCodes` array into a human readable format.
  *
- * The type here allows any field of `ComponentDef` which is not also a property of `DirectiveDef`,
- * since those should go in `COPY_DIRECTIVE_FIELDS` above.
+ * This function is attached to the `I18nMutableOpCodes.debug` if `ngDevMode` is enabled. This
+ * function provides a human readable view of the opcodes. This is useful when debugging the
+ * application as well as writing more readable tests.
+ *
+ * @param this `I18nMutableOpCodes` if attached as a method.
+ * @param opcodes `I18nMutableOpCodes` if invoked as a function.
  */
 
-var COPY_COMPONENT_FIELDS = [// The child class should use the template function of its parent, including all template
-// semantics.
-'template', 'decls', 'consts', 'vars', 'onPush', 'ngContentSelectors', // The child class should use the CSS styles of its parent, including all styling semantics.
-'styles', 'encapsulation', // The child class should be checked by the runtime in the same way as its parent.
-'schemas'];
+
+function i18nMutateOpCodesToString(opcodes) {
+  var parser = new OpCodeParser(opcodes || (Array.isArray(this) ? this : []));
+  var lines = [];
+
+  function consumeOpCode(opCode) {
+    var parent = getParentFromI18nMutateOpCode(opCode);
+    var ref = getRefFromI18nMutateOpCode(opCode);
+
+    switch (getInstructionFromI18nMutateOpCode(opCode)) {
+      case 0
+      /* Select */
+      :
+        lastRef = ref;
+        return '';
+
+      case 1
+      /* AppendChild */
+      :
+        return "(lView[".concat(parent, "] as Element).appendChild(lView[").concat(lastRef, "])");
+
+      case 3
+      /* Remove */
+      :
+        return "(lView[".concat(parent, "] as Element).remove(lView[").concat(ref, "])");
+
+      case 4
+      /* Attr */
+      :
+        return "(lView[".concat(ref, "] as Element).setAttribute(\"").concat(parser.consumeString(), "\", \"").concat(parser.consumeString(), "\")");
+
+      case 5
+      /* ElementEnd */
+      :
+        return "setCurrentTNode(tView.data[".concat(ref, "] as TNode)");
+
+      case 6
+      /* RemoveNestedIcu */
+      :
+        return "removeNestedICU(".concat(ref, ")");
+    }
+
+    throw new Error('Unexpected OpCode');
+  }
+
+  var lastRef = -1;
+
+  while (parser.hasMore()) {
+    var value = parser.consumeNumberStringOrMarker();
+
+    if (value === COMMENT_MARKER) {
+      var text = parser.consumeString();
+      lastRef = parser.consumeNumber();
+      lines.push("lView[".concat(lastRef, "] = document.createComment(\"").concat(text, "\")"));
+    } else if (value === ELEMENT_MARKER) {
+      var _text = parser.consumeString();
+
+      lastRef = parser.consumeNumber();
+      lines.push("lView[".concat(lastRef, "] = document.createElement(\"").concat(_text, "\")"));
+    } else if (typeof value === 'string') {
+      lastRef = parser.consumeNumber();
+      lines.push("lView[".concat(lastRef, "] = document.createTextNode(\"").concat(value, "\")"));
+    } else if (typeof value === 'number') {
+      var line = consumeOpCode(value);
+      line && lines.push(line);
+    } else {
+      throw new Error('Unexpected value');
+    }
+  }
+
+  return lines;
+}
+
+var OpCodeParser = /*#__PURE__*/function () {
+  function OpCodeParser(codes) {
+    Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__["default"])(this, OpCodeParser);
+
+    this.i = 0;
+    this.codes = codes;
+  }
+
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_11__["default"])(OpCodeParser, [{
+    key: "hasMore",
+    value: function hasMore() {
+      return this.i < this.codes.length;
+    }
+  }, {
+    key: "consumeNumber",
+    value: function consumeNumber() {
+      var value = this.codes[this.i++];
+      assertNumber(value, 'expecting number in OpCode');
+      return value;
+    }
+  }, {
+    key: "consumeString",
+    value: function consumeString() {
+      var value = this.codes[this.i++];
+      assertString(value, 'expecting string in OpCode');
+      return value;
+    }
+  }, {
+    key: "consumeFunction",
+    value: function consumeFunction() {
+      var value = this.codes[this.i++];
+
+      if (value === null || typeof value === 'function') {
+        return value;
+      }
+
+      throw new Error('expecting function in OpCode');
+    }
+  }, {
+    key: "consumeNumberOrString",
+    value: function consumeNumberOrString() {
+      var value = this.codes[this.i++];
+
+      if (typeof value === 'string') {
+        return value;
+      }
+
+      assertNumber(value, 'expecting number or string in OpCode');
+      return value;
+    }
+  }, {
+    key: "consumeNumberStringOrMarker",
+    value: function consumeNumberStringOrMarker() {
+      var value = this.codes[this.i++];
+
+      if (typeof value === 'string' || typeof value === 'number' || value == COMMENT_MARKER || value == ELEMENT_MARKER) {
+        return value;
+      }
+
+      assertNumber(value, 'expecting number, string, COMMENT_MARKER or ELEMENT_MARKER in OpCode');
+      return value;
+    }
+  }]);
+
+  return OpCodeParser;
+}();
 /**
- * Copies the fields not handled by the `ɵɵInheritDefinitionFeature` from the supertype of a
- * definition.
+ * @license
+ * Copyright Google LLC All Rights Reserved.
  *
- * This exists primarily to support ngcc migration of an existing View Engine pattern, where an
- * entire decorator is inherited from a parent to a child class. When ngcc detects this case, it
- * generates a skeleton definition on the child class, and applies this feature.
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
+
+var BINDING_REGEXP = /�(\d+):?\d*�/gi;
+var ICU_REGEXP = /({\s*�\d+:?\d*�\s*,\s*\S{6}\s*,[\s\S]*})/gi;
+var NESTED_ICU = /�(\d+)�/;
+var ICU_BLOCK_REGEXP = /^\s*(�\d+:?\d*�)\s*,\s*(select|plural)\s*,/; // Count for the number of vars that will be allocated for each i18n block.
+// It is global because this is used in multiple functions that include loops and recursive calls.
+// This is reset to 0 when `i18nStartFirstPass` is called.
+
+var i18nVarsCount;
+var parentIndexStack = [];
+var MARKER = "\uFFFD";
+var SUBTEMPLATE_REGEXP = /�\/?\*(\d+:\d+)�/gi;
+var PH_REGEXP = /�(\/?[#*!]\d+):?\d*�/gi;
+/**
+ * Angular Dart introduced &ngsp; as a placeholder for non-removable space, see:
+ * https://github.com/dart-lang/angular/blob/0bb611387d29d65b5af7f9d2515ab571fd3fbee4/_tests/test/compiler/preserve_whitespace_test.dart#L25-L32
+ * In Angular Dart &ngsp; is converted to the 0xE500 PUA (Private Use Areas) unicode character
+ * and later on replaced by a space. We are re-implementing the same idea here, since translations
+ * might contain this special character.
+ */
+
+var NGSP_UNICODE_REGEXP = /\uE500/g;
+
+function replaceNgsp(value) {
+  return value.replace(NGSP_UNICODE_REGEXP, ' ');
+}
+/**
+ * See `i18nStart` above.
+ */
+
+
+function i18nStartFirstPass(lView, tView, index, message, subTemplateIndex) {
+  var startIndex = tView.blueprint.length - HEADER_OFFSET;
+  i18nVarsCount = 0;
+  var currentTNode = getCurrentTNode();
+  var parentTNode = isCurrentTNodeParent() ? currentTNode : currentTNode && currentTNode.parent;
+  var parentIndex = parentTNode && parentTNode !== lView[T_HOST] ? parentTNode.index - HEADER_OFFSET : index;
+  var parentIndexPointer = 0;
+  parentIndexStack[parentIndexPointer] = parentIndex;
+  var createOpCodes = [];
+
+  if (ngDevMode) {
+    attachDebugGetter(createOpCodes, i18nMutateOpCodesToString);
+  } // If the previous node wasn't the direct parent then we have a translation without top level
+  // element and we need to keep a reference of the previous element if there is one. We should also
+  // keep track whether an element was a parent node or not, so that the logic that consumes
+  // the generated `I18nMutateOpCode`s can leverage this information to properly set TNode state
+  // (whether it's a parent or sibling).
+
+
+  if (index > 0 && currentTNode !== parentTNode) {
+    var previousTNodeIndex = currentTNode.index - HEADER_OFFSET; // If current TNode is a sibling node, encode it using a negative index. This information is
+    // required when the `Select` action is processed (see the `readCreateOpCodes` function).
+
+    if (!isCurrentTNodeParent()) {
+      previousTNodeIndex = ~previousTNodeIndex;
+    } // Create an OpCode to select the previous TNode
+
+
+    createOpCodes.push(previousTNodeIndex << 3
+    /* SHIFT_REF */
+    | 0
+    /* Select */
+    );
+  }
+
+  var updateOpCodes = [];
+
+  if (ngDevMode) {
+    attachDebugGetter(updateOpCodes, i18nUpdateOpCodesToString);
+  }
+
+  var icuExpressions = [];
+
+  if (message === '' && isRootTemplateMessage(subTemplateIndex)) {
+    // If top level translation is an empty string, do not invoke additional processing
+    // and just create op codes for empty text node instead.
+    createOpCodes.push(message, allocNodeIndex(startIndex), parentIndex << 17
+    /* SHIFT_PARENT */
+    | 1
+    /* AppendChild */
+    );
+  } else {
+    var templateTranslation = getTranslationForTemplate(message, subTemplateIndex);
+    var msgParts = replaceNgsp(templateTranslation).split(PH_REGEXP);
+
+    for (var i = 0; i < msgParts.length; i++) {
+      var value = msgParts[i];
+
+      if (i & 1) {
+        // Odd indexes are placeholders (elements and sub-templates)
+        if (value.charAt(0) === '/') {
+          // It is a closing tag
+          if (value.charAt(1) === "#"
+          /* ELEMENT */
+          ) {
+              var phIndex = parseInt(value.substr(2), 10);
+              parentIndex = parentIndexStack[--parentIndexPointer];
+              createOpCodes.push(phIndex << 3
+              /* SHIFT_REF */
+              | 5
+              /* ElementEnd */
+              );
+            }
+        } else {
+          var _phIndex = parseInt(value.substr(1), 10);
+
+          var isElement = value.charAt(0) === "#"
+          /* ELEMENT */
+          ; // The value represents a placeholder that we move to the designated index.
+          // Note: positive indicies indicate that a TNode with a given index should also be marked
+          // as parent while executing `Select` instruction.
+
+          createOpCodes.push((isElement ? _phIndex : ~_phIndex) << 3
+          /* SHIFT_REF */
+          | 0
+          /* Select */
+          , parentIndex << 17
+          /* SHIFT_PARENT */
+          | 1
+          /* AppendChild */
+          );
+
+          if (isElement) {
+            parentIndexStack[++parentIndexPointer] = parentIndex = _phIndex;
+          }
+        }
+      } else {
+        // Even indexes are text (including bindings & ICU expressions)
+        var parts = extractParts(value);
+
+        for (var j = 0; j < parts.length; j++) {
+          if (j & 1) {
+            // Odd indexes are ICU expressions
+            var icuExpression = parts[j]; // Verify that ICU expression has the right shape. Translations might contain invalid
+            // constructions (while original messages were correct), so ICU parsing at runtime may
+            // not succeed (thus `icuExpression` remains a string).
+
+            if (typeof icuExpression !== 'object') {
+              throw new Error("Unable to parse ICU expression in \"".concat(templateTranslation, "\" message."));
+            } // Create the comment node that will anchor the ICU expression
+
+
+            var icuNodeIndex = allocNodeIndex(startIndex);
+            createOpCodes.push(COMMENT_MARKER, ngDevMode ? "ICU ".concat(icuNodeIndex) : '', icuNodeIndex, parentIndex << 17
+            /* SHIFT_PARENT */
+            | 1
+            /* AppendChild */
+            ); // Update codes for the ICU expression
+
+            var mask = getBindingMask(icuExpression);
+            icuStart(icuExpressions, icuExpression, icuNodeIndex, icuNodeIndex); // Since this is recursive, the last TIcu that was pushed is the one we want
+
+            var tIcuIndex = icuExpressions.length - 1;
+            updateOpCodes.push(toMaskBit(icuExpression.mainBinding), // mask of the main binding
+            3, // skip 3 opCodes if not changed
+            -1 - icuExpression.mainBinding, icuNodeIndex << 2
+            /* SHIFT_REF */
+            | 2
+            /* IcuSwitch */
+            , tIcuIndex, mask, // mask of all the bindings of this ICU expression
+            2, // skip 2 opCodes if not changed
+            icuNodeIndex << 2
+            /* SHIFT_REF */
+            | 3
+            /* IcuUpdate */
+            , tIcuIndex);
+          } else if (parts[j] !== '') {
+            var text = parts[j]; // Even indexes are text (including bindings)
+
+            var hasBinding = text.match(BINDING_REGEXP); // Create text nodes
+
+            var textNodeIndex = allocNodeIndex(startIndex);
+            createOpCodes.push( // If there is a binding, the value will be set during update
+            hasBinding ? '' : text, textNodeIndex, parentIndex << 17
+            /* SHIFT_PARENT */
+            | 1
+            /* AppendChild */
+            );
+
+            if (hasBinding) {
+              addAllToArray(generateBindingUpdateOpCodes(text, textNodeIndex), updateOpCodes);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  if (i18nVarsCount > 0) {
+    allocExpando(tView, lView, i18nVarsCount);
+  } // NOTE: local var needed to properly assert the type of `TI18n`.
+
+
+  var tI18n = {
+    vars: i18nVarsCount,
+    create: createOpCodes,
+    update: updateOpCodes,
+    icus: icuExpressions.length ? icuExpressions : null
+  };
+  tView.data[index + HEADER_OFFSET] = tI18n;
+}
+/**
+ * See `i18nAttributes` above.
+ */
+
+
+function i18nAttributesFirstPass(lView, tView, index, values) {
+  var previousElement = getCurrentTNode();
+  var previousElementIndex = previousElement.index - HEADER_OFFSET;
+  var updateOpCodes = [];
+
+  if (ngDevMode) {
+    attachDebugGetter(updateOpCodes, i18nUpdateOpCodesToString);
+  }
+
+  for (var i = 0; i < values.length; i += 2) {
+    var attrName = values[i];
+    var message = values[i + 1];
+    var parts = message.split(ICU_REGEXP);
+
+    for (var j = 0; j < parts.length; j++) {
+      var value = parts[j];
+
+      if (j & 1) {
+        // Odd indexes are ICU expressions
+        // TODO(ocombe): support ICU expressions in attributes
+        throw new Error('ICU expressions are not yet supported in attributes');
+      } else if (value !== '') {
+        // Even indexes are text (including bindings)
+        var hasBinding = !!value.match(BINDING_REGEXP);
+
+        if (hasBinding) {
+          if (tView.firstCreatePass && tView.data[index + HEADER_OFFSET] === null) {
+            addAllToArray(generateBindingUpdateOpCodes(value, previousElementIndex, attrName), updateOpCodes);
+          }
+        } else {
+          var tNode = getTNode(tView, previousElementIndex); // Set attributes for Elements only, for other types (like ElementContainer),
+          // only set inputs below
+
+          if (tNode.type === 2
+          /* Element */
+          ) {
+              elementAttributeInternal(tNode, lView, attrName, value, null, null);
+            } // Check if that attribute is a directive input
+
+
+          var dataValue = tNode.inputs !== null && tNode.inputs[attrName];
+
+          if (dataValue) {
+            setInputsForProperty(tView, lView, dataValue, attrName, value);
+
+            if (ngDevMode) {
+              var element = getNativeByIndex(previousElementIndex, lView);
+              setNgReflectProperties(lView, element, tNode.type, dataValue, value);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  if (tView.firstCreatePass && tView.data[index + HEADER_OFFSET] === null) {
+    tView.data[index + HEADER_OFFSET] = updateOpCodes;
+  }
+}
+/**
+ * Generate the OpCodes to update the bindings of a string.
  *
- * The `ɵɵCopyDefinitionFeature` then copies any needed fields from the parent class' definition,
- * including things like the component template function.
+ * @param str The string containing the bindings.
+ * @param destinationNode Index of the destination node which will receive the binding.
+ * @param attrName Name of the attribute, if the string belongs to an attribute.
+ * @param sanitizeFn Sanitization function used to sanitize the string after update, if necessary.
+ */
+
+
+function generateBindingUpdateOpCodes(str, destinationNode, attrName) {
+  var sanitizeFn = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : null;
+  var updateOpCodes = [null, null]; // Alloc space for mask and size
+
+  if (ngDevMode) {
+    attachDebugGetter(updateOpCodes, i18nUpdateOpCodesToString);
+  }
+
+  var textParts = str.split(BINDING_REGEXP);
+  var mask = 0;
+
+  for (var j = 0; j < textParts.length; j++) {
+    var textValue = textParts[j];
+
+    if (j & 1) {
+      // Odd indexes are bindings
+      var bindingIndex = parseInt(textValue, 10);
+      updateOpCodes.push(-1 - bindingIndex);
+      mask = mask | toMaskBit(bindingIndex);
+    } else if (textValue !== '') {
+      // Even indexes are text
+      updateOpCodes.push(textValue);
+    }
+  }
+
+  updateOpCodes.push(destinationNode << 2
+  /* SHIFT_REF */
+  | (attrName ? 1
+  /* Attr */
+  : 0
+  /* Text */
+  ));
+
+  if (attrName) {
+    updateOpCodes.push(attrName, sanitizeFn);
+  }
+
+  updateOpCodes[0] = mask;
+  updateOpCodes[1] = updateOpCodes.length - 2;
+  return updateOpCodes;
+}
+
+function getBindingMask(icuExpression) {
+  var mask = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 0;
+  mask = mask | toMaskBit(icuExpression.mainBinding);
+  var match;
+
+  for (var i = 0; i < icuExpression.values.length; i++) {
+    var valueArr = icuExpression.values[i];
+
+    for (var j = 0; j < valueArr.length; j++) {
+      var value = valueArr[j];
+
+      if (typeof value === 'string') {
+        while (match = BINDING_REGEXP.exec(value)) {
+          mask = mask | toMaskBit(parseInt(match[1], 10));
+        }
+      } else {
+        mask = getBindingMask(value, mask);
+      }
+    }
+  }
+
+  return mask;
+}
+
+function allocNodeIndex(startIndex) {
+  return startIndex + i18nVarsCount++;
+}
+/**
+ * Convert binding index to mask bit.
  *
- * @param definition The definition of a child class which inherits from a parent class with its
- * own definition.
+ * Each index represents a single bit on the bit-mask. Because bit-mask only has 32 bits, we make
+ * the 32nd bit share all masks for all bindings higher than 32. Since it is extremely rare to have
+ * more than 32 bindings this will be hit very rarely. The downside of hitting this corner case is
+ * that we will execute binding code more often than necessary. (penalty of performance)
+ */
+
+
+function toMaskBit(bindingIndex) {
+  return 1 << Math.min(bindingIndex, 31);
+}
+
+function isRootTemplateMessage(subTemplateIndex) {
+  return subTemplateIndex === undefined;
+}
+/**
+ * Removes everything inside the sub-templates of a message.
+ */
+
+
+function removeInnerTemplateTranslation(message) {
+  var match;
+  var res = '';
+  var index = 0;
+  var inTemplate = false;
+  var tagMatched;
+
+  while ((match = SUBTEMPLATE_REGEXP.exec(message)) !== null) {
+    if (!inTemplate) {
+      res += message.substring(index, match.index + match[0].length);
+      tagMatched = match[1];
+      inTemplate = true;
+    } else {
+      if (match[0] === "".concat(MARKER, "/*").concat(tagMatched).concat(MARKER)) {
+        index = match.index;
+        inTemplate = false;
+      }
+    }
+  }
+
+  ngDevMode && assertEqual(inTemplate, false, "Tag mismatch: unable to find the end of the sub-template in the translation \"".concat(message, "\""));
+  res += message.substr(index);
+  return res;
+}
+/**
+ * Extracts a part of a message and removes the rest.
+ *
+ * This method is used for extracting a part of the message associated with a template. A translated
+ * message can span multiple templates.
+ *
+ * Example:
+ * ```
+ * <div i18n>Translate <span *ngIf>me</span>!</div>
+ * ```
+ *
+ * @param message The message to crop
+ * @param subTemplateIndex Index of the sub-template to extract. If undefined it returns the
+ * external template and removes all sub-templates.
+ */
+
+
+function getTranslationForTemplate(message, subTemplateIndex) {
+  if (isRootTemplateMessage(subTemplateIndex)) {
+    // We want the root template message, ignore all sub-templates
+    return removeInnerTemplateTranslation(message);
+  } else {
+    // We want a specific sub-template
+    var start = message.indexOf(":".concat(subTemplateIndex).concat(MARKER)) + 2 + subTemplateIndex.toString().length;
+    var end = message.search(new RegExp("".concat(MARKER, "\\/\\*\\d+:").concat(subTemplateIndex).concat(MARKER)));
+    return removeInnerTemplateTranslation(message.substring(start, end));
+  }
+}
+/**
+ * Generate the OpCodes for ICU expressions.
+ *
+ * @param tIcus
+ * @param icuExpression
+ * @param startIndex
+ * @param expandoStartIndex
+ */
+
+
+function icuStart(tIcus, icuExpression, startIndex, expandoStartIndex) {
+  var createCodes = [];
+  var removeCodes = [];
+  var updateCodes = [];
+  var vars = [];
+  var childIcus = [];
+  var values = icuExpression.values;
+
+  for (var i = 0; i < values.length; i++) {
+    // Each value is an array of strings & other ICU expressions
+    var valueArr = values[i];
+    var nestedIcus = [];
+
+    for (var j = 0; j < valueArr.length; j++) {
+      var value = valueArr[j];
+
+      if (typeof value !== 'string') {
+        // It is an nested ICU expression
+        var icuIndex = nestedIcus.push(value) - 1; // Replace nested ICU expression by a comment node
+
+        valueArr[j] = "<!--\uFFFD".concat(icuIndex, "\uFFFD-->");
+      }
+    }
+
+    var icuCase = parseIcuCase(valueArr.join(''), startIndex, nestedIcus, tIcus, expandoStartIndex);
+    createCodes.push(icuCase.create);
+    removeCodes.push(icuCase.remove);
+    updateCodes.push(icuCase.update);
+    vars.push(icuCase.vars);
+    childIcus.push(icuCase.childIcus);
+  }
+
+  var tIcu = {
+    type: icuExpression.type,
+    vars: vars,
+    currentCaseLViewIndex: HEADER_OFFSET + expandoStartIndex // expandoStartIndex does not include the header so add it.
+    + 1,
+    childIcus: childIcus,
+    cases: icuExpression.cases,
+    create: createCodes,
+    remove: removeCodes,
+    update: updateCodes
+  };
+  tIcus.push(tIcu); // Adding the maximum possible of vars needed (based on the cases with the most vars)
+
+  i18nVarsCount += Math.max.apply(Math, vars);
+}
+/**
+ * Parses text containing an ICU expression and produces a JSON object for it.
+ * Original code from closure library, modified for Angular.
+ *
+ * @param pattern Text containing an ICU expression that needs to be parsed.
+ *
+ */
+
+
+function parseICUBlock(pattern) {
+  var cases = [];
+  var values = [];
+  var icuType = 1
+  /* plural */
+  ;
+  var mainBinding = 0;
+  pattern = pattern.replace(ICU_BLOCK_REGEXP, function (str, binding, type) {
+    if (type === 'select') {
+      icuType = 0
+      /* select */
+      ;
+    } else {
+      icuType = 1
+      /* plural */
+      ;
+    }
+
+    mainBinding = parseInt(binding.substr(1), 10);
+    return '';
+  });
+  var parts = extractParts(pattern); // Looking for (key block)+ sequence. One of the keys has to be "other".
+
+  for (var pos = 0; pos < parts.length;) {
+    var key = parts[pos++].trim();
+
+    if (icuType === 1
+    /* plural */
+    ) {
+        // Key can be "=x", we just want "x"
+        key = key.replace(/\s*(?:=)?(\w+)\s*/, '$1');
+      }
+
+    if (key.length) {
+      cases.push(key);
+    }
+
+    var blocks = extractParts(parts[pos++]);
+
+    if (cases.length > values.length) {
+      values.push(blocks);
+    }
+  } // TODO(ocombe): support ICU expressions in attributes, see #21615
+
+
+  return {
+    type: icuType,
+    mainBinding: mainBinding,
+    cases: cases,
+    values: values
+  };
+}
+/**
+ * Transforms a string template into an HTML template and a list of instructions used to update
+ * attributes or nodes that contain bindings.
+ *
+ * @param unsafeHtml The string to parse
+ * @param parentIndex
+ * @param nestedIcus
+ * @param tIcus
+ * @param expandoStartIndex
+ */
+
+
+function parseIcuCase(unsafeHtml, parentIndex, nestedIcus, tIcus, expandoStartIndex) {
+  var inertBodyHelper = getInertBodyHelper(getDocument());
+  var inertBodyElement = inertBodyHelper.getInertBodyElement(unsafeHtml);
+
+  if (!inertBodyElement) {
+    throw new Error('Unable to generate inert body element');
+  }
+
+  var wrapper = getTemplateContent(inertBodyElement) || inertBodyElement;
+  var opCodes = {
+    vars: 1,
+    childIcus: [],
+    create: [],
+    remove: [],
+    update: []
+  };
+
+  if (ngDevMode) {
+    attachDebugGetter(opCodes.create, i18nMutateOpCodesToString);
+    attachDebugGetter(opCodes.remove, i18nMutateOpCodesToString);
+    attachDebugGetter(opCodes.update, i18nUpdateOpCodesToString);
+  }
+
+  parseNodes(wrapper.firstChild, opCodes, parentIndex, nestedIcus, tIcus, expandoStartIndex);
+  return opCodes;
+}
+/**
+ * Breaks pattern into strings and top level {...} blocks.
+ * Can be used to break a message into text and ICU expressions, or to break an ICU expression into
+ * keys and cases.
+ * Original code from closure library, modified for Angular.
+ *
+ * @param pattern (sub)Pattern to be broken.
+ *
+ */
+
+
+function extractParts(pattern) {
+  if (!pattern) {
+    return [];
+  }
+
+  var prevPos = 0;
+  var braceStack = [];
+  var results = [];
+  var braces = /[{}]/g; // lastIndex doesn't get set to 0 so we have to.
+
+  braces.lastIndex = 0;
+  var match;
+
+  while (match = braces.exec(pattern)) {
+    var pos = match.index;
+
+    if (match[0] == '}') {
+      braceStack.pop();
+
+      if (braceStack.length == 0) {
+        // End of the block.
+        var block = pattern.substring(prevPos, pos);
+
+        if (ICU_BLOCK_REGEXP.test(block)) {
+          results.push(parseICUBlock(block));
+        } else {
+          results.push(block);
+        }
+
+        prevPos = pos + 1;
+      }
+    } else {
+      if (braceStack.length == 0) {
+        var _substring = pattern.substring(prevPos, pos);
+
+        results.push(_substring);
+        prevPos = pos + 1;
+      }
+
+      braceStack.push('{');
+    }
+  }
+
+  var substring = pattern.substring(prevPos);
+  results.push(substring);
+  return results;
+}
+/**
+ * Parses a node, its children and its siblings, and generates the mutate & update OpCodes.
+ *
+ * @param currentNode The first node to parse
+ * @param icuCase The data for the ICU expression case that contains those nodes
+ * @param parentIndex Index of the current node's parent
+ * @param nestedIcus Data for the nested ICU expressions that this case contains
+ * @param tIcus Data for all ICU expressions of the current message
+ * @param expandoStartIndex Expando start index for the current ICU expression
+ */
+
+
+function parseNodes(currentNode, icuCase, parentIndex, nestedIcus, tIcus, expandoStartIndex) {
+  if (currentNode) {
+    var nestedIcusToCreate = [];
+
+    while (currentNode) {
+      var nextNode = currentNode.nextSibling;
+      var newIndex = expandoStartIndex + ++icuCase.vars;
+
+      switch (currentNode.nodeType) {
+        case Node.ELEMENT_NODE:
+          var element = currentNode;
+          var tagName = element.tagName.toLowerCase();
+
+          if (!VALID_ELEMENTS.hasOwnProperty(tagName)) {
+            // This isn't a valid element, we won't create an element for it
+            icuCase.vars--;
+          } else {
+            icuCase.create.push(ELEMENT_MARKER, tagName, newIndex, parentIndex << 17
+            /* SHIFT_PARENT */
+            | 1
+            /* AppendChild */
+            );
+            var elAttrs = element.attributes;
+
+            for (var i = 0; i < elAttrs.length; i++) {
+              var attr = elAttrs.item(i);
+              var lowerAttrName = attr.name.toLowerCase();
+
+              var _hasBinding = !!attr.value.match(BINDING_REGEXP); // we assume the input string is safe, unless it's using a binding
+
+
+              if (_hasBinding) {
+                if (VALID_ATTRS.hasOwnProperty(lowerAttrName)) {
+                  if (URI_ATTRS[lowerAttrName]) {
+                    addAllToArray(generateBindingUpdateOpCodes(attr.value, newIndex, attr.name, _sanitizeUrl), icuCase.update);
+                  } else if (SRCSET_ATTRS[lowerAttrName]) {
+                    addAllToArray(generateBindingUpdateOpCodes(attr.value, newIndex, attr.name, sanitizeSrcset), icuCase.update);
+                  } else {
+                    addAllToArray(generateBindingUpdateOpCodes(attr.value, newIndex, attr.name), icuCase.update);
+                  }
+                } else {
+                  ngDevMode && console.warn("WARNING: ignoring unsafe attribute value ".concat(lowerAttrName, " on element ").concat(tagName, " (see http://g.co/ng/security#xss)"));
+                }
+              } else {
+                icuCase.create.push(newIndex << 3
+                /* SHIFT_REF */
+                | 4
+                /* Attr */
+                , attr.name, attr.value);
+              }
+            } // Parse the children of this node (if any)
+
+
+            parseNodes(currentNode.firstChild, icuCase, newIndex, nestedIcus, tIcus, expandoStartIndex); // Remove the parent node after the children
+
+            icuCase.remove.push(newIndex << 3
+            /* SHIFT_REF */
+            | 3
+            /* Remove */
+            );
+          }
+
+          break;
+
+        case Node.TEXT_NODE:
+          var value = currentNode.textContent || '';
+          var hasBinding = value.match(BINDING_REGEXP);
+          icuCase.create.push(hasBinding ? '' : value, newIndex, parentIndex << 17
+          /* SHIFT_PARENT */
+          | 1
+          /* AppendChild */
+          );
+          icuCase.remove.push(newIndex << 3
+          /* SHIFT_REF */
+          | 3
+          /* Remove */
+          );
+
+          if (hasBinding) {
+            addAllToArray(generateBindingUpdateOpCodes(value, newIndex), icuCase.update);
+          }
+
+          break;
+
+        case Node.COMMENT_NODE:
+          // Check if the comment node is a placeholder for a nested ICU
+          var match = NESTED_ICU.exec(currentNode.textContent || '');
+
+          if (match) {
+            var nestedIcuIndex = parseInt(match[1], 10);
+            var newLocal = ngDevMode ? "nested ICU ".concat(nestedIcuIndex) : ''; // Create the comment node that will anchor the ICU expression
+
+            icuCase.create.push(COMMENT_MARKER, newLocal, newIndex, parentIndex << 17
+            /* SHIFT_PARENT */
+            | 1
+            /* AppendChild */
+            );
+            var nestedIcu = nestedIcus[nestedIcuIndex];
+            nestedIcusToCreate.push([nestedIcu, newIndex]);
+          } else {
+            // We do not handle any other type of comment
+            icuCase.vars--;
+          }
+
+          break;
+
+        default:
+          // We do not handle any other type of element
+          icuCase.vars--;
+      }
+
+      currentNode = nextNode;
+    }
+
+    for (var _i6 = 0; _i6 < nestedIcusToCreate.length; _i6++) {
+      var _nestedIcu = nestedIcusToCreate[_i6][0];
+      var nestedIcuNodeIndex = nestedIcusToCreate[_i6][1];
+      icuStart(tIcus, _nestedIcu, nestedIcuNodeIndex, expandoStartIndex + icuCase.vars); // Since this is recursive, the last TIcu that was pushed is the one we want
+
+      var nestTIcuIndex = tIcus.length - 1;
+      icuCase.vars += Math.max.apply(Math, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_4__["default"])(tIcus[nestTIcuIndex].vars));
+      icuCase.childIcus.push(nestTIcuIndex);
+      var mask = getBindingMask(_nestedIcu);
+      icuCase.update.push(toMaskBit(_nestedIcu.mainBinding), // mask of the main binding
+      3, // skip 3 opCodes if not changed
+      -1 - _nestedIcu.mainBinding, nestedIcuNodeIndex << 2
+      /* SHIFT_REF */
+      | 2
+      /* IcuSwitch */
+      , // FIXME(misko): Index should be part of the opcode
+      nestTIcuIndex, mask, // mask of all the bindings of this ICU expression
+      2, // skip 2 opCodes if not changed
+      nestedIcuNodeIndex << 2
+      /* SHIFT_REF */
+      | 3
+      /* IcuUpdate */
+      , nestTIcuIndex);
+      icuCase.remove.push(nestTIcuIndex << 3
+      /* SHIFT_REF */
+      | 6
+      /* RemoveNestedIcu */
+      , // FIXME(misko): Index should be part of the opcode
+      nestedIcuNodeIndex << 3
+      /* SHIFT_REF */
+      | 3
+      /* Remove */
+      );
+    }
+  }
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+// i18nPostprocess consts
+
+
+var ROOT_TEMPLATE_ID = 0;
+var PP_MULTI_VALUE_PLACEHOLDERS_REGEXP = /\[(�.+?�?)\]/;
+var PP_PLACEHOLDERS_REGEXP = /\[(�.+?�?)\]|(�\/?\*\d+:\d+�)/g;
+var PP_ICU_VARS_REGEXP = /({\s*)(VAR_(PLURAL|SELECT)(_\d+)?)(\s*,)/g;
+var PP_ICU_PLACEHOLDERS_REGEXP = /{([A-Z0-9_]+)}/g;
+var PP_ICUS_REGEXP = /�I18N_EXP_(ICU(_\d+)?)�/g;
+var PP_CLOSE_TEMPLATE_REGEXP = /\/\*/;
+var PP_TEMPLATE_ID_REGEXP = /\d+\:(\d+)/;
+/**
+ * Handles message string post-processing for internationalization.
+ *
+ * Handles message string post-processing by transforming it from intermediate
+ * format (that might contain some markers that we need to replace) to the final
+ * form, consumable by i18nStart instruction. Post processing steps include:
+ *
+ * 1. Resolve all multi-value cases (like [�*1:1��#2:1�|�#4:1�|�5�])
+ * 2. Replace all ICU vars (like "VAR_PLURAL")
+ * 3. Replace all placeholders used inside ICUs in a form of {PLACEHOLDER}
+ * 4. Replace all ICU references with corresponding values (like �ICU_EXP_ICU_1�)
+ *    in case multiple ICUs have the same placeholder name
+ *
+ * @param message Raw translation string for post processing
+ * @param replacements Set of replacements that should be applied
+ *
+ * @returns Transformed string that can be consumed by i18nStart instruction
  *
  * @codeGenApi
  */
 
-function ɵɵCopyDefinitionFeature(definition) {
-  var superType = getSuperType(definition.type);
-  var superDef = undefined;
+function i18nPostprocess(message) {
+  var replacements = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
 
-  if (isComponentDef(definition)) {
-    // Don't use getComponentDef/getDirectiveDef. This logic relies on inheritance.
-    superDef = superType.ɵcmp;
-  } else {
-    // Don't use getComponentDef/getDirectiveDef. This logic relies on inheritance.
-    superDef = superType.ɵdir;
-  } // Needed because `definition` fields are readonly.
+  /**
+   * Step 1: resolve all multi-value placeholders like [�#5�|�*1:1��#2:1�|�#4:1�]
+   *
+   * Note: due to the way we process nested templates (BFS), multi-value placeholders are typically
+   * grouped by templates, for example: [�#5�|�#6�|�#1:1�|�#3:2�] where �#5� and �#6� belong to root
+   * template, �#1:1� belong to nested template with index 1 and �#1:2� - nested template with index
+   * 3. However in real templates the order might be different: i.e. �#1:1� and/or �#3:2� may go in
+   * front of �#6�. The post processing step restores the right order by keeping track of the
+   * template id stack and looks for placeholders that belong to the currently active template.
+   */
+  var result = message;
 
+  if (PP_MULTI_VALUE_PLACEHOLDERS_REGEXP.test(message)) {
+    var matches = {};
+    var templateIdsStack = [ROOT_TEMPLATE_ID];
+    result = result.replace(PP_PLACEHOLDERS_REGEXP, function (m, phs, tmpl) {
+      var content = phs || tmpl;
+      var placeholders = matches[content] || [];
 
-  var defAny = definition; // Copy over any fields that apply to either directives or components.
-
-  var _iterator2 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_7__["default"])(COPY_DIRECTIVE_FIELDS),
-      _step2;
-
-  try {
-    for (_iterator2.s(); !(_step2 = _iterator2.n()).done;) {
-      var _field = _step2.value;
-      defAny[_field] = superDef[_field];
-    }
-  } catch (err) {
-    _iterator2.e(err);
-  } finally {
-    _iterator2.f();
-  }
-
-  if (isComponentDef(superDef)) {
-    // Copy over any component-specific fields.
-    var _iterator3 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_7__["default"])(COPY_COMPONENT_FIELDS),
-        _step3;
-
-    try {
-      for (_iterator3.s(); !(_step3 = _iterator3.n()).done;) {
-        var field = _step3.value;
-        defAny[field] = superDef[field];
+      if (!placeholders.length) {
+        content.split('|').forEach(function (placeholder) {
+          var match = placeholder.match(PP_TEMPLATE_ID_REGEXP);
+          var templateId = match ? parseInt(match[1], 10) : ROOT_TEMPLATE_ID;
+          var isCloseTemplateTag = PP_CLOSE_TEMPLATE_REGEXP.test(placeholder);
+          placeholders.push([templateId, isCloseTemplateTag, placeholder]);
+        });
+        matches[content] = placeholders;
       }
-    } catch (err) {
-      _iterator3.e(err);
-    } finally {
-      _iterator3.f();
+
+      if (!placeholders.length) {
+        throw new Error("i18n postprocess: unmatched placeholder - ".concat(content));
+      }
+
+      var currentTemplateId = templateIdsStack[templateIdsStack.length - 1];
+      var idx = 0; // find placeholder index that matches current template id
+
+      for (var i = 0; i < placeholders.length; i++) {
+        if (placeholders[i][0] === currentTemplateId) {
+          idx = i;
+          break;
+        }
+      } // update template id stack based on the current tag extracted
+
+
+      var _placeholders$idx = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_3__["default"])(placeholders[idx], 3),
+          templateId = _placeholders$idx[0],
+          isCloseTemplateTag = _placeholders$idx[1],
+          placeholder = _placeholders$idx[2];
+
+      if (isCloseTemplateTag) {
+        templateIdsStack.pop();
+      } else if (currentTemplateId !== templateId) {
+        templateIdsStack.push(templateId);
+      } // remove processed tag from the list
+
+
+      placeholders.splice(idx, 1);
+      return placeholder;
+    });
+  } // return current result if no replacements specified
+
+
+  if (!Object.keys(replacements).length) {
+    return result;
+  }
+  /**
+   * Step 2: replace all ICU vars (like "VAR_PLURAL")
+   */
+
+
+  result = result.replace(PP_ICU_VARS_REGEXP, function (match, start, key, _type, _idx, end) {
+    return replacements.hasOwnProperty(key) ? "".concat(start).concat(replacements[key]).concat(end) : match;
+  });
+  /**
+   * Step 3: replace all placeholders used inside ICUs in a form of {PLACEHOLDER}
+   */
+
+  result = result.replace(PP_ICU_PLACEHOLDERS_REGEXP, function (match, key) {
+    return replacements.hasOwnProperty(key) ? replacements[key] : match;
+  });
+  /**
+   * Step 4: replace all ICU references with corresponding values (like �ICU_EXP_ICU_1�) in case
+   * multiple ICUs have the same placeholder name
+   */
+
+  result = result.replace(PP_ICUS_REGEXP, function (match, key) {
+    if (replacements.hasOwnProperty(key)) {
+      var list = replacements[key];
+
+      if (!list.length) {
+        throw new Error("i18n postprocess: unmatched ICU - ".concat(match, " with key: ").concat(key));
+      }
+
+      return list.shift();
     }
+
+    return match;
+  });
+  return result;
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
+/**
+ * Marks a block of text as translatable.
+ *
+ * The instructions `i18nStart` and `i18nEnd` mark the translation block in the template.
+ * The translation `message` is the value which is locale specific. The translation string may
+ * contain placeholders which associate inner elements and sub-templates within the translation.
+ *
+ * The translation `message` placeholders are:
+ * - `�{index}(:{block})�`: *Binding Placeholder*: Marks a location where an expression will be
+ *   interpolated into. The placeholder `index` points to the expression binding index. An optional
+ *   `block` that matches the sub-template in which it was declared.
+ * - `�#{index}(:{block})�`/`�/#{index}(:{block})�`: *Element Placeholder*:  Marks the beginning
+ *   and end of DOM element that were embedded in the original translation block. The placeholder
+ *   `index` points to the element index in the template instructions set. An optional `block` that
+ *   matches the sub-template in which it was declared.
+ * - `�!{index}(:{block})�`/`�/!{index}(:{block})�`: *Projection Placeholder*:  Marks the
+ *   beginning and end of <ng-content> that was embedded in the original translation block.
+ *   The placeholder `index` points to the element index in the template instructions set.
+ *   An optional `block` that matches the sub-template in which it was declared.
+ * - `�*{index}:{block}�`/`�/*{index}:{block}�`: *Sub-template Placeholder*: Sub-templates must be
+ *   split up and translated separately in each angular template function. The `index` points to the
+ *   `template` instruction index. A `block` that matches the sub-template in which it was declared.
+ *
+ * @param index A unique index of the translation in the static block.
+ * @param messageIndex An index of the translation message from the `def.consts` array.
+ * @param subTemplateIndex Optional sub-template index in the `message`.
+ *
+ * @codeGenApi
+ */
+
+
+function ɵɵi18nStart(index, messageIndex, subTemplateIndex) {
+  var tView = getTView();
+  ngDevMode && assertDefined(tView, "tView should be defined");
+  var message = getConstant(tView.consts, messageIndex);
+  pushI18nIndex(index); // We need to delay projections until `i18nEnd`
+
+  setDelayProjection(true);
+
+  if (tView.firstCreatePass && tView.data[index + HEADER_OFFSET] === null) {
+    i18nStartFirstPass(getLView(), tView, index, message, subTemplateIndex);
   }
 }
+/**
+ * Translates a translation block marked by `i18nStart` and `i18nEnd`. It inserts the text/ICU nodes
+ * into the render tree, moves the placeholder nodes and removes the deleted nodes.
+ *
+ * @codeGenApi
+ */
+
+
+function ɵɵi18nEnd() {
+  var lView = getLView();
+  var tView = getTView();
+  ngDevMode && assertDefined(tView, "tView should be defined");
+  i18nEndFirstPass(tView, lView); // Stop delaying projections
+
+  setDelayProjection(false);
+}
+/**
+ *
+ * Use this instruction to create a translation block that doesn't contain any placeholder.
+ * It calls both {@link i18nStart} and {@link i18nEnd} in one instruction.
+ *
+ * The translation `message` is the value which is locale specific. The translation string may
+ * contain placeholders which associate inner elements and sub-templates within the translation.
+ *
+ * The translation `message` placeholders are:
+ * - `�{index}(:{block})�`: *Binding Placeholder*: Marks a location where an expression will be
+ *   interpolated into. The placeholder `index` points to the expression binding index. An optional
+ *   `block` that matches the sub-template in which it was declared.
+ * - `�#{index}(:{block})�`/`�/#{index}(:{block})�`: *Element Placeholder*:  Marks the beginning
+ *   and end of DOM element that were embedded in the original translation block. The placeholder
+ *   `index` points to the element index in the template instructions set. An optional `block` that
+ *   matches the sub-template in which it was declared.
+ * - `�*{index}:{block}�`/`�/*{index}:{block}�`: *Sub-template Placeholder*: Sub-templates must be
+ *   split up and translated separately in each angular template function. The `index` points to the
+ *   `template` instruction index. A `block` that matches the sub-template in which it was declared.
+ *
+ * @param index A unique index of the translation in the static block.
+ * @param messageIndex An index of the translation message from the `def.consts` array.
+ * @param subTemplateIndex Optional sub-template index in the `message`.
+ *
+ * @codeGenApi
+ */
+
+
+function ɵɵi18n(index, messageIndex, subTemplateIndex) {
+  ɵɵi18nStart(index, messageIndex, subTemplateIndex);
+  ɵɵi18nEnd();
+}
+/**
+ * Marks a list of attributes as translatable.
+ *
+ * @param index A unique index in the static block
+ * @param values
+ *
+ * @codeGenApi
+ */
+
+
+function ɵɵi18nAttributes(index, attrsIndex) {
+  var lView = getLView();
+  var tView = getTView();
+  ngDevMode && assertDefined(tView, "tView should be defined");
+  var attrs = getConstant(tView.consts, attrsIndex);
+  i18nAttributesFirstPass(lView, tView, index, attrs);
+}
+/**
+ * Stores the values of the bindings during each update cycle in order to determine if we need to
+ * update the translated nodes.
+ *
+ * @param value The binding's value
+ * @returns This function returns itself so that it may be chained
+ * (e.g. `i18nExp(ctx.name)(ctx.title)`)
+ *
+ * @codeGenApi
+ */
+
+
+function ɵɵi18nExp(value) {
+  var lView = getLView();
+  setMaskBit(bindingUpdated(lView, nextBindingIndex(), value));
+  return ɵɵi18nExp;
+}
+/**
+ * Updates a translation block or an i18n attribute when the bindings have changed.
+ *
+ * @param index Index of either {@link i18nStart} (translation block) or {@link i18nAttributes}
+ * (i18n attribute) on which it should update the content.
+ *
+ * @codeGenApi
+ */
+
+
+function ɵɵi18nApply(index) {
+  applyI18n(getTView(), getLView(), index);
+}
+/**
+ * Handles message string post-processing for internationalization.
+ *
+ * Handles message string post-processing by transforming it from intermediate
+ * format (that might contain some markers that we need to replace) to the final
+ * form, consumable by i18nStart instruction. Post processing steps include:
+ *
+ * 1. Resolve all multi-value cases (like [�*1:1��#2:1�|�#4:1�|�5�])
+ * 2. Replace all ICU vars (like "VAR_PLURAL")
+ * 3. Replace all placeholders used inside ICUs in a form of {PLACEHOLDER}
+ * 4. Replace all ICU references with corresponding values (like �ICU_EXP_ICU_1�)
+ *    in case multiple ICUs have the same placeholder name
+ *
+ * @param message Raw translation string for post processing
+ * @param replacements Set of replacements that should be applied
+ *
+ * @returns Transformed string that can be consumed by i18nStart instruction
+ *
+ * @codeGenApi
+ */
+
+
+function ɵɵi18nPostprocess(message) {
+  var replacements = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+  return i18nPostprocess(message, replacements);
+}
+/**
+ * @license
+ * Copyright Google LLC All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+
 /**
  * @license
  * Copyright Google LLC All Rights Reserved.
@@ -87257,7 +89781,7 @@ function resolveProvider$1(provider, tInjectables, lInjectablesBlueprint, isComp
     var lView = getLView();
     var token = isTypeProvider(provider) ? provider : resolveForwardRef(provider.provide);
     var providerFactory = providerToFactory(provider);
-    var tNode = getPreviousOrParentTNode();
+    var tNode = getCurrentTNode();
     var beginIndex = tNode.providerIndexes & 1048575
     /* ProvidersStartIndexMask */
     ;
@@ -87498,7 +90022,7 @@ function multiFactory(factoryFn, index, isViewProvider, isComponent, f) {
  *        ɵɵtextInterpolate(ctx.greeter.greet());
  *      }
  *    },
- *    features: [ProvidersFeature([GreeterDE])]
+ *    features: [ɵɵProvidersFeature([GreeterDE])]
  *  });
  * }
  * ```
@@ -87641,9 +90165,9 @@ var CodegenComponentFactoryResolver = /*#__PURE__*/function () {
 }();
 
 var ComponentFactoryBoundToModule = /*#__PURE__*/function (_ComponentFactory) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(ComponentFactoryBoundToModule, _ComponentFactory);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(ComponentFactoryBoundToModule, _ComponentFactory);
 
-  var _super10 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(ComponentFactoryBoundToModule);
+  var _super10 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(ComponentFactoryBoundToModule);
 
   function ComponentFactoryBoundToModule(factory, ngModule) {
     var _this8;
@@ -87852,7 +90376,7 @@ var Version = function Version(full) {
  */
 
 
-var VERSION = new Version('10.1.0');
+var VERSION = new Version('10.2.3');
 /**
  * @license
  * Copyright Google LLC All Rights Reserved.
@@ -88117,7 +90641,6 @@ var DefaultIterableDiffer = /*#__PURE__*/function () {
     value: function _reset() {
       if (this.isDirty) {
         var record;
-        var nextRecord;
 
         for (record = this._previousItHead = this._itHead; record !== null; record = record._next) {
           record._nextPrevious = record._next;
@@ -88129,9 +90652,8 @@ var DefaultIterableDiffer = /*#__PURE__*/function () {
 
         this._additionsHead = this._additionsTail = null;
 
-        for (record = this._movesHead; record !== null; record = nextRecord) {
+        for (record = this._movesHead; record !== null; record = record._nextMoved) {
           record.previousIndex = record.currentIndex;
-          nextRecord = record._nextMoved;
         }
 
         this._movesHead = this._movesTail = null;
@@ -89767,10 +92289,10 @@ function splitDepsDsl(deps, sourceName) {
     var flags;
 
     if (Array.isArray(value)) {
-      var _value = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_3__["default"])(value, 2);
+      var _value2 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_3__["default"])(value, 2);
 
-      flags = _value[0];
-      token = _value[1];
+      flags = _value2[0];
+      token = _value2[1];
     } else {
       flags = 0
       /* None */
@@ -89893,8 +92415,8 @@ function visitProjectedRenderNodes(view, ngContentIndex, action, parentNode, nex
     var projectedNodes = view.root.projectableNodes[ngContentIndex];
 
     if (projectedNodes) {
-      for (var _i5 = 0; _i5 < projectedNodes.length; _i5++) {
-        execRenderNodeAction(view, projectedNodes[_i5], action, parentNode, nextSibling, target);
+      for (var _i7 = 0; _i7 < projectedNodes.length; _i7++) {
+        execRenderNodeAction(view, projectedNodes[_i7], action, parentNode, nextSibling, target);
       }
     }
   }
@@ -90505,9 +93027,9 @@ function getComponentViewDefinitionFactory(componentFactory) {
 }
 
 var ComponentFactory_ = /*#__PURE__*/function (_ComponentFactory2) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(ComponentFactory_, _ComponentFactory2);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(ComponentFactory_, _ComponentFactory2);
 
-  var _super11 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(ComponentFactory_);
+  var _super11 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(ComponentFactory_);
 
   function ComponentFactory_(selector, componentType, viewDefFactory, _inputs, _outputs, ngContentSelectors) {
     var _this11;
@@ -90585,9 +93107,9 @@ var ComponentFactory_ = /*#__PURE__*/function (_ComponentFactory2) {
 }(ComponentFactory);
 
 var ComponentRef_ = /*#__PURE__*/function (_ComponentRef) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(ComponentRef_, _ComponentRef);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(ComponentRef_, _ComponentRef);
 
-  var _super12 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(ComponentRef_);
+  var _super12 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(ComponentRef_);
 
   function ComponentRef_(_view, _viewRef, _component) {
     var _this12;
@@ -90902,9 +93424,9 @@ function createTemplateData(view, def) {
 }
 
 var TemplateRef_ = /*#__PURE__*/function (_TemplateRef) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(TemplateRef_, _TemplateRef);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(TemplateRef_, _TemplateRef);
 
-  var _super13 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(TemplateRef_);
+  var _super13 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(TemplateRef_);
 
   function TemplateRef_(_parentView, _def) {
     var _this13;
@@ -91771,9 +94293,9 @@ function callProviderLifecycles(view, index, lifecycles, initIndex) {
 
 
 var ComponentFactoryResolver$1 = /*#__PURE__*/function (_ComponentFactoryReso) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(ComponentFactoryResolver$1, _ComponentFactoryReso);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(ComponentFactoryResolver$1, _ComponentFactoryReso);
 
-  var _super14 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(ComponentFactoryResolver$1);
+  var _super14 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(ComponentFactoryResolver$1);
 
   /**
    * @param ngModule The NgModuleRef to which all resolved factories are bound.
@@ -91857,9 +94379,9 @@ function createChainedInjector(rootViewInjector, moduleInjector) {
 
 
 var ComponentFactory$1 = /*#__PURE__*/function (_ComponentFactory3) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(ComponentFactory$1, _ComponentFactory3);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(ComponentFactory$1, _ComponentFactory3);
 
-  var _super15 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(ComponentFactory$1);
+  var _super15 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(ComponentFactory$1);
 
   /**
    * @param componentDef The component definition.
@@ -91905,14 +94427,14 @@ var ComponentFactory$1 = /*#__PURE__*/function (_ComponentFactory3) {
 
       var rootTView = createTView(0
       /* Root */
-      , -1, null, 1, 0, null, null, null, null, null);
+      , null, null, 1, 0, null, null, null, null, null);
       var rootLView = createLView(null, rootTView, rootContext, rootFlags, null, null, rendererFactory, hostRenderer, sanitizer, rootViewInjector); // rootView is the parent when bootstrapping
       // TODO(misko): it looks like we are entering view here but we don't really need to as
       // `renderView` does that. However as the code is written it is needed because
       // `createRootComponentView` and `createRootComponent` both read global state. Fixing those
       // issues would allow us to drop this.
 
-      enterView(rootLView, null);
+      enterView(rootLView);
       var component;
       var tElementNode;
 
@@ -91965,13 +94487,7 @@ var ComponentFactory$1 = /*#__PURE__*/function (_ComponentFactory3) {
         leaveView();
       }
 
-      var componentRef = new ComponentRef$1(this.componentType, component, createElementRef(ElementRef, tElementNode, rootLView), rootLView, tElementNode); // The host element of the internal root view is attached to the component's host view node.
-
-      ngDevMode && assertNodeOfPossibleTypes(rootTView.node, [2
-      /* View */
-      ]);
-      rootTView.node.child = tElementNode;
-      return componentRef;
+      return new ComponentRef$1(this.componentType, component, createElementRef(ElementRef, tElementNode, rootLView), rootLView, tElementNode);
     }
   }, {
     key: "inputs",
@@ -92011,9 +94527,9 @@ function injectComponentFactoryResolver() {
 
 
 var ComponentRef$1 = /*#__PURE__*/function (_ComponentRef2) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(ComponentRef$1, _ComponentRef2);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(ComponentRef$1, _ComponentRef2);
 
-  var _super16 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(ComponentRef$1);
+  var _super16 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(ComponentRef$1);
 
   function ComponentRef$1(componentType, instance, location, _rootLView, _tNode) {
     var _this16;
@@ -92027,7 +94543,6 @@ var ComponentRef$1 = /*#__PURE__*/function (_ComponentRef2) {
     _this16.destroyCbs = [];
     _this16.instance = instance;
     _this16.hostView = _this16.changeDetectorRef = new RootViewRef(_rootLView);
-    assignTViewNodeToLView(_rootLView[TVIEW], null, -1, _rootLView);
     _this16.componentType = componentType;
     return _this16;
   }
@@ -92059,2245 +94574,6 @@ var ComponentRef$1 = /*#__PURE__*/function (_ComponentRef2) {
 
   return ComponentRef$1;
 }(ComponentRef);
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-// THIS CODE IS GENERATED - DO NOT MODIFY
-// See angular/tools/gulp-tasks/cldr/extract.js
-
-
-var u = undefined;
-
-function plural(n) {
-  var i = Math.floor(Math.abs(n)),
-      v = n.toString().replace(/^[^.]*\.?/, '').length;
-  if (i === 1 && v === 0) return 1;
-  return 5;
-}
-
-var localeEn = ['en', [['a', 'p'], ['AM', 'PM'], u], [['AM', 'PM'], u, u], [['S', 'M', 'T', 'W', 'T', 'F', 'S'], ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa']], u, [['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'], ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']], u, [['B', 'A'], ['BC', 'AD'], ['Before Christ', 'Anno Domini']], 0, [6, 0], ['M/d/yy', 'MMM d, y', 'MMMM d, y', 'EEEE, MMMM d, y'], ['h:mm a', 'h:mm:ss a', 'h:mm:ss a z', 'h:mm:ss a zzzz'], ['{1}, {0}', u, '{1} \'at\' {0}', u], ['.', ',', ';', '%', '+', '-', 'E', '×', '‰', '∞', 'NaN', ':'], ['#,##0.###', '#,##0%', '¤#,##0.00', '#E0'], 'USD', '$', 'US Dollar', {}, 'ltr', plural];
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-/**
- * This const is used to store the locale data registered with `registerLocaleData`
- */
-
-var LOCALE_DATA = {};
-/**
- * Register locale data to be used internally by Angular. See the
- * ["I18n guide"](guide/i18n#i18n-pipes) to know how to import additional locale data.
- *
- * The signature `registerLocaleData(data: any, extraData?: any)` is deprecated since v5.1
- */
-
-function registerLocaleData(data, localeId, extraData) {
-  if (typeof localeId !== 'string') {
-    extraData = localeId;
-    localeId = data[LocaleDataIndex.LocaleId];
-  }
-
-  localeId = localeId.toLowerCase().replace(/_/g, '-');
-  LOCALE_DATA[localeId] = data;
-
-  if (extraData) {
-    LOCALE_DATA[localeId][LocaleDataIndex.ExtraData] = extraData;
-  }
-}
-/**
- * Finds the locale data for a given locale.
- *
- * @param locale The locale code.
- * @returns The locale data.
- * @see [Internationalization (i18n) Guide](https://angular.io/guide/i18n)
- */
-
-
-function findLocaleData(locale) {
-  var normalizedLocale = normalizeLocale(locale);
-  var match = getLocaleData(normalizedLocale);
-
-  if (match) {
-    return match;
-  } // let's try to find a parent locale
-
-
-  var parentLocale = normalizedLocale.split('-')[0];
-  match = getLocaleData(parentLocale);
-
-  if (match) {
-    return match;
-  }
-
-  if (parentLocale === 'en') {
-    return localeEn;
-  }
-
-  throw new Error("Missing locale data for the locale \"".concat(locale, "\"."));
-}
-/**
- * Retrieves the default currency code for the given locale.
- *
- * The default is defined as the first currency which is still in use.
- *
- * @param locale The code of the locale whose currency code we want.
- * @returns The code of the default currency for the given locale.
- *
- */
-
-
-function getLocaleCurrencyCode(locale) {
-  var data = findLocaleData(locale);
-  return data[LocaleDataIndex.CurrencyCode] || null;
-}
-/**
- * Retrieves the plural function used by ICU expressions to determine the plural case to use
- * for a given locale.
- * @param locale A locale code for the locale format rules to use.
- * @returns The plural function for the locale.
- * @see `NgPlural`
- * @see [Internationalization (i18n) Guide](https://angular.io/guide/i18n)
- */
-
-
-function getLocalePluralCase(locale) {
-  var data = findLocaleData(locale);
-  return data[LocaleDataIndex.PluralCase];
-}
-/**
- * Helper function to get the given `normalizedLocale` from `LOCALE_DATA`
- * or from the global `ng.common.locale`.
- */
-
-
-function getLocaleData(normalizedLocale) {
-  if (!(normalizedLocale in LOCALE_DATA)) {
-    LOCALE_DATA[normalizedLocale] = _global.ng && _global.ng.common && _global.ng.common.locales && _global.ng.common.locales[normalizedLocale];
-  }
-
-  return LOCALE_DATA[normalizedLocale];
-}
-/**
- * Helper function to remove all the locale data from `LOCALE_DATA`.
- */
-
-
-function unregisterAllLocaleData() {
-  LOCALE_DATA = {};
-}
-/**
- * Index of each type of locale data from the locale data array
- */
-
-
-var LocaleDataIndex;
-
-(function (LocaleDataIndex) {
-  LocaleDataIndex[LocaleDataIndex["LocaleId"] = 0] = "LocaleId";
-  LocaleDataIndex[LocaleDataIndex["DayPeriodsFormat"] = 1] = "DayPeriodsFormat";
-  LocaleDataIndex[LocaleDataIndex["DayPeriodsStandalone"] = 2] = "DayPeriodsStandalone";
-  LocaleDataIndex[LocaleDataIndex["DaysFormat"] = 3] = "DaysFormat";
-  LocaleDataIndex[LocaleDataIndex["DaysStandalone"] = 4] = "DaysStandalone";
-  LocaleDataIndex[LocaleDataIndex["MonthsFormat"] = 5] = "MonthsFormat";
-  LocaleDataIndex[LocaleDataIndex["MonthsStandalone"] = 6] = "MonthsStandalone";
-  LocaleDataIndex[LocaleDataIndex["Eras"] = 7] = "Eras";
-  LocaleDataIndex[LocaleDataIndex["FirstDayOfWeek"] = 8] = "FirstDayOfWeek";
-  LocaleDataIndex[LocaleDataIndex["WeekendRange"] = 9] = "WeekendRange";
-  LocaleDataIndex[LocaleDataIndex["DateFormat"] = 10] = "DateFormat";
-  LocaleDataIndex[LocaleDataIndex["TimeFormat"] = 11] = "TimeFormat";
-  LocaleDataIndex[LocaleDataIndex["DateTimeFormat"] = 12] = "DateTimeFormat";
-  LocaleDataIndex[LocaleDataIndex["NumberSymbols"] = 13] = "NumberSymbols";
-  LocaleDataIndex[LocaleDataIndex["NumberFormats"] = 14] = "NumberFormats";
-  LocaleDataIndex[LocaleDataIndex["CurrencyCode"] = 15] = "CurrencyCode";
-  LocaleDataIndex[LocaleDataIndex["CurrencySymbol"] = 16] = "CurrencySymbol";
-  LocaleDataIndex[LocaleDataIndex["CurrencyName"] = 17] = "CurrencyName";
-  LocaleDataIndex[LocaleDataIndex["Currencies"] = 18] = "Currencies";
-  LocaleDataIndex[LocaleDataIndex["Directionality"] = 19] = "Directionality";
-  LocaleDataIndex[LocaleDataIndex["PluralCase"] = 20] = "PluralCase";
-  LocaleDataIndex[LocaleDataIndex["ExtraData"] = 21] = "ExtraData";
-})(LocaleDataIndex || (LocaleDataIndex = {}));
-/**
- * Returns the canonical form of a locale name - lowercase with `_` replaced with `-`.
- */
-
-
-function normalizeLocale(locale) {
-  return locale.toLowerCase().replace(/_/g, '-');
-}
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-
-var pluralMapping = ['zero', 'one', 'two', 'few', 'many'];
-/**
- * Returns the plural case based on the locale
- */
-
-function getPluralCase(value, locale) {
-  var plural = getLocalePluralCase(locale)(parseInt(value, 10));
-  var result = pluralMapping[plural];
-  return result !== undefined ? result : 'other';
-}
-/**
- * The locale id that the application is using by default (for translations and ICU expressions).
- */
-
-
-var DEFAULT_LOCALE_ID = 'en-US';
-/**
- * USD currency code that the application uses by default for CurrencyPipe when no
- * DEFAULT_CURRENCY_CODE is provided.
- */
-
-var USD_CURRENCY_CODE = 'USD';
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-/**
- * The locale id that the application is currently using (for translations and ICU expressions).
- * This is the ivy version of `LOCALE_ID` that was defined as an injection token for the view engine
- * but is now defined as a global value.
- */
-
-var LOCALE_ID = DEFAULT_LOCALE_ID;
-/**
- * Sets the locale id that will be used for translations and ICU expressions.
- * This is the ivy version of `LOCALE_ID` that was defined as an injection token for the view engine
- * but is now defined as a global value.
- *
- * @param localeId
- */
-
-function setLocaleId(localeId) {
-  assertDefined(localeId, "Expected localeId to be defined");
-
-  if (typeof localeId === 'string') {
-    LOCALE_ID = localeId.toLowerCase().replace(/_/g, '-');
-  }
-}
-/**
- * Gets the locale id that will be used for translations and ICU expressions.
- * This is the ivy version of `LOCALE_ID` that was defined as an injection token for the view engine
- * but is now defined as a global value.
- */
-
-
-function getLocaleId() {
-  return LOCALE_ID;
-}
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-/**
- * NOTE: changes to the `ngI18nClosureMode` name must be synced with `compiler-cli/src/tooling.ts`.
- */
-
-
-if (typeof ngI18nClosureMode === 'undefined') {
-  // These property accesses can be ignored because ngI18nClosureMode will be set to false
-  // when optimizing code and the whole if statement will be dropped.
-  // Make sure to refer to ngI18nClosureMode as ['ngI18nClosureMode'] for closure.
-  // NOTE: we need to have it in IIFE so that the tree-shaker is happy.
-  (function () {
-    // tslint:disable-next-line:no-toplevel-property-access
-    _global['ngI18nClosureMode'] = // TODO(FW-1250): validate that this actually, you know, works.
-    // tslint:disable-next-line:no-toplevel-property-access
-    typeof goog !== 'undefined' && typeof goog.getMsg === 'function';
-  })();
-}
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-
-function getParentFromI18nMutateOpCode(mergedCode) {
-  return mergedCode >>> 17
-  /* SHIFT_PARENT */
-  ;
-}
-
-function getRefFromI18nMutateOpCode(mergedCode) {
-  return (mergedCode & 131064
-  /* MASK_REF */
-  ) >>> 3
-  /* SHIFT_REF */
-  ;
-}
-
-function getInstructionFromI18nMutateOpCode(mergedCode) {
-  return mergedCode & 7
-  /* MASK_INSTRUCTION */
-  ;
-}
-/**
- * Marks that the next string is an element name.
- *
- * See `I18nMutateOpCodes` documentation.
- */
-
-
-var ELEMENT_MARKER = {
-  marker: 'element'
-};
-/**
- * Marks that the next string is comment text.
- *
- * See `I18nMutateOpCodes` documentation.
- */
-
-var COMMENT_MARKER = {
-  marker: 'comment'
-}; // Note: This hack is necessary so we don't erroneously get a circular dependency
-// failure based on types.
-
-var unusedValueExportToPlacateAjd$6 = 1;
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-var i18nIndexStack = [];
-var i18nIndexStackPointer = -1;
-
-function popI18nIndex() {
-  return i18nIndexStack[i18nIndexStackPointer--];
-}
-
-function pushI18nIndex(index) {
-  i18nIndexStack[++i18nIndexStackPointer] = index;
-}
-
-var changeMask = 0;
-var shiftsCounter = 0;
-
-function setMaskBit(bit) {
-  if (bit) {
-    changeMask = changeMask | 1 << shiftsCounter;
-  }
-
-  shiftsCounter++;
-}
-
-function applyI18n(tView, lView, index) {
-  if (shiftsCounter > 0) {
-    ngDevMode && assertDefined(tView, "tView should be defined");
-    var tI18n = tView.data[index + HEADER_OFFSET];
-    var updateOpCodes;
-    var tIcus = null;
-
-    if (Array.isArray(tI18n)) {
-      updateOpCodes = tI18n;
-    } else {
-      updateOpCodes = tI18n.update;
-      tIcus = tI18n.icus;
-    }
-
-    var bindingsStartIndex = getBindingIndex() - shiftsCounter - 1;
-    applyUpdateOpCodes(tView, tIcus, lView, updateOpCodes, bindingsStartIndex, changeMask); // Reset changeMask & maskBit to default for the next update cycle
-
-    changeMask = 0;
-    shiftsCounter = 0;
-  }
-}
-/**
- * Apply `I18nMutateOpCodes` OpCodes.
- *
- * @param tView Current `TView`
- * @param rootIndex Pointer to the root (parent) tNode for the i18n.
- * @param createOpCodes OpCodes to process
- * @param lView Current `LView`
- */
-
-
-function applyCreateOpCodes(tView, rootindex, createOpCodes, lView) {
-  var renderer = lView[RENDERER];
-  var currentTNode = null;
-  var previousTNode = null;
-  var visitedNodes = [];
-
-  for (var i = 0; i < createOpCodes.length; i++) {
-    var opCode = createOpCodes[i];
-
-    if (typeof opCode == 'string') {
-      var textRNode = createTextNode(opCode, renderer);
-      var textNodeIndex = createOpCodes[++i];
-      ngDevMode && ngDevMode.rendererCreateTextNode++;
-      previousTNode = currentTNode;
-      currentTNode = createDynamicNodeAtIndex(tView, lView, textNodeIndex, 3
-      /* Element */
-      , textRNode, null);
-      visitedNodes.push(textNodeIndex);
-      setIsNotParent();
-    } else if (typeof opCode == 'number') {
-      switch (opCode & 7
-      /* MASK_INSTRUCTION */
-      ) {
-        case 1
-        /* AppendChild */
-        :
-          var destinationNodeIndex = opCode >>> 17
-          /* SHIFT_PARENT */
-          ;
-          var destinationTNode = void 0;
-
-          if (destinationNodeIndex === rootindex) {
-            // If the destination node is `i18nStart`, we don't have a
-            // top-level node and we should use the host node instead
-            destinationTNode = lView[T_HOST];
-          } else {
-            destinationTNode = getTNode(tView, destinationNodeIndex);
-          }
-
-          ngDevMode && assertDefined(currentTNode, "You need to create or select a node before you can insert it into the DOM");
-          previousTNode = appendI18nNode(tView, currentTNode, destinationTNode, previousTNode, lView);
-          break;
-
-        case 0
-        /* Select */
-        :
-          // Negative indices indicate that a given TNode is a sibling node, not a parent node
-          // (see `i18nStartFirstPass` for additional information).
-          var isParent = opCode >= 0; // FIXME(misko): This SHIFT_REF looks suspect as it does not have mask.
-
-          var nodeIndex = (isParent ? opCode : ~opCode) >>> 3
-          /* SHIFT_REF */
-          ;
-          visitedNodes.push(nodeIndex);
-          previousTNode = currentTNode;
-          currentTNode = getTNode(tView, nodeIndex);
-
-          if (currentTNode) {
-            setPreviousOrParentTNode(currentTNode, isParent);
-          }
-
-          break;
-
-        case 5
-        /* ElementEnd */
-        :
-          var elementIndex = opCode >>> 3
-          /* SHIFT_REF */
-          ;
-          previousTNode = currentTNode = getTNode(tView, elementIndex);
-          setPreviousOrParentTNode(currentTNode, false);
-          break;
-
-        case 4
-        /* Attr */
-        :
-          var elementNodeIndex = opCode >>> 3
-          /* SHIFT_REF */
-          ;
-          var attrName = createOpCodes[++i];
-          var attrValue = createOpCodes[++i]; // This code is used for ICU expressions only, since we don't support
-          // directives/components in ICUs, we don't need to worry about inputs here
-
-          elementAttributeInternal(getTNode(tView, elementNodeIndex), lView, attrName, attrValue, null, null);
-          break;
-
-        default:
-          throw new Error("Unable to determine the type of mutate operation for \"".concat(opCode, "\""));
-      }
-    } else {
-      switch (opCode) {
-        case COMMENT_MARKER:
-          var commentValue = createOpCodes[++i];
-          var commentNodeIndex = createOpCodes[++i];
-          ngDevMode && assertEqual(typeof commentValue, 'string', "Expected \"".concat(commentValue, "\" to be a comment node value"));
-          var commentRNode = renderer.createComment(commentValue);
-          ngDevMode && ngDevMode.rendererCreateComment++;
-          previousTNode = currentTNode;
-          currentTNode = createDynamicNodeAtIndex(tView, lView, commentNodeIndex, 5
-          /* IcuContainer */
-          , commentRNode, null);
-          visitedNodes.push(commentNodeIndex);
-          attachPatchData(commentRNode, lView); // We will add the case nodes later, during the update phase
-
-          setIsNotParent();
-          break;
-
-        case ELEMENT_MARKER:
-          var tagNameValue = createOpCodes[++i];
-          var _elementNodeIndex = createOpCodes[++i];
-          ngDevMode && assertEqual(typeof tagNameValue, 'string', "Expected \"".concat(tagNameValue, "\" to be an element node tag name"));
-          var elementRNode = renderer.createElement(tagNameValue);
-          ngDevMode && ngDevMode.rendererCreateElement++;
-          previousTNode = currentTNode;
-          currentTNode = createDynamicNodeAtIndex(tView, lView, _elementNodeIndex, 3
-          /* Element */
-          , elementRNode, tagNameValue);
-          visitedNodes.push(_elementNodeIndex);
-          break;
-
-        default:
-          throw new Error("Unable to determine the type of mutate operation for \"".concat(opCode, "\""));
-      }
-    }
-  }
-
-  setIsNotParent();
-  return visitedNodes;
-}
-/**
- * Apply `I18nUpdateOpCodes` OpCodes
- *
- * @param tView Current `TView`
- * @param tIcus If ICUs present than this contains them.
- * @param lView Current `LView`
- * @param updateOpCodes OpCodes to process
- * @param bindingsStartIndex Location of the first `ɵɵi18nApply`
- * @param changeMask Each bit corresponds to a `ɵɵi18nExp` (Counting backwards from
- *     `bindingsStartIndex`)
- */
-
-
-function applyUpdateOpCodes(tView, tIcus, lView, updateOpCodes, bindingsStartIndex, changeMask) {
-  var caseCreated = false;
-
-  for (var i = 0; i < updateOpCodes.length; i++) {
-    // bit code to check if we should apply the next update
-    var checkBit = updateOpCodes[i]; // Number of opCodes to skip until next set of update codes
-
-    var skipCodes = updateOpCodes[++i];
-
-    if (checkBit & changeMask) {
-      // The value has been updated since last checked
-      var value = '';
-
-      for (var j = i + 1; j <= i + skipCodes; j++) {
-        var opCode = updateOpCodes[j];
-
-        if (typeof opCode == 'string') {
-          value += opCode;
-        } else if (typeof opCode == 'number') {
-          if (opCode < 0) {
-            // Negative opCode represent `i18nExp` values offset.
-            value += renderStringify(lView[bindingsStartIndex - opCode]);
-          } else {
-            var nodeIndex = opCode >>> 2
-            /* SHIFT_REF */
-            ;
-
-            switch (opCode & 3
-            /* MASK_OPCODE */
-            ) {
-              case 1
-              /* Attr */
-              :
-                var propName = updateOpCodes[++j];
-                var sanitizeFn = updateOpCodes[++j];
-                elementPropertyInternal(tView, getTNode(tView, nodeIndex), lView, propName, value, lView[RENDERER], sanitizeFn, false);
-                break;
-
-              case 0
-              /* Text */
-              :
-                textBindingInternal(lView, nodeIndex, value);
-                break;
-
-              case 2
-              /* IcuSwitch */
-              :
-                caseCreated = applyIcuSwitchCase(tView, tIcus, updateOpCodes[++j], lView, value);
-                break;
-
-              case 3
-              /* IcuUpdate */
-              :
-                applyIcuUpdateCase(tView, tIcus, updateOpCodes[++j], bindingsStartIndex, lView, caseCreated);
-                break;
-            }
-          }
-        }
-      }
-    }
-
-    i += skipCodes;
-  }
-}
-/**
- * Apply OpCodes associated with updating an existing ICU.
- *
- * @param tView Current `TView`
- * @param tIcus ICUs active at this location.
- * @param tIcuIndex Index into `tIcus` to process.
- * @param bindingsStartIndex Location of the first `ɵɵi18nApply`
- * @param lView Current `LView`
- * @param changeMask Each bit corresponds to a `ɵɵi18nExp` (Counting backwards from
- *     `bindingsStartIndex`)
- */
-
-
-function applyIcuUpdateCase(tView, tIcus, tIcuIndex, bindingsStartIndex, lView, caseCreated) {
-  ngDevMode && assertIndexInRange(tIcus, tIcuIndex);
-  var tIcu = tIcus[tIcuIndex];
-  ngDevMode && assertIndexInRange(lView, tIcu.currentCaseLViewIndex);
-  var activeCaseIndex = lView[tIcu.currentCaseLViewIndex];
-
-  if (activeCaseIndex !== null) {
-    var mask = caseCreated ? -1 : // -1 is same as all bits on, which simulates creation since it marks all bits dirty
-    changeMask;
-    applyUpdateOpCodes(tView, tIcus, lView, tIcu.update[activeCaseIndex], bindingsStartIndex, mask);
-  }
-}
-/**
- * Apply OpCodes associated with switching a case on ICU.
- *
- * This involves tearing down existing case and than building up a new case.
- *
- * @param tView Current `TView`
- * @param tIcus ICUs active at this location.
- * @param tICuIndex Index into `tIcus` to process.
- * @param lView Current `LView`
- * @param value Value of the case to update to.
- * @returns true if a new case was created (needed so that the update executes regardless of the
- *     bitmask)
- */
-
-
-function applyIcuSwitchCase(tView, tIcus, tICuIndex, lView, value) {
-  applyIcuSwitchCaseRemove(tView, tIcus, tICuIndex, lView); // Rebuild a new case for this ICU
-
-  var caseCreated = false;
-  var tIcu = tIcus[tICuIndex];
-  var caseIndex = getCaseIndex(tIcu, value);
-  lView[tIcu.currentCaseLViewIndex] = caseIndex !== -1 ? caseIndex : null;
-
-  if (caseIndex > -1) {
-    // Add the nodes for the new case
-    applyCreateOpCodes(tView, -1, // -1 means we don't have parent node
-    tIcu.create[caseIndex], lView);
-    caseCreated = true;
-  }
-
-  return caseCreated;
-}
-/**
- * Apply OpCodes associated with tearing down of DOM.
- *
- * This involves tearing down existing case and than building up a new case.
- *
- * @param tView Current `TView`
- * @param tIcus ICUs active at this location.
- * @param tIcuIndex Index into `tIcus` to process.
- * @param lView Current `LView`
- * @returns true if a new case was created (needed so that the update executes regardless of the
- *     bitmask)
- */
-
-
-function applyIcuSwitchCaseRemove(tView, tIcus, tIcuIndex, lView) {
-  ngDevMode && assertIndexInRange(tIcus, tIcuIndex);
-  var tIcu = tIcus[tIcuIndex];
-  var activeCaseIndex = lView[tIcu.currentCaseLViewIndex];
-
-  if (activeCaseIndex !== null) {
-    var removeCodes = tIcu.remove[activeCaseIndex];
-
-    for (var k = 0; k < removeCodes.length; k++) {
-      var removeOpCode = removeCodes[k];
-      var nodeOrIcuIndex = removeOpCode >>> 3
-      /* SHIFT_REF */
-      ;
-
-      switch (removeOpCode & 7
-      /* MASK_INSTRUCTION */
-      ) {
-        case 3
-        /* Remove */
-        :
-          // FIXME(misko): this comment is wrong!
-          // Remove DOM element, but do *not* mark TNode as detached, since we are
-          // just switching ICU cases (while keeping the same TNode), so a DOM element
-          // representing a new ICU case will be re-created.
-          removeNode(tView, lView, nodeOrIcuIndex,
-          /* markAsDetached */
-          false);
-          break;
-
-        case 6
-        /* RemoveNestedIcu */
-        :
-          applyIcuSwitchCaseRemove(tView, tIcus, nodeOrIcuIndex, lView);
-          break;
-      }
-    }
-  }
-}
-
-function appendI18nNode(tView, tNode, parentTNode, previousTNode, lView) {
-  ngDevMode && ngDevMode.rendererMoveNode++;
-  var nextNode = tNode.next;
-
-  if (!previousTNode) {
-    previousTNode = parentTNode;
-  } // Re-organize node tree to put this node in the correct position.
-
-
-  if (previousTNode === parentTNode && tNode !== parentTNode.child) {
-    tNode.next = parentTNode.child;
-    parentTNode.child = tNode;
-  } else if (previousTNode !== parentTNode && tNode !== previousTNode.next) {
-    tNode.next = previousTNode.next;
-    previousTNode.next = tNode;
-  } else {
-    tNode.next = null;
-  }
-
-  if (parentTNode !== lView[T_HOST]) {
-    tNode.parent = parentTNode;
-  } // If tNode was moved around, we might need to fix a broken link.
-
-
-  var cursor = tNode.next;
-
-  while (cursor) {
-    if (cursor.next === tNode) {
-      cursor.next = nextNode;
-    }
-
-    cursor = cursor.next;
-  } // If the placeholder to append is a projection, we need to move the projected nodes instead
-
-
-  if (tNode.type === 1
-  /* Projection */
-  ) {
-      applyProjection(tView, lView, tNode);
-      return tNode;
-    }
-
-  appendChild(tView, lView, getNativeByTNode(tNode, lView), tNode);
-  var slotValue = lView[tNode.index];
-
-  if (tNode.type !== 0
-  /* Container */
-  && isLContainer(slotValue)) {
-    // Nodes that inject ViewContainerRef also have a comment node that should be moved
-    appendChild(tView, lView, slotValue[NATIVE], tNode);
-  }
-
-  return tNode;
-}
-/**
- * See `i18nEnd` above.
- */
-
-
-function i18nEndFirstPass(tView, lView) {
-  ngDevMode && assertEqual(getBindingIndex(), tView.bindingStartIndex, 'i18nEnd should be called before any binding');
-  var rootIndex = popI18nIndex();
-  var tI18n = tView.data[rootIndex + HEADER_OFFSET];
-  ngDevMode && assertDefined(tI18n, "You should call i18nStart before i18nEnd"); // Find the last node that was added before `i18nEnd`
-
-  var lastCreatedNode = getPreviousOrParentTNode(); // Read the instructions to insert/move/remove DOM elements
-
-  var visitedNodes = applyCreateOpCodes(tView, rootIndex, tI18n.create, lView); // Remove deleted nodes
-
-  var index = rootIndex + 1;
-
-  while (index <= lastCreatedNode.index - HEADER_OFFSET) {
-    if (visitedNodes.indexOf(index) === -1) {
-      removeNode(tView, lView, index,
-      /* markAsDetached */
-      true);
-    } // Check if an element has any local refs and skip them
-
-
-    var tNode = getTNode(tView, index);
-
-    if (tNode && (tNode.type === 0
-    /* Container */
-    || tNode.type === 3
-    /* Element */
-    || tNode.type === 4
-    /* ElementContainer */
-    ) && tNode.localNames !== null) {
-      // Divide by 2 to get the number of local refs,
-      // since they are stored as an array that also includes directive indexes,
-      // i.e. ["localRef", directiveIndex, ...]
-      index += tNode.localNames.length >> 1;
-    }
-
-    index++;
-  }
-}
-
-function removeNode(tView, lView, index, markAsDetached) {
-  var removedPhTNode = getTNode(tView, index);
-  var removedPhRNode = getNativeByIndex(index, lView);
-
-  if (removedPhRNode) {
-    nativeRemoveNode(lView[RENDERER], removedPhRNode);
-  }
-
-  var slotValue = load(lView, index);
-
-  if (isLContainer(slotValue)) {
-    var lContainer = slotValue;
-
-    if (removedPhTNode.type !== 0
-    /* Container */
-    ) {
-        nativeRemoveNode(lView[RENDERER], lContainer[NATIVE]);
-      }
-  }
-
-  if (markAsDetached) {
-    // Define this node as detached to avoid projecting it later
-    removedPhTNode.flags |= 64
-    /* isDetached */
-    ;
-  }
-
-  ngDevMode && ngDevMode.rendererRemoveNode++;
-}
-/**
- * Creates and stores the dynamic TNode, and unhooks it from the tree for now.
- */
-
-
-function createDynamicNodeAtIndex(tView, lView, index, type, native, name) {
-  var previousOrParentTNode = getPreviousOrParentTNode();
-  ngDevMode && assertIndexInRange(lView, index + HEADER_OFFSET);
-  lView[index + HEADER_OFFSET] = native; // FIXME(misko): Why does this create A TNode??? I would not expect this to be here.
-
-  var tNode = getOrCreateTNode(tView, lView[T_HOST], index, type, name, null); // We are creating a dynamic node, the previous tNode might not be pointing at this node.
-  // We will link ourselves into the tree later with `appendI18nNode`.
-
-  if (previousOrParentTNode && previousOrParentTNode.next === tNode) {
-    previousOrParentTNode.next = null;
-  }
-
-  return tNode;
-}
-/**
- * Returns the index of the current case of an ICU expression depending on the main binding value
- *
- * @param icuExpression
- * @param bindingValue The value of the main binding used by this ICU expression
- */
-
-
-function getCaseIndex(icuExpression, bindingValue) {
-  var index = icuExpression.cases.indexOf(bindingValue);
-
-  if (index === -1) {
-    switch (icuExpression.type) {
-      case 1
-      /* plural */
-      :
-        {
-          var resolvedCase = getPluralCase(bindingValue, getLocaleId());
-          index = icuExpression.cases.indexOf(resolvedCase);
-
-          if (index === -1 && resolvedCase !== 'other') {
-            index = icuExpression.cases.indexOf('other');
-          }
-
-          break;
-        }
-
-      case 0
-      /* select */
-      :
-        {
-          index = icuExpression.cases.indexOf('other');
-          break;
-        }
-    }
-  }
-
-  return index;
-}
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-/**
- * Converts `I18nUpdateOpCodes` array into a human readable format.
- *
- * This function is attached to the `I18nUpdateOpCodes.debug` property if `ngDevMode` is enabled.
- * This function provides a human readable view of the opcodes. This is useful when debugging the
- * application as well as writing more readable tests.
- *
- * @param this `I18nUpdateOpCodes` if attached as a method.
- * @param opcodes `I18nUpdateOpCodes` if invoked as a function.
- */
-
-
-function i18nUpdateOpCodesToString(opcodes) {
-  var parser = new OpCodeParser(opcodes || (Array.isArray(this) ? this : []));
-  var lines = [];
-
-  function consumeOpCode(value) {
-    var ref = value >>> 2
-    /* SHIFT_REF */
-    ;
-    var opCode = value & 3
-    /* MASK_OPCODE */
-    ;
-
-    switch (opCode) {
-      case 0
-      /* Text */
-      :
-        return "(lView[".concat(ref, "] as Text).textContent = $$$");
-
-      case 1
-      /* Attr */
-      :
-        var attrName = parser.consumeString();
-        var sanitizationFn = parser.consumeFunction();
-
-        var _value2 = sanitizationFn ? "(".concat(sanitizationFn, ")($$$)") : '$$$';
-
-        return "(lView[".concat(ref, "] as Element).setAttribute('").concat(attrName, "', ").concat(_value2, ")");
-
-      case 2
-      /* IcuSwitch */
-      :
-        return "icuSwitchCase(lView[".concat(ref, "] as Comment, ").concat(parser.consumeNumber(), ", $$$)");
-
-      case 3
-      /* IcuUpdate */
-      :
-        return "icuUpdateCase(lView[".concat(ref, "] as Comment, ").concat(parser.consumeNumber(), ")");
-    }
-
-    throw new Error('unexpected OpCode');
-  }
-
-  while (parser.hasMore()) {
-    var mask = parser.consumeNumber();
-    var size = parser.consumeNumber();
-    var end = parser.i + size;
-    var statements = [];
-    var statement = '';
-
-    while (parser.i < end) {
-      var value = parser.consumeNumberOrString();
-
-      if (typeof value === 'string') {
-        statement += value;
-      } else if (value < 0) {
-        // Negative numbers are ref indexes
-        statement += '${lView[' + (0 - value) + ']}';
-      } else {
-        // Positive numbers are operations.
-        var opCodeText = consumeOpCode(value);
-        statements.push(opCodeText.replace('$$$', '`' + statement + '`') + ';');
-        statement = '';
-      }
-    }
-
-    lines.push("if (mask & 0b".concat(mask.toString(2), ") { ").concat(statements.join(' '), " }"));
-  }
-
-  return lines;
-}
-/**
- * Converts `I18nMutableOpCodes` array into a human readable format.
- *
- * This function is attached to the `I18nMutableOpCodes.debug` if `ngDevMode` is enabled. This
- * function provides a human readable view of the opcodes. This is useful when debugging the
- * application as well as writing more readable tests.
- *
- * @param this `I18nMutableOpCodes` if attached as a method.
- * @param opcodes `I18nMutableOpCodes` if invoked as a function.
- */
-
-
-function i18nMutateOpCodesToString(opcodes) {
-  var parser = new OpCodeParser(opcodes || (Array.isArray(this) ? this : []));
-  var lines = [];
-
-  function consumeOpCode(opCode) {
-    var parent = getParentFromI18nMutateOpCode(opCode);
-    var ref = getRefFromI18nMutateOpCode(opCode);
-
-    switch (getInstructionFromI18nMutateOpCode(opCode)) {
-      case 0
-      /* Select */
-      :
-        lastRef = ref;
-        return '';
-
-      case 1
-      /* AppendChild */
-      :
-        return "(lView[".concat(parent, "] as Element).appendChild(lView[").concat(lastRef, "])");
-
-      case 3
-      /* Remove */
-      :
-        return "(lView[".concat(parent, "] as Element).remove(lView[").concat(ref, "])");
-
-      case 4
-      /* Attr */
-      :
-        return "(lView[".concat(ref, "] as Element).setAttribute(\"").concat(parser.consumeString(), "\", \"").concat(parser.consumeString(), "\")");
-
-      case 5
-      /* ElementEnd */
-      :
-        return "setPreviousOrParentTNode(tView.data[".concat(ref, "] as TNode)");
-
-      case 6
-      /* RemoveNestedIcu */
-      :
-        return "removeNestedICU(".concat(ref, ")");
-    }
-
-    throw new Error('Unexpected OpCode');
-  }
-
-  var lastRef = -1;
-
-  while (parser.hasMore()) {
-    var value = parser.consumeNumberStringOrMarker();
-
-    if (value === COMMENT_MARKER) {
-      var text = parser.consumeString();
-      lastRef = parser.consumeNumber();
-      lines.push("lView[".concat(lastRef, "] = document.createComment(\"").concat(text, "\")"));
-    } else if (value === ELEMENT_MARKER) {
-      var _text = parser.consumeString();
-
-      lastRef = parser.consumeNumber();
-      lines.push("lView[".concat(lastRef, "] = document.createElement(\"").concat(_text, "\")"));
-    } else if (typeof value === 'string') {
-      lastRef = parser.consumeNumber();
-      lines.push("lView[".concat(lastRef, "] = document.createTextNode(\"").concat(value, "\")"));
-    } else if (typeof value === 'number') {
-      var line = consumeOpCode(value);
-      line && lines.push(line);
-    } else {
-      throw new Error('Unexpected value');
-    }
-  }
-
-  return lines;
-}
-
-var OpCodeParser = /*#__PURE__*/function () {
-  function OpCodeParser(codes) {
-    Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__["default"])(this, OpCodeParser);
-
-    this.i = 0;
-    this.codes = codes;
-  }
-
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createClass__WEBPACK_IMPORTED_MODULE_11__["default"])(OpCodeParser, [{
-    key: "hasMore",
-    value: function hasMore() {
-      return this.i < this.codes.length;
-    }
-  }, {
-    key: "consumeNumber",
-    value: function consumeNumber() {
-      var value = this.codes[this.i++];
-      assertNumber(value, 'expecting number in OpCode');
-      return value;
-    }
-  }, {
-    key: "consumeString",
-    value: function consumeString() {
-      var value = this.codes[this.i++];
-      assertString(value, 'expecting string in OpCode');
-      return value;
-    }
-  }, {
-    key: "consumeFunction",
-    value: function consumeFunction() {
-      var value = this.codes[this.i++];
-
-      if (value === null || typeof value === 'function') {
-        return value;
-      }
-
-      throw new Error('expecting function in OpCode');
-    }
-  }, {
-    key: "consumeNumberOrString",
-    value: function consumeNumberOrString() {
-      var value = this.codes[this.i++];
-
-      if (typeof value === 'string') {
-        return value;
-      }
-
-      assertNumber(value, 'expecting number or string in OpCode');
-      return value;
-    }
-  }, {
-    key: "consumeNumberStringOrMarker",
-    value: function consumeNumberStringOrMarker() {
-      var value = this.codes[this.i++];
-
-      if (typeof value === 'string' || typeof value === 'number' || value == COMMENT_MARKER || value == ELEMENT_MARKER) {
-        return value;
-      }
-
-      assertNumber(value, 'expecting number, string, COMMENT_MARKER or ELEMENT_MARKER in OpCode');
-      return value;
-    }
-  }]);
-
-  return OpCodeParser;
-}();
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-
-var BINDING_REGEXP = /�(\d+):?\d*�/gi;
-var ICU_REGEXP = /({\s*�\d+:?\d*�\s*,\s*\S{6}\s*,[\s\S]*})/gi;
-var NESTED_ICU = /�(\d+)�/;
-var ICU_BLOCK_REGEXP = /^\s*(�\d+:?\d*�)\s*,\s*(select|plural)\s*,/; // Count for the number of vars that will be allocated for each i18n block.
-// It is global because this is used in multiple functions that include loops and recursive calls.
-// This is reset to 0 when `i18nStartFirstPass` is called.
-
-var i18nVarsCount;
-var parentIndexStack = [];
-var MARKER = "\uFFFD";
-var SUBTEMPLATE_REGEXP = /�\/?\*(\d+:\d+)�/gi;
-var PH_REGEXP = /�(\/?[#*!]\d+):?\d*�/gi;
-/**
- * Angular Dart introduced &ngsp; as a placeholder for non-removable space, see:
- * https://github.com/dart-lang/angular/blob/0bb611387d29d65b5af7f9d2515ab571fd3fbee4/_tests/test/compiler/preserve_whitespace_test.dart#L25-L32
- * In Angular Dart &ngsp; is converted to the 0xE500 PUA (Private Use Areas) unicode character
- * and later on replaced by a space. We are re-implementing the same idea here, since translations
- * might contain this special character.
- */
-
-var NGSP_UNICODE_REGEXP = /\uE500/g;
-
-function replaceNgsp(value) {
-  return value.replace(NGSP_UNICODE_REGEXP, ' ');
-}
-/**
- * See `i18nStart` above.
- */
-
-
-function i18nStartFirstPass(lView, tView, index, message, subTemplateIndex) {
-  var startIndex = tView.blueprint.length - HEADER_OFFSET;
-  i18nVarsCount = 0;
-  var previousOrParentTNode = getPreviousOrParentTNode();
-  var parentTNode = getIsParent() ? previousOrParentTNode : previousOrParentTNode && previousOrParentTNode.parent;
-  var parentIndex = parentTNode && parentTNode !== lView[T_HOST] ? parentTNode.index - HEADER_OFFSET : index;
-  var parentIndexPointer = 0;
-  parentIndexStack[parentIndexPointer] = parentIndex;
-  var createOpCodes = [];
-
-  if (ngDevMode) {
-    attachDebugGetter(createOpCodes, i18nMutateOpCodesToString);
-  } // If the previous node wasn't the direct parent then we have a translation without top level
-  // element and we need to keep a reference of the previous element if there is one. We should also
-  // keep track whether an element was a parent node or not, so that the logic that consumes
-  // the generated `I18nMutateOpCode`s can leverage this information to properly set TNode state
-  // (whether it's a parent or sibling).
-
-
-  if (index > 0 && previousOrParentTNode !== parentTNode) {
-    var previousTNodeIndex = previousOrParentTNode.index - HEADER_OFFSET; // If current TNode is a sibling node, encode it using a negative index. This information is
-    // required when the `Select` action is processed (see the `readCreateOpCodes` function).
-
-    if (!getIsParent()) {
-      previousTNodeIndex = ~previousTNodeIndex;
-    } // Create an OpCode to select the previous TNode
-
-
-    createOpCodes.push(previousTNodeIndex << 3
-    /* SHIFT_REF */
-    | 0
-    /* Select */
-    );
-  }
-
-  var updateOpCodes = [];
-
-  if (ngDevMode) {
-    attachDebugGetter(updateOpCodes, i18nUpdateOpCodesToString);
-  }
-
-  var icuExpressions = [];
-
-  if (message === '' && isRootTemplateMessage(subTemplateIndex)) {
-    // If top level translation is an empty string, do not invoke additional processing
-    // and just create op codes for empty text node instead.
-    createOpCodes.push(message, allocNodeIndex(startIndex), parentIndex << 17
-    /* SHIFT_PARENT */
-    | 1
-    /* AppendChild */
-    );
-  } else {
-    var templateTranslation = getTranslationForTemplate(message, subTemplateIndex);
-    var msgParts = replaceNgsp(templateTranslation).split(PH_REGEXP);
-
-    for (var i = 0; i < msgParts.length; i++) {
-      var value = msgParts[i];
-
-      if (i & 1) {
-        // Odd indexes are placeholders (elements and sub-templates)
-        if (value.charAt(0) === '/') {
-          // It is a closing tag
-          if (value.charAt(1) === "#"
-          /* ELEMENT */
-          ) {
-              var phIndex = parseInt(value.substr(2), 10);
-              parentIndex = parentIndexStack[--parentIndexPointer];
-              createOpCodes.push(phIndex << 3
-              /* SHIFT_REF */
-              | 5
-              /* ElementEnd */
-              );
-            }
-        } else {
-          var _phIndex = parseInt(value.substr(1), 10);
-
-          var isElement = value.charAt(0) === "#"
-          /* ELEMENT */
-          ; // The value represents a placeholder that we move to the designated index.
-          // Note: positive indicies indicate that a TNode with a given index should also be marked
-          // as parent while executing `Select` instruction.
-
-          createOpCodes.push((isElement ? _phIndex : ~_phIndex) << 3
-          /* SHIFT_REF */
-          | 0
-          /* Select */
-          , parentIndex << 17
-          /* SHIFT_PARENT */
-          | 1
-          /* AppendChild */
-          );
-
-          if (isElement) {
-            parentIndexStack[++parentIndexPointer] = parentIndex = _phIndex;
-          }
-        }
-      } else {
-        // Even indexes are text (including bindings & ICU expressions)
-        var parts = extractParts(value);
-
-        for (var j = 0; j < parts.length; j++) {
-          if (j & 1) {
-            // Odd indexes are ICU expressions
-            var icuExpression = parts[j]; // Verify that ICU expression has the right shape. Translations might contain invalid
-            // constructions (while original messages were correct), so ICU parsing at runtime may
-            // not succeed (thus `icuExpression` remains a string).
-
-            if (typeof icuExpression !== 'object') {
-              throw new Error("Unable to parse ICU expression in \"".concat(templateTranslation, "\" message."));
-            } // Create the comment node that will anchor the ICU expression
-
-
-            var icuNodeIndex = allocNodeIndex(startIndex);
-            createOpCodes.push(COMMENT_MARKER, ngDevMode ? "ICU ".concat(icuNodeIndex) : '', icuNodeIndex, parentIndex << 17
-            /* SHIFT_PARENT */
-            | 1
-            /* AppendChild */
-            ); // Update codes for the ICU expression
-
-            var mask = getBindingMask(icuExpression);
-            icuStart(icuExpressions, icuExpression, icuNodeIndex, icuNodeIndex); // Since this is recursive, the last TIcu that was pushed is the one we want
-
-            var tIcuIndex = icuExpressions.length - 1;
-            updateOpCodes.push(toMaskBit(icuExpression.mainBinding), // mask of the main binding
-            3, // skip 3 opCodes if not changed
-            -1 - icuExpression.mainBinding, icuNodeIndex << 2
-            /* SHIFT_REF */
-            | 2
-            /* IcuSwitch */
-            , tIcuIndex, mask, // mask of all the bindings of this ICU expression
-            2, // skip 2 opCodes if not changed
-            icuNodeIndex << 2
-            /* SHIFT_REF */
-            | 3
-            /* IcuUpdate */
-            , tIcuIndex);
-          } else if (parts[j] !== '') {
-            var text = parts[j]; // Even indexes are text (including bindings)
-
-            var hasBinding = text.match(BINDING_REGEXP); // Create text nodes
-
-            var textNodeIndex = allocNodeIndex(startIndex);
-            createOpCodes.push( // If there is a binding, the value will be set during update
-            hasBinding ? '' : text, textNodeIndex, parentIndex << 17
-            /* SHIFT_PARENT */
-            | 1
-            /* AppendChild */
-            );
-
-            if (hasBinding) {
-              addAllToArray(generateBindingUpdateOpCodes(text, textNodeIndex), updateOpCodes);
-            }
-          }
-        }
-      }
-    }
-  }
-
-  if (i18nVarsCount > 0) {
-    allocExpando(tView, lView, i18nVarsCount);
-  } // NOTE: local var needed to properly assert the type of `TI18n`.
-
-
-  var tI18n = {
-    vars: i18nVarsCount,
-    create: createOpCodes,
-    update: updateOpCodes,
-    icus: icuExpressions.length ? icuExpressions : null
-  };
-  tView.data[index + HEADER_OFFSET] = tI18n;
-}
-/**
- * See `i18nAttributes` above.
- */
-
-
-function i18nAttributesFirstPass(lView, tView, index, values) {
-  var previousElement = getPreviousOrParentTNode();
-  var previousElementIndex = previousElement.index - HEADER_OFFSET;
-  var updateOpCodes = [];
-
-  if (ngDevMode) {
-    attachDebugGetter(updateOpCodes, i18nUpdateOpCodesToString);
-  }
-
-  for (var i = 0; i < values.length; i += 2) {
-    var attrName = values[i];
-    var message = values[i + 1];
-    var parts = message.split(ICU_REGEXP);
-
-    for (var j = 0; j < parts.length; j++) {
-      var value = parts[j];
-
-      if (j & 1) {
-        // Odd indexes are ICU expressions
-        // TODO(ocombe): support ICU expressions in attributes
-        throw new Error('ICU expressions are not yet supported in attributes');
-      } else if (value !== '') {
-        // Even indexes are text (including bindings)
-        var hasBinding = !!value.match(BINDING_REGEXP);
-
-        if (hasBinding) {
-          if (tView.firstCreatePass && tView.data[index + HEADER_OFFSET] === null) {
-            addAllToArray(generateBindingUpdateOpCodes(value, previousElementIndex, attrName), updateOpCodes);
-          }
-        } else {
-          var tNode = getTNode(tView, previousElementIndex); // Set attributes for Elements only, for other types (like ElementContainer),
-          // only set inputs below
-
-          if (tNode.type === 3
-          /* Element */
-          ) {
-              elementAttributeInternal(tNode, lView, attrName, value, null, null);
-            } // Check if that attribute is a directive input
-
-
-          var dataValue = tNode.inputs !== null && tNode.inputs[attrName];
-
-          if (dataValue) {
-            setInputsForProperty(tView, lView, dataValue, attrName, value);
-
-            if (ngDevMode) {
-              var element = getNativeByIndex(previousElementIndex, lView);
-              setNgReflectProperties(lView, element, tNode.type, dataValue, value);
-            }
-          }
-        }
-      }
-    }
-  }
-
-  if (tView.firstCreatePass && tView.data[index + HEADER_OFFSET] === null) {
-    tView.data[index + HEADER_OFFSET] = updateOpCodes;
-  }
-}
-/**
- * Generate the OpCodes to update the bindings of a string.
- *
- * @param str The string containing the bindings.
- * @param destinationNode Index of the destination node which will receive the binding.
- * @param attrName Name of the attribute, if the string belongs to an attribute.
- * @param sanitizeFn Sanitization function used to sanitize the string after update, if necessary.
- */
-
-
-function generateBindingUpdateOpCodes(str, destinationNode, attrName) {
-  var sanitizeFn = arguments.length > 3 && arguments[3] !== undefined ? arguments[3] : null;
-  var updateOpCodes = [null, null]; // Alloc space for mask and size
-
-  if (ngDevMode) {
-    attachDebugGetter(updateOpCodes, i18nUpdateOpCodesToString);
-  }
-
-  var textParts = str.split(BINDING_REGEXP);
-  var mask = 0;
-
-  for (var j = 0; j < textParts.length; j++) {
-    var textValue = textParts[j];
-
-    if (j & 1) {
-      // Odd indexes are bindings
-      var bindingIndex = parseInt(textValue, 10);
-      updateOpCodes.push(-1 - bindingIndex);
-      mask = mask | toMaskBit(bindingIndex);
-    } else if (textValue !== '') {
-      // Even indexes are text
-      updateOpCodes.push(textValue);
-    }
-  }
-
-  updateOpCodes.push(destinationNode << 2
-  /* SHIFT_REF */
-  | (attrName ? 1
-  /* Attr */
-  : 0
-  /* Text */
-  ));
-
-  if (attrName) {
-    updateOpCodes.push(attrName, sanitizeFn);
-  }
-
-  updateOpCodes[0] = mask;
-  updateOpCodes[1] = updateOpCodes.length - 2;
-  return updateOpCodes;
-}
-
-function getBindingMask(icuExpression) {
-  var mask = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 0;
-  mask = mask | toMaskBit(icuExpression.mainBinding);
-  var match;
-
-  for (var i = 0; i < icuExpression.values.length; i++) {
-    var valueArr = icuExpression.values[i];
-
-    for (var j = 0; j < valueArr.length; j++) {
-      var value = valueArr[j];
-
-      if (typeof value === 'string') {
-        while (match = BINDING_REGEXP.exec(value)) {
-          mask = mask | toMaskBit(parseInt(match[1], 10));
-        }
-      } else {
-        mask = getBindingMask(value, mask);
-      }
-    }
-  }
-
-  return mask;
-}
-
-function allocNodeIndex(startIndex) {
-  return startIndex + i18nVarsCount++;
-}
-/**
- * Convert binding index to mask bit.
- *
- * Each index represents a single bit on the bit-mask. Because bit-mask only has 32 bits, we make
- * the 32nd bit share all masks for all bindings higher than 32. Since it is extremely rare to have
- * more than 32 bindings this will be hit very rarely. The downside of hitting this corner case is
- * that we will execute binding code more often than necessary. (penalty of performance)
- */
-
-
-function toMaskBit(bindingIndex) {
-  return 1 << Math.min(bindingIndex, 31);
-}
-
-function isRootTemplateMessage(subTemplateIndex) {
-  return subTemplateIndex === undefined;
-}
-/**
- * Removes everything inside the sub-templates of a message.
- */
-
-
-function removeInnerTemplateTranslation(message) {
-  var match;
-  var res = '';
-  var index = 0;
-  var inTemplate = false;
-  var tagMatched;
-
-  while ((match = SUBTEMPLATE_REGEXP.exec(message)) !== null) {
-    if (!inTemplate) {
-      res += message.substring(index, match.index + match[0].length);
-      tagMatched = match[1];
-      inTemplate = true;
-    } else {
-      if (match[0] === "".concat(MARKER, "/*").concat(tagMatched).concat(MARKER)) {
-        index = match.index;
-        inTemplate = false;
-      }
-    }
-  }
-
-  ngDevMode && assertEqual(inTemplate, false, "Tag mismatch: unable to find the end of the sub-template in the translation \"".concat(message, "\""));
-  res += message.substr(index);
-  return res;
-}
-/**
- * Extracts a part of a message and removes the rest.
- *
- * This method is used for extracting a part of the message associated with a template. A translated
- * message can span multiple templates.
- *
- * Example:
- * ```
- * <div i18n>Translate <span *ngIf>me</span>!</div>
- * ```
- *
- * @param message The message to crop
- * @param subTemplateIndex Index of the sub-template to extract. If undefined it returns the
- * external template and removes all sub-templates.
- */
-
-
-function getTranslationForTemplate(message, subTemplateIndex) {
-  if (isRootTemplateMessage(subTemplateIndex)) {
-    // We want the root template message, ignore all sub-templates
-    return removeInnerTemplateTranslation(message);
-  } else {
-    // We want a specific sub-template
-    var start = message.indexOf(":".concat(subTemplateIndex).concat(MARKER)) + 2 + subTemplateIndex.toString().length;
-    var end = message.search(new RegExp("".concat(MARKER, "\\/\\*\\d+:").concat(subTemplateIndex).concat(MARKER)));
-    return removeInnerTemplateTranslation(message.substring(start, end));
-  }
-}
-/**
- * Generate the OpCodes for ICU expressions.
- *
- * @param tIcus
- * @param icuExpression
- * @param startIndex
- * @param expandoStartIndex
- */
-
-
-function icuStart(tIcus, icuExpression, startIndex, expandoStartIndex) {
-  var createCodes = [];
-  var removeCodes = [];
-  var updateCodes = [];
-  var vars = [];
-  var childIcus = [];
-  var values = icuExpression.values;
-
-  for (var i = 0; i < values.length; i++) {
-    // Each value is an array of strings & other ICU expressions
-    var valueArr = values[i];
-    var nestedIcus = [];
-
-    for (var j = 0; j < valueArr.length; j++) {
-      var value = valueArr[j];
-
-      if (typeof value !== 'string') {
-        // It is an nested ICU expression
-        var icuIndex = nestedIcus.push(value) - 1; // Replace nested ICU expression by a comment node
-
-        valueArr[j] = "<!--\uFFFD".concat(icuIndex, "\uFFFD-->");
-      }
-    }
-
-    var icuCase = parseIcuCase(valueArr.join(''), startIndex, nestedIcus, tIcus, expandoStartIndex);
-    createCodes.push(icuCase.create);
-    removeCodes.push(icuCase.remove);
-    updateCodes.push(icuCase.update);
-    vars.push(icuCase.vars);
-    childIcus.push(icuCase.childIcus);
-  }
-
-  var tIcu = {
-    type: icuExpression.type,
-    vars: vars,
-    currentCaseLViewIndex: HEADER_OFFSET + expandoStartIndex // expandoStartIndex does not include the header so add it.
-    + 1,
-    childIcus: childIcus,
-    cases: icuExpression.cases,
-    create: createCodes,
-    remove: removeCodes,
-    update: updateCodes
-  };
-  tIcus.push(tIcu); // Adding the maximum possible of vars needed (based on the cases with the most vars)
-
-  i18nVarsCount += Math.max.apply(Math, vars);
-}
-/**
- * Parses text containing an ICU expression and produces a JSON object for it.
- * Original code from closure library, modified for Angular.
- *
- * @param pattern Text containing an ICU expression that needs to be parsed.
- *
- */
-
-
-function parseICUBlock(pattern) {
-  var cases = [];
-  var values = [];
-  var icuType = 1
-  /* plural */
-  ;
-  var mainBinding = 0;
-  pattern = pattern.replace(ICU_BLOCK_REGEXP, function (str, binding, type) {
-    if (type === 'select') {
-      icuType = 0
-      /* select */
-      ;
-    } else {
-      icuType = 1
-      /* plural */
-      ;
-    }
-
-    mainBinding = parseInt(binding.substr(1), 10);
-    return '';
-  });
-  var parts = extractParts(pattern); // Looking for (key block)+ sequence. One of the keys has to be "other".
-
-  for (var pos = 0; pos < parts.length;) {
-    var key = parts[pos++].trim();
-
-    if (icuType === 1
-    /* plural */
-    ) {
-        // Key can be "=x", we just want "x"
-        key = key.replace(/\s*(?:=)?(\w+)\s*/, '$1');
-      }
-
-    if (key.length) {
-      cases.push(key);
-    }
-
-    var blocks = extractParts(parts[pos++]);
-
-    if (cases.length > values.length) {
-      values.push(blocks);
-    }
-  } // TODO(ocombe): support ICU expressions in attributes, see #21615
-
-
-  return {
-    type: icuType,
-    mainBinding: mainBinding,
-    cases: cases,
-    values: values
-  };
-}
-/**
- * Transforms a string template into an HTML template and a list of instructions used to update
- * attributes or nodes that contain bindings.
- *
- * @param unsafeHtml The string to parse
- * @param parentIndex
- * @param nestedIcus
- * @param tIcus
- * @param expandoStartIndex
- */
-
-
-function parseIcuCase(unsafeHtml, parentIndex, nestedIcus, tIcus, expandoStartIndex) {
-  var inertBodyHelper = getInertBodyHelper(getDocument());
-  var inertBodyElement = inertBodyHelper.getInertBodyElement(unsafeHtml);
-
-  if (!inertBodyElement) {
-    throw new Error('Unable to generate inert body element');
-  }
-
-  var wrapper = getTemplateContent(inertBodyElement) || inertBodyElement;
-  var opCodes = {
-    vars: 1,
-    childIcus: [],
-    create: [],
-    remove: [],
-    update: []
-  };
-
-  if (ngDevMode) {
-    attachDebugGetter(opCodes.create, i18nMutateOpCodesToString);
-    attachDebugGetter(opCodes.remove, i18nMutateOpCodesToString);
-    attachDebugGetter(opCodes.update, i18nUpdateOpCodesToString);
-  }
-
-  parseNodes(wrapper.firstChild, opCodes, parentIndex, nestedIcus, tIcus, expandoStartIndex);
-  return opCodes;
-}
-/**
- * Breaks pattern into strings and top level {...} blocks.
- * Can be used to break a message into text and ICU expressions, or to break an ICU expression into
- * keys and cases.
- * Original code from closure library, modified for Angular.
- *
- * @param pattern (sub)Pattern to be broken.
- *
- */
-
-
-function extractParts(pattern) {
-  if (!pattern) {
-    return [];
-  }
-
-  var prevPos = 0;
-  var braceStack = [];
-  var results = [];
-  var braces = /[{}]/g; // lastIndex doesn't get set to 0 so we have to.
-
-  braces.lastIndex = 0;
-  var match;
-
-  while (match = braces.exec(pattern)) {
-    var pos = match.index;
-
-    if (match[0] == '}') {
-      braceStack.pop();
-
-      if (braceStack.length == 0) {
-        // End of the block.
-        var block = pattern.substring(prevPos, pos);
-
-        if (ICU_BLOCK_REGEXP.test(block)) {
-          results.push(parseICUBlock(block));
-        } else {
-          results.push(block);
-        }
-
-        prevPos = pos + 1;
-      }
-    } else {
-      if (braceStack.length == 0) {
-        var _substring = pattern.substring(prevPos, pos);
-
-        results.push(_substring);
-        prevPos = pos + 1;
-      }
-
-      braceStack.push('{');
-    }
-  }
-
-  var substring = pattern.substring(prevPos);
-  results.push(substring);
-  return results;
-}
-/**
- * Parses a node, its children and its siblings, and generates the mutate & update OpCodes.
- *
- * @param currentNode The first node to parse
- * @param icuCase The data for the ICU expression case that contains those nodes
- * @param parentIndex Index of the current node's parent
- * @param nestedIcus Data for the nested ICU expressions that this case contains
- * @param tIcus Data for all ICU expressions of the current message
- * @param expandoStartIndex Expando start index for the current ICU expression
- */
-
-
-function parseNodes(currentNode, icuCase, parentIndex, nestedIcus, tIcus, expandoStartIndex) {
-  if (currentNode) {
-    var nestedIcusToCreate = [];
-
-    while (currentNode) {
-      var nextNode = currentNode.nextSibling;
-      var newIndex = expandoStartIndex + ++icuCase.vars;
-
-      switch (currentNode.nodeType) {
-        case Node.ELEMENT_NODE:
-          var element = currentNode;
-          var tagName = element.tagName.toLowerCase();
-
-          if (!VALID_ELEMENTS.hasOwnProperty(tagName)) {
-            // This isn't a valid element, we won't create an element for it
-            icuCase.vars--;
-          } else {
-            icuCase.create.push(ELEMENT_MARKER, tagName, newIndex, parentIndex << 17
-            /* SHIFT_PARENT */
-            | 1
-            /* AppendChild */
-            );
-            var elAttrs = element.attributes;
-
-            for (var i = 0; i < elAttrs.length; i++) {
-              var attr = elAttrs.item(i);
-              var lowerAttrName = attr.name.toLowerCase();
-
-              var _hasBinding = !!attr.value.match(BINDING_REGEXP); // we assume the input string is safe, unless it's using a binding
-
-
-              if (_hasBinding) {
-                if (VALID_ATTRS.hasOwnProperty(lowerAttrName)) {
-                  if (URI_ATTRS[lowerAttrName]) {
-                    addAllToArray(generateBindingUpdateOpCodes(attr.value, newIndex, attr.name, _sanitizeUrl), icuCase.update);
-                  } else if (SRCSET_ATTRS[lowerAttrName]) {
-                    addAllToArray(generateBindingUpdateOpCodes(attr.value, newIndex, attr.name, sanitizeSrcset), icuCase.update);
-                  } else {
-                    addAllToArray(generateBindingUpdateOpCodes(attr.value, newIndex, attr.name), icuCase.update);
-                  }
-                } else {
-                  ngDevMode && console.warn("WARNING: ignoring unsafe attribute value ".concat(lowerAttrName, " on element ").concat(tagName, " (see http://g.co/ng/security#xss)"));
-                }
-              } else {
-                icuCase.create.push(newIndex << 3
-                /* SHIFT_REF */
-                | 4
-                /* Attr */
-                , attr.name, attr.value);
-              }
-            } // Parse the children of this node (if any)
-
-
-            parseNodes(currentNode.firstChild, icuCase, newIndex, nestedIcus, tIcus, expandoStartIndex); // Remove the parent node after the children
-
-            icuCase.remove.push(newIndex << 3
-            /* SHIFT_REF */
-            | 3
-            /* Remove */
-            );
-          }
-
-          break;
-
-        case Node.TEXT_NODE:
-          var value = currentNode.textContent || '';
-          var hasBinding = value.match(BINDING_REGEXP);
-          icuCase.create.push(hasBinding ? '' : value, newIndex, parentIndex << 17
-          /* SHIFT_PARENT */
-          | 1
-          /* AppendChild */
-          );
-          icuCase.remove.push(newIndex << 3
-          /* SHIFT_REF */
-          | 3
-          /* Remove */
-          );
-
-          if (hasBinding) {
-            addAllToArray(generateBindingUpdateOpCodes(value, newIndex), icuCase.update);
-          }
-
-          break;
-
-        case Node.COMMENT_NODE:
-          // Check if the comment node is a placeholder for a nested ICU
-          var match = NESTED_ICU.exec(currentNode.textContent || '');
-
-          if (match) {
-            var nestedIcuIndex = parseInt(match[1], 10);
-            var newLocal = ngDevMode ? "nested ICU ".concat(nestedIcuIndex) : ''; // Create the comment node that will anchor the ICU expression
-
-            icuCase.create.push(COMMENT_MARKER, newLocal, newIndex, parentIndex << 17
-            /* SHIFT_PARENT */
-            | 1
-            /* AppendChild */
-            );
-            var nestedIcu = nestedIcus[nestedIcuIndex];
-            nestedIcusToCreate.push([nestedIcu, newIndex]);
-          } else {
-            // We do not handle any other type of comment
-            icuCase.vars--;
-          }
-
-          break;
-
-        default:
-          // We do not handle any other type of element
-          icuCase.vars--;
-      }
-
-      currentNode = nextNode;
-    }
-
-    for (var _i6 = 0; _i6 < nestedIcusToCreate.length; _i6++) {
-      var _nestedIcu = nestedIcusToCreate[_i6][0];
-      var nestedIcuNodeIndex = nestedIcusToCreate[_i6][1];
-      icuStart(tIcus, _nestedIcu, nestedIcuNodeIndex, expandoStartIndex + icuCase.vars); // Since this is recursive, the last TIcu that was pushed is the one we want
-
-      var nestTIcuIndex = tIcus.length - 1;
-      icuCase.vars += Math.max.apply(Math, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_4__["default"])(tIcus[nestTIcuIndex].vars));
-      icuCase.childIcus.push(nestTIcuIndex);
-      var mask = getBindingMask(_nestedIcu);
-      icuCase.update.push(toMaskBit(_nestedIcu.mainBinding), // mask of the main binding
-      3, // skip 3 opCodes if not changed
-      -1 - _nestedIcu.mainBinding, nestedIcuNodeIndex << 2
-      /* SHIFT_REF */
-      | 2
-      /* IcuSwitch */
-      , // FIXME(misko): Index should be part of the opcode
-      nestTIcuIndex, mask, // mask of all the bindings of this ICU expression
-      2, // skip 2 opCodes if not changed
-      nestedIcuNodeIndex << 2
-      /* SHIFT_REF */
-      | 3
-      /* IcuUpdate */
-      , nestTIcuIndex);
-      icuCase.remove.push(nestTIcuIndex << 3
-      /* SHIFT_REF */
-      | 6
-      /* RemoveNestedIcu */
-      , // FIXME(misko): Index should be part of the opcode
-      nestedIcuNodeIndex << 3
-      /* SHIFT_REF */
-      | 3
-      /* Remove */
-      );
-    }
-  }
-}
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-// i18nPostprocess consts
-
-
-var ROOT_TEMPLATE_ID = 0;
-var PP_MULTI_VALUE_PLACEHOLDERS_REGEXP = /\[(�.+?�?)\]/;
-var PP_PLACEHOLDERS_REGEXP = /\[(�.+?�?)\]|(�\/?\*\d+:\d+�)/g;
-var PP_ICU_VARS_REGEXP = /({\s*)(VAR_(PLURAL|SELECT)(_\d+)?)(\s*,)/g;
-var PP_ICU_PLACEHOLDERS_REGEXP = /{([A-Z0-9_]+)}/g;
-var PP_ICUS_REGEXP = /�I18N_EXP_(ICU(_\d+)?)�/g;
-var PP_CLOSE_TEMPLATE_REGEXP = /\/\*/;
-var PP_TEMPLATE_ID_REGEXP = /\d+\:(\d+)/;
-/**
- * Handles message string post-processing for internationalization.
- *
- * Handles message string post-processing by transforming it from intermediate
- * format (that might contain some markers that we need to replace) to the final
- * form, consumable by i18nStart instruction. Post processing steps include:
- *
- * 1. Resolve all multi-value cases (like [�*1:1��#2:1�|�#4:1�|�5�])
- * 2. Replace all ICU vars (like "VAR_PLURAL")
- * 3. Replace all placeholders used inside ICUs in a form of {PLACEHOLDER}
- * 4. Replace all ICU references with corresponding values (like �ICU_EXP_ICU_1�)
- *    in case multiple ICUs have the same placeholder name
- *
- * @param message Raw translation string for post processing
- * @param replacements Set of replacements that should be applied
- *
- * @returns Transformed string that can be consumed by i18nStart instruction
- *
- * @codeGenApi
- */
-
-function i18nPostprocess(message) {
-  var replacements = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
-
-  /**
-   * Step 1: resolve all multi-value placeholders like [�#5�|�*1:1��#2:1�|�#4:1�]
-   *
-   * Note: due to the way we process nested templates (BFS), multi-value placeholders are typically
-   * grouped by templates, for example: [�#5�|�#6�|�#1:1�|�#3:2�] where �#5� and �#6� belong to root
-   * template, �#1:1� belong to nested template with index 1 and �#1:2� - nested template with index
-   * 3. However in real templates the order might be different: i.e. �#1:1� and/or �#3:2� may go in
-   * front of �#6�. The post processing step restores the right order by keeping track of the
-   * template id stack and looks for placeholders that belong to the currently active template.
-   */
-  var result = message;
-
-  if (PP_MULTI_VALUE_PLACEHOLDERS_REGEXP.test(message)) {
-    var matches = {};
-    var templateIdsStack = [ROOT_TEMPLATE_ID];
-    result = result.replace(PP_PLACEHOLDERS_REGEXP, function (m, phs, tmpl) {
-      var content = phs || tmpl;
-      var placeholders = matches[content] || [];
-
-      if (!placeholders.length) {
-        content.split('|').forEach(function (placeholder) {
-          var match = placeholder.match(PP_TEMPLATE_ID_REGEXP);
-          var templateId = match ? parseInt(match[1], 10) : ROOT_TEMPLATE_ID;
-          var isCloseTemplateTag = PP_CLOSE_TEMPLATE_REGEXP.test(placeholder);
-          placeholders.push([templateId, isCloseTemplateTag, placeholder]);
-        });
-        matches[content] = placeholders;
-      }
-
-      if (!placeholders.length) {
-        throw new Error("i18n postprocess: unmatched placeholder - ".concat(content));
-      }
-
-      var currentTemplateId = templateIdsStack[templateIdsStack.length - 1];
-      var idx = 0; // find placeholder index that matches current template id
-
-      for (var i = 0; i < placeholders.length; i++) {
-        if (placeholders[i][0] === currentTemplateId) {
-          idx = i;
-          break;
-        }
-      } // update template id stack based on the current tag extracted
-
-
-      var _placeholders$idx = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_3__["default"])(placeholders[idx], 3),
-          templateId = _placeholders$idx[0],
-          isCloseTemplateTag = _placeholders$idx[1],
-          placeholder = _placeholders$idx[2];
-
-      if (isCloseTemplateTag) {
-        templateIdsStack.pop();
-      } else if (currentTemplateId !== templateId) {
-        templateIdsStack.push(templateId);
-      } // remove processed tag from the list
-
-
-      placeholders.splice(idx, 1);
-      return placeholder;
-    });
-  } // return current result if no replacements specified
-
-
-  if (!Object.keys(replacements).length) {
-    return result;
-  }
-  /**
-   * Step 2: replace all ICU vars (like "VAR_PLURAL")
-   */
-
-
-  result = result.replace(PP_ICU_VARS_REGEXP, function (match, start, key, _type, _idx, end) {
-    return replacements.hasOwnProperty(key) ? "".concat(start).concat(replacements[key]).concat(end) : match;
-  });
-  /**
-   * Step 3: replace all placeholders used inside ICUs in a form of {PLACEHOLDER}
-   */
-
-  result = result.replace(PP_ICU_PLACEHOLDERS_REGEXP, function (match, key) {
-    return replacements.hasOwnProperty(key) ? replacements[key] : match;
-  });
-  /**
-   * Step 4: replace all ICU references with corresponding values (like �ICU_EXP_ICU_1�) in case
-   * multiple ICUs have the same placeholder name
-   */
-
-  result = result.replace(PP_ICUS_REGEXP, function (match, key) {
-    if (replacements.hasOwnProperty(key)) {
-      var list = replacements[key];
-
-      if (!list.length) {
-        throw new Error("i18n postprocess: unmatched ICU - ".concat(match, " with key: ").concat(key));
-      }
-
-      return list.shift();
-    }
-
-    return match;
-  });
-  return result;
-}
-/**
- * @license
- * Copyright Google LLC All Rights Reserved.
- *
- * Use of this source code is governed by an MIT-style license that can be
- * found in the LICENSE file at https://angular.io/license
- */
-
-/**
- * Marks a block of text as translatable.
- *
- * The instructions `i18nStart` and `i18nEnd` mark the translation block in the template.
- * The translation `message` is the value which is locale specific. The translation string may
- * contain placeholders which associate inner elements and sub-templates within the translation.
- *
- * The translation `message` placeholders are:
- * - `�{index}(:{block})�`: *Binding Placeholder*: Marks a location where an expression will be
- *   interpolated into. The placeholder `index` points to the expression binding index. An optional
- *   `block` that matches the sub-template in which it was declared.
- * - `�#{index}(:{block})�`/`�/#{index}(:{block})�`: *Element Placeholder*:  Marks the beginning
- *   and end of DOM element that were embedded in the original translation block. The placeholder
- *   `index` points to the element index in the template instructions set. An optional `block` that
- *   matches the sub-template in which it was declared.
- * - `�!{index}(:{block})�`/`�/!{index}(:{block})�`: *Projection Placeholder*:  Marks the
- *   beginning and end of <ng-content> that was embedded in the original translation block.
- *   The placeholder `index` points to the element index in the template instructions set.
- *   An optional `block` that matches the sub-template in which it was declared.
- * - `�*{index}:{block}�`/`�/*{index}:{block}�`: *Sub-template Placeholder*: Sub-templates must be
- *   split up and translated separately in each angular template function. The `index` points to the
- *   `template` instruction index. A `block` that matches the sub-template in which it was declared.
- *
- * @param index A unique index of the translation in the static block.
- * @param messageIndex An index of the translation message from the `def.consts` array.
- * @param subTemplateIndex Optional sub-template index in the `message`.
- *
- * @codeGenApi
- */
-
-
-function ɵɵi18nStart(index, messageIndex, subTemplateIndex) {
-  var tView = getTView();
-  ngDevMode && assertDefined(tView, "tView should be defined");
-  var message = getConstant(tView.consts, messageIndex);
-  pushI18nIndex(index); // We need to delay projections until `i18nEnd`
-
-  setDelayProjection(true);
-
-  if (tView.firstCreatePass && tView.data[index + HEADER_OFFSET] === null) {
-    i18nStartFirstPass(getLView(), tView, index, message, subTemplateIndex);
-  }
-}
-/**
- * Translates a translation block marked by `i18nStart` and `i18nEnd`. It inserts the text/ICU nodes
- * into the render tree, moves the placeholder nodes and removes the deleted nodes.
- *
- * @codeGenApi
- */
-
-
-function ɵɵi18nEnd() {
-  var lView = getLView();
-  var tView = getTView();
-  ngDevMode && assertDefined(tView, "tView should be defined");
-  i18nEndFirstPass(tView, lView); // Stop delaying projections
-
-  setDelayProjection(false);
-}
-/**
- *
- * Use this instruction to create a translation block that doesn't contain any placeholder.
- * It calls both {@link i18nStart} and {@link i18nEnd} in one instruction.
- *
- * The translation `message` is the value which is locale specific. The translation string may
- * contain placeholders which associate inner elements and sub-templates within the translation.
- *
- * The translation `message` placeholders are:
- * - `�{index}(:{block})�`: *Binding Placeholder*: Marks a location where an expression will be
- *   interpolated into. The placeholder `index` points to the expression binding index. An optional
- *   `block` that matches the sub-template in which it was declared.
- * - `�#{index}(:{block})�`/`�/#{index}(:{block})�`: *Element Placeholder*:  Marks the beginning
- *   and end of DOM element that were embedded in the original translation block. The placeholder
- *   `index` points to the element index in the template instructions set. An optional `block` that
- *   matches the sub-template in which it was declared.
- * - `�*{index}:{block}�`/`�/*{index}:{block}�`: *Sub-template Placeholder*: Sub-templates must be
- *   split up and translated separately in each angular template function. The `index` points to the
- *   `template` instruction index. A `block` that matches the sub-template in which it was declared.
- *
- * @param index A unique index of the translation in the static block.
- * @param messageIndex An index of the translation message from the `def.consts` array.
- * @param subTemplateIndex Optional sub-template index in the `message`.
- *
- * @codeGenApi
- */
-
-
-function ɵɵi18n(index, messageIndex, subTemplateIndex) {
-  ɵɵi18nStart(index, messageIndex, subTemplateIndex);
-  ɵɵi18nEnd();
-}
-/**
- * Marks a list of attributes as translatable.
- *
- * @param index A unique index in the static block
- * @param values
- *
- * @codeGenApi
- */
-
-
-function ɵɵi18nAttributes(index, attrsIndex) {
-  var lView = getLView();
-  var tView = getTView();
-  ngDevMode && assertDefined(tView, "tView should be defined");
-  var attrs = getConstant(tView.consts, attrsIndex);
-  i18nAttributesFirstPass(lView, tView, index, attrs);
-}
-/**
- * Stores the values of the bindings during each update cycle in order to determine if we need to
- * update the translated nodes.
- *
- * @param value The binding's value
- * @returns This function returns itself so that it may be chained
- * (e.g. `i18nExp(ctx.name)(ctx.title)`)
- *
- * @codeGenApi
- */
-
-
-function ɵɵi18nExp(value) {
-  var lView = getLView();
-  setMaskBit(bindingUpdated(lView, nextBindingIndex(), value));
-  return ɵɵi18nExp;
-}
-/**
- * Updates a translation block or an i18n attribute when the bindings have changed.
- *
- * @param index Index of either {@link i18nStart} (translation block) or {@link i18nAttributes}
- * (i18n attribute) on which it should update the content.
- *
- * @codeGenApi
- */
-
-
-function ɵɵi18nApply(index) {
-  applyI18n(getTView(), getLView(), index);
-}
-/**
- * Handles message string post-processing for internationalization.
- *
- * Handles message string post-processing by transforming it from intermediate
- * format (that might contain some markers that we need to replace) to the final
- * form, consumable by i18nStart instruction. Post processing steps include:
- *
- * 1. Resolve all multi-value cases (like [�*1:1��#2:1�|�#4:1�|�5�])
- * 2. Replace all ICU vars (like "VAR_PLURAL")
- * 3. Replace all placeholders used inside ICUs in a form of {PLACEHOLDER}
- * 4. Replace all ICU references with corresponding values (like �ICU_EXP_ICU_1�)
- *    in case multiple ICUs have the same placeholder name
- *
- * @param message Raw translation string for post processing
- * @param replacements Set of replacements that should be applied
- *
- * @returns Transformed string that can be consumed by i18nStart instruction
- *
- * @codeGenApi
- */
-
-
-function ɵɵi18nPostprocess(message) {
-  var replacements = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
-  return i18nPostprocess(message, replacements);
-}
 /**
  * @license
  * Copyright Google LLC All Rights Reserved.
@@ -94392,23 +94668,42 @@ function assertSameOrNotExisting(id, type, incoming) {
 }
 
 function registerNgModuleType(ngModuleType) {
-  if (ngModuleType.ɵmod.id !== null) {
-    var id = ngModuleType.ɵmod.id;
-    var existing = modules.get(id);
-    assertSameOrNotExisting(id, existing, ngModuleType);
-    modules.set(id, ngModuleType);
-  }
+  var visited = new Set();
+  recurse(ngModuleType);
 
-  var imports = ngModuleType.ɵmod.imports;
+  function recurse(ngModuleType) {
+    // The imports array of an NgModule must refer to other NgModules,
+    // so an error is thrown if no module definition is available.
+    var def = getNgModuleDef(ngModuleType,
+    /* throwNotFound */
+    true);
+    var id = def.id;
 
-  if (imports instanceof Function) {
-    imports = imports();
-  }
+    if (id !== null) {
+      var existing = modules.get(id);
+      assertSameOrNotExisting(id, existing, ngModuleType);
+      modules.set(id, ngModuleType);
+    }
 
-  if (imports) {
-    imports.forEach(function (i) {
-      return registerNgModuleType(i);
-    });
+    var imports = maybeUnwrapFn(def.imports);
+
+    var _iterator4 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(imports),
+        _step4;
+
+    try {
+      for (_iterator4.s(); !(_step4 = _iterator4.n()).done;) {
+        var i = _step4.value;
+
+        if (!visited.has(i)) {
+          visited.add(i);
+          recurse(i);
+        }
+      }
+    } catch (err) {
+      _iterator4.e(err);
+    } finally {
+      _iterator4.f();
+    }
   }
 }
 
@@ -94429,9 +94724,9 @@ function getRegisteredNgModuleType(id) {
 
 
 var NgModuleRef$1 = /*#__PURE__*/function (_NgModuleRef) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(NgModuleRef$1, _NgModuleRef);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(NgModuleRef$1, _NgModuleRef);
 
-  var _super17 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(NgModuleRef$1);
+  var _super17 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(NgModuleRef$1);
 
   function NgModuleRef$1(ngModuleType, _parent) {
     var _this17;
@@ -94507,9 +94802,9 @@ var NgModuleRef$1 = /*#__PURE__*/function (_NgModuleRef) {
 }(NgModuleRef);
 
 var NgModuleFactory$1 = /*#__PURE__*/function (_NgModuleFactory) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(NgModuleFactory$1, _NgModuleFactory);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(NgModuleFactory$1, _NgModuleFactory);
 
-  var _super18 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(NgModuleFactory$1);
+  var _super18 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(NgModuleFactory$1);
 
   function NgModuleFactory$1(moduleType) {
     var _this18;
@@ -94955,15 +95250,21 @@ function ɵɵpipe(index, pipeName) {
   }
 
   var pipeFactory = pipeDef.factory || (pipeDef.factory = getFactoryDef(pipeDef.type, true));
-  var previousInjectImplementation = setInjectImplementation(ɵɵdirectiveInject); // DI for pipes is supposed to behave like directives when placed on a component
-  // host node, which means that we have to disable access to `viewProviders`.
+  var previousInjectImplementation = setInjectImplementation(ɵɵdirectiveInject);
 
-  var previousIncludeViewProviders = setIncludeViewProviders(false);
-  var pipeInstance = pipeFactory();
-  setIncludeViewProviders(previousIncludeViewProviders);
-  setInjectImplementation(previousInjectImplementation);
-  store(tView, getLView(), index, pipeInstance);
-  return pipeInstance;
+  try {
+    // DI for pipes is supposed to behave like directives when placed on a component
+    // host node, which means that we have to disable access to `viewProviders`.
+    var previousIncludeViewProviders = setIncludeViewProviders(false);
+    var pipeInstance = pipeFactory();
+    setIncludeViewProviders(previousIncludeViewProviders);
+    store(tView, getLView(), index, pipeInstance);
+    return pipeInstance;
+  } finally {
+    // we have to restore the injector implementation in finally, just in case the creation of the
+    // pipe throws an error.
+    setInjectImplementation(previousInjectImplementation);
+  }
 }
 /**
  * Searches the pipe registry for a pipe with the given name. If one is found,
@@ -95123,9 +95424,9 @@ function unwrapValue$1(lView, newValue) {
 
 
 var EventEmitter_ = /*#__PURE__*/function (_Subject) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(EventEmitter_, _Subject);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(EventEmitter_, _Subject);
 
-  var _super19 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(EventEmitter_);
+  var _super19 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(EventEmitter_);
 
   function EventEmitter_() {
     var _this19;
@@ -95676,7 +95977,7 @@ var TQuery_ = /*#__PURE__*/function () {
         // to go past `<ng-container>` to determine <i #target> parent node (but we shouldn't traverse
         // up past the query's host node!).
 
-        while (parent !== null && parent.type === 4
+        while (parent !== null && parent.type === 3
         /* ElementContainer */
         && parent.index !== declarationNodeIdx) {
           parent = parent.parent;
@@ -95772,9 +96073,9 @@ function getIdxOfMatchingSelector(tNode, selector) {
 }
 
 function createResultByTNodeType(tNode, currentView) {
-  if (tNode.type === 3
+  if (tNode.type === 2
   /* Element */
-  || tNode.type === 4
+  || tNode.type === 3
   /* ElementContainer */
   ) {
       return createElementRef(ElementRef, tNode, currentView);
@@ -95806,11 +96107,11 @@ function createSpecialToken(lView, tNode, read) {
   } else if (read === TemplateRef) {
     return createTemplateRef(TemplateRef, ElementRef, tNode, lView);
   } else if (read === ViewContainerRef) {
-    ngDevMode && assertNodeOfPossibleTypes(tNode, [3
+    ngDevMode && assertNodeOfPossibleTypes(tNode, [2
     /* Element */
     , 0
     /* Container */
-    , 4
+    , 3
     /* ElementContainer */
     ]);
     return createContainerRef(ViewContainerRef, ElementRef, tNode, lView);
@@ -95876,8 +96177,8 @@ function collectQueryResults(tView, lView, queryIndex, result) {
         var declarationLContainer = lView[-tNodeIdx];
         ngDevMode && assertLContainer(declarationLContainer); // collect matches for views inserted in this container
 
-        for (var _i7 = CONTAINER_HEADER_OFFSET; _i7 < declarationLContainer.length; _i7++) {
-          var embeddedLView = declarationLContainer[_i7];
+        for (var _i8 = CONTAINER_HEADER_OFFSET; _i8 < declarationLContainer.length; _i8++) {
+          var embeddedLView = declarationLContainer[_i8];
 
           if (embeddedLView[DECLARATION_LCONTAINER] === embeddedLView[PARENT]) {
             collectQueryResults(embeddedLView[TVIEW], embeddedLView, childQueryIndex, result);
@@ -95889,8 +96190,8 @@ function collectQueryResults(tView, lView, queryIndex, result) {
         if (declarationLContainer[MOVED_VIEWS] !== null) {
           var embeddedLViews = declarationLContainer[MOVED_VIEWS];
 
-          for (var _i8 = 0; _i8 < embeddedLViews.length; _i8++) {
-            var _embeddedLView = embeddedLViews[_i8];
+          for (var _i9 = 0; _i9 < embeddedLViews.length; _i9++) {
+            var _embeddedLView = embeddedLViews[_i9];
             collectQueryResults(_embeddedLView[TVIEW], _embeddedLView, childQueryIndex, result);
           }
         }
@@ -95987,7 +96288,7 @@ function viewQueryInternal(tView, lView, predicate, descend, read, isStatic) {
 
 
 function ɵɵcontentQuery(directiveIndex, predicate, descend, read) {
-  contentQueryInternal(getTView(), getLView(), predicate, descend, read, false, getPreviousOrParentTNode(), directiveIndex);
+  contentQueryInternal(getTView(), getLView(), predicate, descend, read, false, getCurrentTNode(), directiveIndex);
 }
 /**
  * Registers a QueryList, associated with a static content query, for later refresh
@@ -96004,7 +96305,7 @@ function ɵɵcontentQuery(directiveIndex, predicate, descend, read) {
 
 
 function ɵɵstaticContentQuery(directiveIndex, predicate, descend, read) {
-  contentQueryInternal(getTView(), getLView(), predicate, descend, read, true, getPreviousOrParentTNode(), directiveIndex);
+  contentQueryInternal(getTView(), getLView(), predicate, descend, read, true, getCurrentTNode(), directiveIndex);
 }
 
 function contentQueryInternal(tView, lView, predicate, descend, read, isStatic, tNode, directiveIndex) {
@@ -96092,7 +96393,7 @@ function ɵɵinjectPipeChangeDetectorRef() {
   var value = injectChangeDetectorRef(true);
 
   if (value == null && !(flags & InjectFlags.Optional)) {
-    throw new Error("No provider for ChangeDetectorRef!");
+    throwProviderNotFoundError('ChangeDetectorRef');
   } else {
     return value;
   }
@@ -96230,7 +96531,6 @@ var ɵ0$d = function ɵ0$d() {
     'ɵɵstylePropInterpolate8': ɵɵstylePropInterpolate8,
     'ɵɵstylePropInterpolateV': ɵɵstylePropInterpolateV,
     'ɵɵclassProp': ɵɵclassProp,
-    'ɵɵselect': ɵɵselect,
     'ɵɵadvance': ɵɵadvance,
     'ɵɵtemplate': ɵɵtemplate,
     'ɵɵtext': ɵɵtext,
@@ -99668,34 +99968,34 @@ var ApplicationRef = /*#__PURE__*/function () {
       try {
         this._runningTick = true;
 
-        var _iterator4 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_7__["default"])(this._views),
-            _step4;
+        var _iterator5 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(this._views),
+            _step5;
 
         try {
-          for (_iterator4.s(); !(_step4 = _iterator4.n()).done;) {
-            var _view2 = _step4.value;
+          for (_iterator5.s(); !(_step5 = _iterator5.n()).done;) {
+            var _view2 = _step5.value;
 
             _view2.detectChanges();
           }
         } catch (err) {
-          _iterator4.e(err);
+          _iterator5.e(err);
         } finally {
-          _iterator4.f();
+          _iterator5.f();
         }
 
         if (this._enforceNoNewChanges) {
-          var _iterator5 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_7__["default"])(this._views),
-              _step5;
+          var _iterator6 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(this._views),
+              _step6;
 
           try {
-            for (_iterator5.s(); !(_step5 = _iterator5.n()).done;) {
-              var view = _step5.value;
+            for (_iterator6.s(); !(_step6 = _iterator6.n()).done;) {
+              var view = _step6.value;
               view.checkNoChanges();
             }
           } catch (err) {
-            _iterator5.e(err);
+            _iterator6.e(err);
           } finally {
-            _iterator5.f();
+            _iterator6.f();
           }
         }
       } catch (e) {
@@ -100068,9 +100368,9 @@ function checkNotEmpty(value, modulePath, exportName) {
 
 
 var ViewRef$1 = /*#__PURE__*/function (_ChangeDetectorRef) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(ViewRef$1, _ChangeDetectorRef);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(ViewRef$1, _ChangeDetectorRef);
 
-  var _super20 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(ViewRef$1);
+  var _super20 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(ViewRef$1);
 
   function ViewRef$1() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__["default"])(this, ViewRef$1);
@@ -100136,9 +100436,9 @@ var ViewRef$1 = /*#__PURE__*/function (_ChangeDetectorRef) {
 
 
 var EmbeddedViewRef = /*#__PURE__*/function (_ViewRef$) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(EmbeddedViewRef, _ViewRef$);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(EmbeddedViewRef, _ViewRef$);
 
-  var _super21 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(EmbeddedViewRef);
+  var _super21 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(EmbeddedViewRef);
 
   function EmbeddedViewRef() {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__["default"])(this, EmbeddedViewRef);
@@ -100221,9 +100521,9 @@ var DebugNode__PRE_R3__ = /*#__PURE__*/function () {
 }();
 
 var DebugElement__PRE_R3__ = /*#__PURE__*/function (_DebugNode__PRE_R3__) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(DebugElement__PRE_R3__, _DebugNode__PRE_R3__);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(DebugElement__PRE_R3__, _DebugNode__PRE_R3__);
 
-  var _super22 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(DebugElement__PRE_R3__);
+  var _super22 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(DebugElement__PRE_R3__);
 
   function DebugElement__PRE_R3__(nativeNode, parent, _debugContext) {
     var _this32;
@@ -100429,9 +100729,9 @@ var DebugNode__POST_R3__ = /*#__PURE__*/function () {
 }();
 
 var DebugElement__POST_R3__ = /*#__PURE__*/function (_DebugNode__POST_R3__) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(DebugElement__POST_R3__, _DebugNode__POST_R3__);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(DebugElement__POST_R3__, _DebugNode__POST_R3__);
 
-  var _super23 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(DebugElement__POST_R3__);
+  var _super23 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(DebugElement__POST_R3__);
 
   function DebugElement__POST_R3__(nativeNode) {
     Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_classCallCheck__WEBPACK_IMPORTED_MODULE_10__["default"])(this, DebugElement__POST_R3__);
@@ -100590,8 +100890,8 @@ var DebugElement__POST_R3__ = /*#__PURE__*/function (_DebugNode__POST_R3__) {
 
       var eAttrs = element.attributes;
 
-      for (var _i9 = 0; _i9 < eAttrs.length; _i9++) {
-        var attr = eAttrs[_i9];
+      for (var _i10 = 0; _i10 < eAttrs.length; _i10++) {
+        var attr = eAttrs[_i10];
         var lowercaseName = attr.name.toLowerCase(); // Make sure that we don't assign the same attribute both in its
         // case-sensitive form and the lower-cased one from the browser.
 
@@ -100716,11 +101016,12 @@ function _queryAllR3(parentElement, predicate, matches, elementsOnly) {
 
 
 function _queryNodeChildrenR3(tNode, lView, predicate, matches, elementsOnly, rootNativeNode) {
+  ngDevMode && assertTNodeForLView(tNode, lView);
   var nativeNode = getNativeByTNodeOrNull(tNode, lView); // For each type of TNode, specific logic is executed.
 
-  if (tNode.type === 3
+  if (tNode.type === 2
   /* Element */
-  || tNode.type === 4
+  || tNode.type === 3
   /* ElementContainer */
   ) {
       // Case 1: the TNode is an element
@@ -100780,19 +101081,19 @@ function _queryNodeChildrenR3(tNode, lView, predicate, matches, elementsOnly, ro
       var head = componentHost.projection[tNode.projection];
 
       if (Array.isArray(head)) {
-        var _iterator6 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_7__["default"])(head),
-            _step6;
+        var _iterator7 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createForOfIteratorHelper__WEBPACK_IMPORTED_MODULE_6__["default"])(head),
+            _step7;
 
         try {
-          for (_iterator6.s(); !(_step6 = _iterator6.n()).done;) {
-            var _nativeNode2 = _step6.value;
+          for (_iterator7.s(); !(_step7 = _iterator7.n()).done;) {
+            var _nativeNode2 = _step7.value;
 
             _addQueryMatchR3(_nativeNode2, predicate, matches, elementsOnly, rootNativeNode);
           }
         } catch (err) {
-          _iterator6.e(err);
+          _iterator7.e(err);
         } finally {
-          _iterator6.f();
+          _iterator7.f();
         }
       } else if (head) {
         var nextLView = _componentView[PARENT];
@@ -100832,8 +101133,11 @@ function _queryNodeChildrenR3(tNode, lView, predicate, matches, elementsOnly, ro
 function _queryNodeChildrenInContainerR3(lContainer, predicate, matches, elementsOnly, rootNativeNode) {
   for (var i = CONTAINER_HEADER_OFFSET; i < lContainer.length; i++) {
     var childView = lContainer[i];
+    var firstChild = childView[TVIEW].firstChild;
 
-    _queryNodeChildrenR3(childView[TVIEW].node, childView, predicate, matches, elementsOnly, rootNativeNode);
+    if (firstChild) {
+      _queryNodeChildrenR3(firstChild, childView, predicate, matches, elementsOnly, rootNativeNode);
+    }
   }
 }
 /**
@@ -100870,7 +101174,7 @@ function _addQueryMatchR3(nativeNode, predicate, matches, elementsOnly, rootNati
  *
  * @param nativeNode the current native node
  * @param predicate the predicate to match
- * @param matches the list of positive matches
+ * @param matches the list where matches are stored
  * @param elementsOnly whether only elements should be searched
  */
 
@@ -101319,12 +101623,12 @@ function elementDef(checkIndex, flags, matchedQueriesDsl, ngContentIndex, childC
   outputs = outputs || [];
   var outputDefs = [];
 
-  for (var _i10 = 0; _i10 < outputs.length; _i10++) {
-    var _outputs$_i = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_3__["default"])(outputs[_i10], 2),
+  for (var _i11 = 0; _i11 < outputs.length; _i11++) {
+    var _outputs$_i = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_slicedToArray__WEBPACK_IMPORTED_MODULE_3__["default"])(outputs[_i11], 2),
         target = _outputs$_i[0],
         eventName = _outputs$_i[1];
 
-    outputDefs[_i10] = {
+    outputDefs[_i11] = {
       type: 0
       /* ElementOutput */
       ,
@@ -101678,19 +101982,19 @@ function dirtyParentQueries(view) {
   if (view.def.nodeFlags & 134217728
   /* TypeViewQuery */
   ) {
-      for (var _i11 = 0; _i11 < view.def.nodes.length; _i11++) {
-        var _nodeDef = view.def.nodes[_i11];
+      for (var _i12 = 0; _i12 < view.def.nodes.length; _i12++) {
+        var _nodeDef = view.def.nodes[_i12];
 
         if (_nodeDef.flags & 134217728
         /* TypeViewQuery */
         && _nodeDef.flags & 536870912
         /* DynamicQuery */
         ) {
-          asQueryList(view, _i11).setDirty();
+          asQueryList(view, _i12).setDirty();
         } // only visit the root nodes
 
 
-        _i11 += _nodeDef.childCount;
+        _i12 += _nodeDef.childCount;
       }
     }
 }
@@ -102120,8 +102424,8 @@ function checkAndUpdatePureExpressionDynamic(view, def, values) {
       :
         value = {};
 
-        for (var _i12 = 0; _i12 < values.length; _i12++) {
-          value[bindings[_i12].name] = values[_i12];
+        for (var _i13 = 0; _i13 < values.length; _i13++) {
+          value[bindings[_i13].name] = values[_i13];
         }
 
         break;
@@ -102264,8 +102568,8 @@ function checkAndUpdateTextDynamic(view, def, values) {
   if (changed) {
     var value = '';
 
-    for (var _i13 = 0; _i13 < values.length; _i13++) {
-      value = value + _addInterpolationPart(values[_i13], bindings[_i13]);
+    for (var _i14 = 0; _i14 < values.length; _i14++) {
+      value = value + _addInterpolationPart(values[_i14], bindings[_i14]);
     }
 
     value = def.text.prefix + value;
@@ -102845,8 +103149,8 @@ function markProjectedViewsForCheck(view) {
         var projectedViews = asElementData(view, i).template._projectedViews;
 
         if (projectedViews) {
-          for (var _i14 = 0; _i14 < projectedViews.length; _i14++) {
-            var projectedView = projectedViews[_i14];
+          for (var _i15 = 0; _i15 < projectedViews.length; _i15++) {
+            var projectedView = projectedViews[_i15];
             projectedView.state |= 32
             /* CheckProjectedView */
             ;
@@ -103438,8 +103742,8 @@ function applyProviderOverridesToView(def) {
     var elIndicesWithOverwrittenProviders = [];
     var lastElementDef = null;
 
-    for (var _i15 = 0; _i15 < def.nodes.length; _i15++) {
-      var nodeDef = def.nodes[_i15];
+    for (var _i16 = 0; _i16 < def.nodes.length; _i16++) {
+      var nodeDef = def.nodes[_i16];
 
       if (nodeDef.flags & 1
       /* TypeElement */
@@ -103459,8 +103763,8 @@ function applyProviderOverridesToView(def) {
   }
 
   function applyProviderOverridesToElement(viewDef, elIndex) {
-    for (var _i16 = elIndex + 1; _i16 < viewDef.nodes.length; _i16++) {
-      var nodeDef = viewDef.nodes[_i16];
+    for (var _i17 = elIndex + 1; _i17 < viewDef.nodes.length; _i17++) {
+      var nodeDef = viewDef.nodes[_i17];
 
       if (nodeDef.flags & 1
       /* TypeElement */
@@ -104342,9 +104646,9 @@ function cloneNgModuleDefinition(def) {
 }
 
 var NgModuleFactory_ = /*#__PURE__*/function (_NgModuleFactory2) {
-  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_8__["default"])(NgModuleFactory_, _NgModuleFactory2);
+  Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_inherits__WEBPACK_IMPORTED_MODULE_7__["default"])(NgModuleFactory_, _NgModuleFactory2);
 
-  var _super24 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_9__["default"])(NgModuleFactory_);
+  var _super24 = Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_createSuper__WEBPACK_IMPORTED_MODULE_8__["default"])(NgModuleFactory_);
 
   function NgModuleFactory_(moduleType, _bootstrapComponents, _ngModuleDefFactory) {
     var _this34;
@@ -104416,7 +104720,7 @@ var NgModuleFactory_ = /*#__PURE__*/function (_NgModuleFactory2) {
  */
 
 
-if (ngDevMode) {
+if (typeof ngDevMode !== 'undefined' && ngDevMode) {
   // This helper is to give a reasonable error message to people upgrading to v9 that have not yet
   // installed `@angular/localize` in their app.
   // tslint:disable-next-line: no-toplevel-property-access
@@ -105134,7 +105438,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 /**
- * @license Angular v10.1.0
+ * @license Angular v10.2.3
  * (c) 2010-2020 Google LLC. https://angular.io/
  * License: MIT
  */
@@ -108437,7 +108741,7 @@ function elementMatches(n, selector) {
  */
 
 
-var VERSION = new _angular_core__WEBPACK_IMPORTED_MODULE_7__["Version"]('10.1.0');
+var VERSION = new _angular_core__WEBPACK_IMPORTED_MODULE_7__["Version"]('10.2.3');
 /**
  * @license
  * Copyright Google LLC All Rights Reserved.
@@ -109699,16 +110003,16 @@ function pipeFromArray(fns) {
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return _possibleConstructorReturn; });
-/* harmony import */ var _helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../helpers/esm/typeof */ "U8pU");
-/* harmony import */ var _assertThisInitialized__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./assertThisInitialized */ "JX7q");
+/* harmony import */ var _babel_runtime_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @babel/runtime/helpers/esm/typeof */ "U8pU");
+/* harmony import */ var _babel_runtime_helpers_esm_assertThisInitialized__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @babel/runtime/helpers/esm/assertThisInitialized */ "JX7q");
 
 
 function _possibleConstructorReturn(self, call) {
-  if (call && (Object(_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_0__["default"])(call) === "object" || typeof call === "function")) {
+  if (call && (Object(_babel_runtime_helpers_esm_typeof__WEBPACK_IMPORTED_MODULE_0__["default"])(call) === "object" || typeof call === "function")) {
     return call;
   }
 
-  return Object(_assertThisInitialized__WEBPACK_IMPORTED_MODULE_1__["default"])(self);
+  return Object(_babel_runtime_helpers_esm_assertThisInitialized__WEBPACK_IMPORTED_MODULE_1__["default"])(self);
 }
 
 /***/ }),
@@ -110138,7 +110442,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 /**
- * @license Angular v10.1.0
+ * @license Angular v10.2.3
  * (c) 2010-2020 Google LLC. https://angular.io/
  * License: MIT
  */
@@ -117389,7 +117693,7 @@ function isPlatformWorkerUi(platformId) {
  */
 
 
-var VERSION = new _angular_core__WEBPACK_IMPORTED_MODULE_6__["Version"]('10.1.0');
+var VERSION = new _angular_core__WEBPACK_IMPORTED_MODULE_6__["Version"]('10.2.3');
 /**
  * @license
  * Copyright Google LLC All Rights Reserved.
@@ -119422,7 +119726,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 /**
- * @license Angular v10.1.0
+ * @license Angular v10.2.3
  * (c) 2010-2020 Google LLC. https://angular.io/
  * License: MIT
  */
@@ -121809,6 +122113,15 @@ function _createUrlTree(route, urlTree, commands, queryParams, fragment) {
 function isMatrixParams(command) {
   return typeof command === 'object' && command != null && !command.outlets && !command.segmentPath;
 }
+/**
+ * Determines if a given command has an `outlets` map. When we encounter a command
+ * with an outlets k/v map, we need to apply each outlet individually to the existing segment.
+ */
+
+
+function isCommandWithOutlets(command) {
+  return typeof command === 'object' && command != null && command.outlets;
+}
 
 function tree(oldSegmentGroup, newSegmentGroup, urlTree, queryParams, fragment) {
   var qp = {};
@@ -121852,9 +122165,7 @@ var Navigation = /*#__PURE__*/function () {
       throw new Error('Root segment cannot have matrix parameters');
     }
 
-    var cmdWithOutlet = commands.find(function (c) {
-      return typeof c === 'object' && c != null && c.outlets;
-    });
+    var cmdWithOutlet = commands.find(isCommandWithOutlets);
 
     if (cmdWithOutlet && cmdWithOutlet !== last(commands)) {
       throw new Error('{outlets:{}} has to be the last command');
@@ -121968,16 +122279,8 @@ function createPositionApplyingDoubleDots(group, index, numberOfDoubleDots) {
   return new Position(g, false, ci - dd);
 }
 
-function getPath(command) {
-  if (typeof command === 'object' && command != null && command.outlets) {
-    return command.outlets[PRIMARY_OUTLET];
-  }
-
-  return "".concat(command);
-}
-
 function getOutlets(commands) {
-  if (typeof commands[0] === 'object' && commands[0] !== null && commands[0].outlets) {
+  if (isCommandWithOutlets(commands[0])) {
     return commands[0].outlets;
   }
 
@@ -122043,7 +122346,15 @@ function prefixedWith(segmentGroup, startIndex, commands) {
   while (currentPathIndex < segmentGroup.segments.length) {
     if (currentCommandIndex >= commands.length) return noMatch;
     var path = segmentGroup.segments[currentPathIndex];
-    var curr = getPath(commands[currentCommandIndex]);
+    var command = commands[currentCommandIndex]; // Do not try to consume command as part of the prefixing if it has outlets because it can
+    // contain outlets other than the one being processed. Consuming the outlets command would
+    // result in other outlets being ignored.
+
+    if (isCommandWithOutlets(command)) {
+      break;
+    }
+
+    var curr = "".concat(command);
     var next = currentCommandIndex < commands.length - 1 ? commands[currentCommandIndex + 1] : null;
     if (currentPathIndex > 0 && curr === undefined) break;
 
@@ -122070,8 +122381,10 @@ function createNewSegmentGroup(segmentGroup, startIndex, commands) {
   var i = 0;
 
   while (i < commands.length) {
-    if (typeof commands[i] === 'object' && commands[i] !== null && commands[i].outlets !== undefined) {
-      var children = createNewSegmentChildren(commands[i].outlets);
+    var command = commands[i];
+
+    if (isCommandWithOutlets(command)) {
+      var children = createNewSegmentChildren(command.outlets);
       return new UrlSegmentGroup(paths, children);
     } // if we start with an object literal, we need to reuse the path part from the segment
 
@@ -122083,7 +122396,7 @@ function createNewSegmentGroup(segmentGroup, startIndex, commands) {
       continue;
     }
 
-    var curr = getPath(commands[i]);
+    var curr = isCommandWithOutlets(command) ? command.outlets[PRIMARY_OUTLET] : "".concat(command);
     var next = i < commands.length - 1 ? commands[i + 1] : null;
 
     if (curr && next && isMatrixParams(next)) {
@@ -122310,8 +122623,6 @@ var ActivateRoutes = /*#__PURE__*/function () {
               // Activate the outlet when it has already been instantiated
               // Otherwise it will get activated from its `ngOnInit` when instantiated
               _context.outlet.activateWith(future, cmpFactoryResolver);
-            } else if (Object(_angular_core__WEBPACK_IMPORTED_MODULE_9__["isDevMode"])() && console && console.warn) {
-              console.warn("A router outlet has not been instantiated during routes activation. URL Segment: '".concat(future.snapshot._urlSegment, "'"));
             }
 
             this.activateChildRoutes(futureNode, null, _context.children);
@@ -122596,7 +122907,7 @@ var ApplyRedirects = /*#__PURE__*/function () {
     value: function expandSegment(ngModule, segmentGroup, routes, segments, outlet, allowRedirects) {
       var _this19 = this;
 
-      return rxjs__WEBPACK_IMPORTED_MODULE_10__["of"].apply(void 0, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_3__["default"])(routes)).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_11__["map"])(function (r) {
+      return rxjs__WEBPACK_IMPORTED_MODULE_10__["of"].apply(void 0, Object(_home_david_local_dev_google_sheets_demo_node_modules_babel_runtime_helpers_esm_toConsumableArray__WEBPACK_IMPORTED_MODULE_3__["default"])(routes)).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_11__["concatMap"])(function (r) {
         var expanded$ = _this19.expandSegmentAgainstRoute(ngModule, segmentGroup, routes, r, segments, outlet, allowRedirects);
 
         return expanded$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_11__["catchError"])(function (e) {
@@ -122608,7 +122919,7 @@ var ApplyRedirects = /*#__PURE__*/function () {
 
           throw e;
         }));
-      }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_11__["concatAll"])(), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_11__["first"])(function (s) {
+      }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_11__["first"])(function (s) {
         return !!s;
       }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_11__["catchError"])(function (e, _) {
         if (e instanceof rxjs__WEBPACK_IMPORTED_MODULE_10__["EmptyError"] || e.name === 'EmptyError') {
@@ -122698,12 +123009,10 @@ var ApplyRedirects = /*#__PURE__*/function () {
 
       if (route.path === '**') {
         if (route.loadChildren) {
-          return Object(rxjs__WEBPACK_IMPORTED_MODULE_10__["defer"])(function () {
-            return _this22.configLoader.load(ngModule.injector, route).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_11__["map"])(function (cfg) {
-              route._loadedConfig = cfg;
-              return new UrlSegmentGroup(segments, {});
-            }));
-          });
+          return this.configLoader.load(ngModule.injector, route).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_11__["map"])(function (cfg) {
+            route._loadedConfig = cfg;
+            return new UrlSegmentGroup(segments, {});
+          }));
         }
 
         return Object(rxjs__WEBPACK_IMPORTED_MODULE_10__["of"])(new UrlSegmentGroup(segments, {}));
@@ -123173,9 +123482,8 @@ function getRouteGuards(futureNode, currNode, parentContexts, futurePath) {
       getChildRouteGuards(futureNode, currNode, parentContexts, futurePath, checks);
     }
 
-    if (shouldRun) {
-      var component = context && context.outlet && context.outlet.component || null;
-      checks.canDeactivateChecks.push(new CanDeactivate(component, curr));
+    if (shouldRun && context && context.outlet && context.outlet.isActivated) {
+      checks.canDeactivateChecks.push(new CanDeactivate(context.outlet.component, curr));
     }
   } else {
     if (curr) {
@@ -125866,8 +126174,8 @@ var RouterLinkWithHref = /*#__PURE__*/function () {
 
   }, {
     key: "onClick",
-    value: function onClick(button, ctrlKey, metaKey, shiftKey) {
-      if (button !== 0 || ctrlKey || metaKey || shiftKey) {
+    value: function onClick(button, ctrlKey, shiftKey, altKey, metaKey) {
+      if (button !== 0 || ctrlKey || shiftKey || altKey || metaKey) {
         return true;
       }
 
@@ -125938,7 +126246,7 @@ RouterLinkWithHref.ɵdir = _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵdefin
   hostBindings: function RouterLinkWithHref_HostBindings(rf, ctx) {
     if (rf & 1) {
       _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵlistener"]("click", function RouterLinkWithHref_click_HostBindingHandler($event) {
-        return ctx.onClick($event.button, $event.ctrlKey, $event.metaKey, $event.shiftKey);
+        return ctx.onClick($event.button, $event.ctrlKey, $event.shiftKey, $event.altKey, $event.metaKey);
       });
     }
 
@@ -126011,7 +126319,7 @@ RouterLinkWithHref.propDecorators = {
   }],
   onClick: [{
     type: _angular_core__WEBPACK_IMPORTED_MODULE_9__["HostListener"],
-    args: ['click', ['$event.button', '$event.ctrlKey', '$event.metaKey', '$event.shiftKey']]
+    args: ['click', ['$event.button', '$event.ctrlKey', '$event.shiftKey', '$event.altKey', '$event.metaKey']]
   }]
 };
 /*@__PURE__*/
@@ -126041,7 +126349,7 @@ RouterLinkWithHref.propDecorators = {
     /** @nodoc */
     onClick: [{
       type: _angular_core__WEBPACK_IMPORTED_MODULE_9__["HostListener"],
-      args: ['click', ['$event.button', '$event.ctrlKey', '$event.metaKey', '$event.shiftKey']]
+      args: ['click', ['$event.button', '$event.ctrlKey', '$event.shiftKey', '$event.altKey', '$event.metaKey']]
     }],
     href: [{
       type: _angular_core__WEBPACK_IMPORTED_MODULE_9__["HostBinding"]
@@ -126712,7 +127020,7 @@ var PreloadingStrategy = function PreloadingStrategy() {
  * Provides a preloading strategy that preloads all modules as quickly as possible.
  *
  * ```
- * RouteModule.forRoot(ROUTES, {preloadingStrategy: PreloadAllModules})
+ * RouterModule.forRoot(ROUTES, {preloadingStrategy: PreloadAllModules})
  * ```
  *
  * @publicApi
@@ -127553,7 +127861,7 @@ function provideRouterInitializer() {
  */
 
 
-var VERSION = new _angular_core__WEBPACK_IMPORTED_MODULE_9__["Version"]('10.1.0');
+var VERSION = new _angular_core__WEBPACK_IMPORTED_MODULE_9__["Version"]('10.2.3');
 /**
  * @license
  * Copyright Google LLC All Rights Reserved.
@@ -127605,13 +127913,13 @@ var VERSION = new _angular_core__WEBPACK_IMPORTED_MODULE_9__["Version"]('10.1.0'
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return _createForOfIteratorHelper; });
-/* harmony import */ var _unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./unsupportedIterableToArray */ "BsWD");
+/* harmony import */ var _babel_runtime_helpers_esm_unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @babel/runtime/helpers/esm/unsupportedIterableToArray */ "BsWD");
 
 function _createForOfIteratorHelper(o, allowArrayLike) {
   var it;
 
   if (typeof Symbol === "undefined" || o[Symbol.iterator] == null) {
-    if (Array.isArray(o) || (it = Object(_unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_0__["default"])(o)) || allowArrayLike && o && typeof o.length === "number") {
+    if (Array.isArray(o) || (it = Object(_babel_runtime_helpers_esm_unsupportedIterableToArray__WEBPACK_IMPORTED_MODULE_0__["default"])(o)) || allowArrayLike && o && typeof o.length === "number") {
       if (it) o = it;
       var i = 0;
 
